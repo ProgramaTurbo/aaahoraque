@@ -1,7 +1,8 @@
 
 from .schemas import DestinoErasmus
-
-
+import os
+import psycopg2
+from psycopg2.extras import RealDictCursor
 # Catálogo sintético de destinos Erasmus.
 # Los datos son ficticios y se utilizan únicamente para pruebas.
 
@@ -56,3 +57,45 @@ DESTINOS_ERASMUS = [
 def obtener_destinos() -> list[DestinoErasmus]:
     """Devuelve el catálogo de destinos Erasmus de prueba."""
     return DESTINOS_ERASMUS.copy()
+
+
+
+
+def obtener_centros_unizar() -> list[str]:
+    """Centros de UNIZAR presentes en los convenios Erasmus."""
+
+    with psycopg2.connect(os.environ["DATABASE_URL"]) as conn:
+        with conn.cursor() as cur:
+            cur.execute("""
+                SELECT DISTINCT TRIM(centro)
+                FROM erasmus_import.agreements
+                WHERE centro IS NOT NULL
+                  AND TRIM(centro) <> ''
+                  AND UPPER(TRIM(in_out)) = 'OUT'
+                ORDER BY 1
+            """)
+            return [fila[0] for fila in cur.fetchall()]
+
+
+def obtener_convenios_unizar(centro: str) -> list[dict]:
+    """Convenios reales de salida para el centro seleccionado."""
+
+    with psycopg2.connect(os.environ["DATABASE_URL"]) as conn:
+        with conn.cursor(cursor_factory=RealDictCursor) as cur:
+            cur.execute("""
+                SELECT
+                    curso_academico,
+                    universidad_acuerdo AS universidad,
+                    pais_universidad_acuerdo AS pais,
+                    nombre_idioma_nivel_movilidad AS idioma_requerido,
+                    plazas_ofertadas_alumnos AS plazas,
+                    centro,
+                    nombre_area_estudios_mov AS area_estudios
+                FROM erasmus_import.agreements
+                WHERE TRIM(centro) = %s
+                  AND UPPER(TRIM(in_out)) = 'OUT'
+                ORDER BY pais_universidad_acuerdo,
+                         universidad_acuerdo
+            """, (centro,))
+
+            return [dict(fila) for fila in cur.fetchall()]
