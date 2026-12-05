@@ -1,0 +1,5 @@
+{
+  "sourceUrl": "https://services1.arcgis.com/nCKYwcSONQTkPA4K/ArcGIS/rest/services/Centros_educativos_de_la_Comunidad_de_Madrid_WFL1/FeatureServer/2/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+  "retrievedAt": "2026-12-05T13:27:53.693Z",
+  "sha256": "ac20cf6c67880a8c27fc497047d93a781ad3ed7502b92f0779ae7833732bdbf1"
+}

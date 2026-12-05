@@ -17,6 +17,14 @@ def test_unknown_answers_do_not_invent_scores():
     assert result["excluded"] == 0
 
 
+def test_monthly_budget_unit_is_preserved_without_changing_ranking():
+    profile = OrientationProfile(budget=850.5, budget_period="monthly")
+    assert profile.budget == 850.5
+    assert profile.budget_period == "monthly"
+    result = run({"budget": 850.5, "budget_period": "monthly"})
+    assert all(a["score"] is None for a in result["alternatives"])
+
+
 def test_interests_rank_matching_degree_without_claiming_admission():
     result = run({"interests": {"technology": "like", "health": "dislike"}})
     assert result["alternatives"][0]["id"] == "tech"

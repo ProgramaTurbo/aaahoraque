@@ -1,0 +1,685 @@
+{
+	"@context": {
+		"c": "http://www.w3.org/2002/12/cal#",
+		"dcterms": "http://purl.org/dc/terms/",
+		"geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
+		"loc": "http://purl.org/ctic/infraestructuras/localizacion#",
+		"org": "http://purl.org/ctic/infraestructuras/organizacion#",
+		"vcard": "http://www.w3.org/2006/vcard/ns#",
+		"schema": "https://schema.org/",
+		"title": "vcard:fn",
+		"id": "dcterms:identifier",
+		"relation": "dcterms:relation",
+		"references": "dcterms:references",
+		"address": "vcard:adr",
+		"area": "loc:barrio",
+		"district": "loc:distrito",
+		"locality": "vcard:locality",
+		"postal-code": "vcard:postal-code",
+		"street-address": "vcard:street-address",
+		"location": "vcard:geo",
+		"latitude": "geo:lat",
+		"longitude": "geo:long",
+		"organization": "vcard:org",
+		"organization-desc": "dcterms:description",
+		"accesibility": "org:accesibilidad",
+		"services": "org:servicios",
+		"schedule": "org:horario",
+		"organization-name": "vcard:organization-name",
+		"description": "c:summary",
+		"link": "c:url",
+		"uid": "c:uid",
+		"dtstart": "c:dtstart",
+		"dtend": "c:dtend",
+		"time": "c:time",
+		"excluded-days": "c:exdate",
+		"event-location": "c:location",
+		"free": "schema:free",
+		"price": "c:resource",
+		"recurrence": "c:rrule",
+		"days": "c:byday",
+		"frequency": "c:freq",
+		"interval": "c:interval",
+		"audience": "dc:audience"
+	},
+	"@graph": [
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6383-centro-universitario-salle.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/EscuelasUniversitarias",
+		"id": "6383",
+		"title": "Centro Universitario La Salle",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=5289ae10c471c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca/Barrio/Valdemarin"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28023",
+			"street-address": "CALLE LA SALLE 10"
+		},
+		"location": {
+			"latitude": 40.466248901592856,
+			"longitude": -3.7820082470461647
+		},
+		"organization": {
+			"organization-desc": "  Consulta los siguientes enlaces.",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Centro Universitario La Salle"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6376-escuela-politecnica-ensenanza-superior-epes-.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/EscuelasUniversitarias",
+		"id": "6376",
+		"title": "Escuela Politécnica de Enseñanza Superior (EPES)",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=3b9d578b9671c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca/Barrio/CiudadUniversitaria"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28040",
+			"street-address": "PASEO JUAN XXIII 11"
+		},
+		"location": {
+			"latitude": 40.44793793568313,
+			"longitude": -3.717285250885199
+		},
+		"organization": {
+			"organization-desc": "  Metro: Vicente Aleixandre (línea 6)",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Escuela Politécnica de Enseñanza Superior (EPES)"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6677-escuela-superior-diseno.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/OtrosCentrosUniversitarios",
+		"id": "6677",
+		"title": "Escuela Superior de Diseño",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=492ba4ea6871c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moratalaz"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moratalaz/Barrio/Marroquina"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28030",
+			"street-address": "CALLE CAMINO DE LOS VINATEROS 106"
+		},
+		"location": {
+			"latitude": 40.409090881121266,
+			"longitude": -3.6488257296912585
+		},
+		"organization": {
+			"organization-desc": " Enseñanzas artísticas:   Diseño gráfico, Diseño de producto, Diseño de interiores, Diseño de moda, Diseño de espacios comerciales, Diseño interactivo. Metro: Vinateros (línea 9).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Escuela Superior de Diseño"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6403-escuela-universitaria-enfermeria-cruz-roja.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/EscuelasUniversitarias",
+		"id": "6403",
+		"title": "Escuela Universitaria de Enfermería de la Cruz Roja",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=4cfec05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca/Barrio/CiudadUniversitaria"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28003",
+			"street-address": "AVENIDA REINA VICTORIA 28"
+		},
+		"location": {
+			"latitude": 40.447245864225934,
+			"longitude": -3.7096954577510513
+		},
+		"organization": {
+			"organization-desc": "  Metro: Guzmán el Bueno (líneas 6 y 7), Cuatro Caminos (líneas 1, 2 y 6).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Escuela Universitaria de Enfermería de la Cruz Roja"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6373-escuela-universitaria-enfermeria-fundacion-jimenez-diaz.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/EscuelasUniversitarias",
+		"id": "6373",
+		"title": "Escuela Universitaria de Enfermería. Fundación Jiménez Díaz",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=27dec05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca/Barrio/Arguelles"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28008",
+			"street-address": "CALLE LISBOA 3"
+		},
+		"location": {
+			"latitude": 40.432178026136526,
+			"longitude": -3.7237339935316442
+		},
+		"organization": {
+			"organization-desc": "  Metro: Moncloa (líneas 3 y 6), Arg&amp;uuml;elles (lineas 3, 4 y 6).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Escuela Universitaria de Enfermería. Fundación Jiménez Díaz"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/9357-instituto-salud-carlos-iii.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades",
+		"id": "9357",
+		"title": "Instituto de Salud Carlos III",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=12841c7a2c61c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/LaPaz"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28029",
+			"street-address": "CALLE SINESIO DELGADO 4"
+		},
+		"location": {
+			"latitude": 40.474623368278294,
+			"longitude": -3.690923695046688
+		},
+		"organization": {
+			"organization-desc": "  Consulta los siguientes enlaces.",
+			"accesibility": "3",
+			"schedule": "Oficina de información: de lunes a viernes, de 9 a 15 horas. Cerrado 24 y 31 diciembre.",
+			"services": "",
+			"organization-name": "Instituto de Salud Carlos III"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/97192-instituto-salud-carlos-iii-escuela-nacional-medicina-trabajo.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/OtrosCentrosUniversitarios",
+		"id": "97192",
+		"title": "Instituto de Salud Carlos III. Escuela Nacional de Medicina del Trabajo",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=56e94f36ff81c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/LaPaz"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28029",
+			"street-address": "CALLE SINESIO DELGADO 8"
+		},
+		"location": {
+			"latitude": 40.47467830039234,
+			"longitude": -3.693859963015047
+		},
+		"organization": {
+			"organization-desc": "  Consulta los siguientes enlaces",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Instituto de Salud Carlos III. Escuela Nacional de Medicina del Trabajo"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/32179-universidad-autonoma-madrid-escuela-politecnica-superior.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/EscuelasUniversitarias",
+		"id": "32179",
+		"title": "Universidad Autónoma de Madrid. Escuela Politécnica Superior",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=f6f96545f951c010VgnVCM2000000c205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/ElGoloso"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28049",
+			"street-address": "CALLE FRANCISCO TOMAS Y VALIENTE 11"
+		},
+		"location": {
+			"latitude": 40.54694594124175,
+			"longitude": -3.6915841963667
+		},
+		"organization": {
+			"organization-desc": "  Cercanías Renfe: Cantoblanco Universidad (línea C4).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Autónoma de Madrid. Escuela Politécnica Superior"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6374-universidad-autonoma-madrid-escuela-universitaria-fisioterapia-once.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/EscuelasUniversitarias",
+		"id": "6374",
+		"title": "Universidad Autónoma de Madrid. Escuela Universitaria de Fisioterapia de la ONCE",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=af96c05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/Mirasierra"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28034",
+			"street-address": "CALLE NURIA 42"
+		},
+		"location": {
+			"latitude": 40.493908768303584,
+			"longitude": -3.708268358490922
+		},
+		"organization": {
+			"organization-desc": "  Cercanías Renfe: Mirasierra Paco de Lucía (C7 y C8).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Autónoma de Madrid. Escuela Universitaria de Fisioterapia de la ONCE"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6352-universidad-autonoma-madrid-facultad-ciencias.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "6352",
+		"title": "Universidad Autónoma de Madrid. Facultad de Ciencias",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=3c47c05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/ElGoloso"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28049",
+			"street-address": "CALLE FRANCISCO TOMAS Y VALIENTE 7"
+		},
+		"location": {
+			"latitude": 40.54537941407227,
+			"longitude": -3.6951833197962536
+		},
+		"organization": {
+			"organization-desc": "  Cercanías Renfe: Cantoblanco Universidad (línea C4).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Autónoma de Madrid. Facultad de Ciencias"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6353-universidad-autonoma-madrid-facultad-ciencias-economicas-empresariales.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "6353",
+		"title": "Universidad Autónoma de Madrid. Facultad de Ciencias Económicas y Empresariales",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=a937c05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/ElGoloso"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28049",
+			"street-address": "CALLE FRANCISCO TOMAS Y VALIENTE 5"
+		},
+		"location": {
+			"latitude": 40.54487238078954,
+			"longitude": -3.6966067777305702
+		},
+		"organization": {
+			"organization-desc": "  Cercanías Renfe: Cantoblanco Universidad (línea C4).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Autónoma de Madrid. Facultad de Ciencias Económicas y Empresariales"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6354-universidad-autonoma-madrid-facultad-derecho.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "6354",
+		"title": "Universidad Autónoma de Madrid. Facultad de Derecho",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=ce57c05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/ElGoloso"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28049",
+			"street-address": "CALLE KELSEN 1"
+		},
+		"location": {
+			"latitude": 40.541584341026066,
+			"longitude": -3.6911146791930514
+		},
+		"organization": {
+			"organization-desc": "  ",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Autónoma de Madrid. Facultad de Derecho"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6355-universidad-autonoma-madrid-facultad-filosofia-letras.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "6355",
+		"title": "Universidad Autónoma de Madrid. Facultad de Filosofía y Letras",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=5177c05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/ElGoloso"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28049",
+			"street-address": "CALLE FRANCISCO TOMAS Y VALIENTE 1"
+		},
+		"location": {
+			"latitude": 40.544325916954385,
+			"longitude": -3.698365543129191
+		},
+		"organization": {
+			"organization-desc": "  Cercanías Renfe: Cantoblanco Universidad (línea C4).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Autónoma de Madrid. Facultad de Filosofía y Letras"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6360-universidad-autonoma-madrid-facultad-formacion-profesorado-educacion.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "6360",
+		"title": "Universidad Autónoma de Madrid. Facultad de Formación de Profesorado y Educación",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=e387c05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/ElGoloso"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28049",
+			"street-address": "CALLE FRANCISCO TOMAS Y VALIENTE 3"
+		},
+		"location": {
+			"latitude": 40.54451020545557,
+			"longitude": -3.697774510862534
+		},
+		"organization": {
+			"organization-desc": "  Cercanías Renfe: Cantoblanco Universidad (línea C4).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Autónoma de Madrid. Facultad de Formación de Profesorado y Educación"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6357-universidad-autonoma-madrid-facultad-medicina.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "6357",
+		"title": "Universidad Autónoma de Madrid. Facultad de Medicina",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=7697c05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/LaPaz"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28029",
+			"street-address": "CALLE ARZOBISPO MORCILLO 4"
+		},
+		"location": {
+			"latitude": 40.4808908842711,
+			"longitude": -3.6909106726884695
+		},
+		"organization": {
+			"organization-desc": "  Metro: Begoña (línea 10).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Autónoma de Madrid. Facultad de Medicina"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6356-universidad-autonoma-madrid-facultad-psicologia.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "6356",
+		"title": "Universidad Autónoma de Madrid. Facultad de Psicología",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=09a7c05ef571c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/ElGoloso"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28049",
+			"street-address": "CALLE IVAN PAVLOV 6"
+		},
+		"location": {
+			"latitude": 40.543827683418954,
+			"longitude": -3.6924908365072424
+		},
+		"organization": {
+			"organization-desc": "  Cercanías Renfe: Cantoblanco Universidad (línea C4).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Autónoma de Madrid. Facultad de Psicología"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6316-universidad-complutense-madrid.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades",
+		"id": "6316",
+		"title": "Universidad Complutense de Madrid",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=c909578b9671c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Moncloa-Aravaca/Barrio/CiudadUniversitaria"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28040",
+			"street-address": "AVENIDA SENECA 2"
+		},
+		"location": {
+			"latitude": 40.43689943350625,
+			"longitude": -3.724760397858442
+		},
+		"organization": {
+			"organization-desc": "  Metro: Ciudad Universitaria (línea 6).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Complutense de Madrid"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/45202-universidad-nacional-educacion-distancia-uned-centro-asociado-madrid-gregorio-maranon.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "45202",
+		"title": "Universidad Nacional de Educación a Distancia (UNED). Centro Asociado Madrid - Gregorio Marañón",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=67792c798651c010VgnVCM2000000c205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Centro"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Centro/Barrio/Embajadores"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28012",
+			"street-address": "CALLE ARGUMOSA 3"
+		},
+		"location": {
+			"latitude": 40.408447184626155,
+			"longitude": -3.7001742404603184
+		},
+		"organization": {
+			"organization-desc": "  Metro: Lavapiés (línea 3).  Cercanías Renfe: Embajadores (línea C5).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Nacional de Educación a Distancia (UNED). Centro Asociado Madrid - Gregorio Marañón"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/53998-universidad-nacional-educacion-distancia-uned-centro-asociado-madrid-jacinto-verdaguer.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "53998",
+		"title": "Universidad Nacional de Educación a Distancia (UNED). Centro Asociado Madrid - Jacinto Verdaguer",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=f9892c798651c010VgnVCM2000000c205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Latina"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Latina/Barrio/LasAguilas"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28024",
+			"street-address": "CALLE FUENTE DE LIMA 22"
+		},
+		"location": {
+			"latitude": 40.38278645640315,
+			"longitude": -3.7824021083869606
+		},
+		"organization": {
+			"organization-desc": "  Metro: Aviación Española (línea 10).  Cercanías Renfe: Las Águilas (línea C5).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Nacional de Educación a Distancia (UNED). Centro Asociado Madrid - Jacinto Verdaguer"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/6177184-universidad-nacional-educacion-distancia-uned-centro-asociado-madrid-tablas.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "6177184",
+		"title": "Universidad Nacional de Educación a Distancia (UNED). Centro Asociado Madrid - Las Tablas",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=a8e4a30c0c582310VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Fuencarral-ElPardo/Barrio/Valverde"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28050",
+			"street-address": "AVENIDA SANTO DOMINGO DE LA CALZADA 9"
+		},
+		"location": {
+			"latitude": 40.504821065488,
+			"longitude": -3.6658596724706185
+		},
+		"organization": {
+			"organization-desc": "  Metro: Las Tablas (línea 10), Palas de Rey (línea ML1).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Nacional de Educación a Distancia (UNED). Centro Asociado Madrid - Las Tablas"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/7599405-universidad-nacional-educacion-distancia-uned-centro-universitario-idiomas-distancia-cuid-.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "7599405",
+		"title": "Universidad Nacional de Educación a Distancia (UNED). Centro Universitario de Idiomas a Distancia (CUID)",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=67161ebc40c87410VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Centro"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Centro/Barrio/Embajadores"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28012",
+			"street-address": "CALLE TRIBULETE 14 PLANTA segunda"
+		},
+		"location": {
+			"latitude": 40.4077959539866,
+			"longitude": -3.7025893902054015
+		},
+		"organization": {
+			"organization-desc": "  Metro: Lavapiés (línea 3).  Cercanías Renfe: Embajadores (línea C5).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Nacional de Educación a Distancia (UNED). Centro Universitario de Idiomas a Distancia (CUID)"
+		}
+	},
+	{
+		"@id": "https://datos.madrid.es/egob/catalogo/tipo/entidadesyorganismos/178101-universidad-nacional-educacion-distancia-uned-sede-escuelas-pias.json",
+		"@type": "https://datos.madrid.es/egob/kos/entidadesYorganismos/Universidades/Facultades",
+		"id": "178101",
+		"title": "Universidad Nacional de Educación a Distancia (UNED). Sede Escuelas Pías",
+		"relation": "http://www.madrid.es/sites/v/index.jsp?vgnextchannel=bfa48ab43d6bb410VgnVCM100000171f5a0aRCRD&vgnextoid=2fed224e0d61c010VgnVCM1000000b205a0aRCRD",		
+		"address": {
+			"district": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Centro"
+			},
+			"area": {
+				"@id": "https://datos.madrid.es/egob/kos/Provincia/Madrid/Municipio/Madrid/Distrito/Centro/Barrio/Embajadores"
+			},
+			"locality": "MADRID",			
+			"postal-code": "28012",
+			"street-address": "CALLE TRIBULETE 14"
+		},
+		"location": {
+			"latitude": 40.4077959539866,
+			"longitude": -3.7025893902054015
+		},
+		"organization": {
+			"organization-desc": "  Metro: Lavapiés (línea 3).  Cercanías Renfe: Embajadores (línea C5).",
+			"accesibility": "3",
+			"schedule": "",
+			"services": "",
+			"organization-name": "Universidad Nacional de Educación a Distancia (UNED). Sede Escuelas Pías"
+		}
+	}	  
+  ]
+}

@@ -1,7 +1,10 @@
+import { DegreeKpiDashboard } from "./degree-kpi-dashboard";
+import { degreeField } from "./styles";
 import type { OrientationProfile } from "./orientation-profile";
 import { useState } from "react";
 import provinces from "./spain-provinces.json";
 import type { DegreeSummary } from "./types";
+import { provinceDistance } from "./province-distance";
 
 function provinceKey(name: string) {
   return name.normalize("NFD").replace(/\p{M}/gu, "").trim().toLowerCase();
@@ -22,21 +25,10 @@ function findProvince(value?: string | null) {
 
 const formatDistance = new Intl.NumberFormat("es-ES", { maximumFractionDigits: 0 });
 
-function provinceDistance(from: string, to: string) {
-  const start = provinces.find(({ name }) => name === from);
-  const end = provinces.find(({ name }) => name === to);
-  if (!start || !end) return undefined;
-
-  const radians = Math.PI / 180;
-  const latitudeDelta = (end.latitude - start.latitude) * radians;
-  const longitudeDelta = (end.longitude - start.longitude) * radians;
-  const haversine = Math.sin(latitudeDelta / 2) ** 2
-    + Math.cos(start.latitude * radians) * Math.cos(end.latitude * radians) * Math.sin(longitudeDelta / 2) ** 2;
-  return 2 * 6371 * Math.asin(Math.sqrt(Math.min(1, haversine)));
-}
-
-export function DegreeLocationMap({ offerings, originProvince, mobility, allowedProvinces }: {
+export function DegreeLocationMap({ offerings, degrees, originProvince, mobility, allowedProvinces, profile }: {
+  profile?: OrientationProfile;
   offerings: DegreeSummary[];
+  degrees: DegreeSummary["degree"][];
   originProvince?: string | null;
   mobility: OrientationProfile["mobility"];
   allowedProvinces: string[];
@@ -67,7 +59,8 @@ export function DegreeLocationMap({ offerings, originProvince, mobility, allowed
   const distance = origin && active ? provinceDistance(origin, active) : undefined;
   const activeOffers = active ? byProvince.get(active) ?? [] : [];
 
-  return <section aria-labelledby="degree-map-title" className="info-card info-card-degree space-y-4 p-4 sm:p-7">
+  return <div className="space-y-6">
+    <section aria-labelledby="degree-map-title" className="info-card info-card-degree space-y-4 p-4 sm:p-7">
     <h2 id="degree-map-title" className="font-display text-2xl">Dónde puedes estudiar</h2>
     <div className="grid gap-5 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
       <div>
@@ -78,7 +71,7 @@ export function DegreeLocationMap({ offerings, originProvince, mobility, allowed
             const selectable = isOrigin || Boolean(offers);
             const mobilityFill = canEvaluateMobility
               ? preferredProvinces.has(name) ? "fill-green-500" : "fill-yellow-400"
-              : "fill-[var(--color-degree-bright)]";
+              : "fill-[#90B1DB]";
             const fill = offers ? mobilityFill : "fill-current/10";
             const stroke = name === active ? "stroke-current" : "stroke-[var(--color-bg-card)]";
             return <path key={name} d={path} fillRule="evenodd" strokeWidth={name === active ? 2 : 0.8}
@@ -101,21 +94,22 @@ export function DegreeLocationMap({ offerings, originProvince, mobility, allowed
           {canEvaluateMobility ? <>
             <span><span aria-hidden="true" className="mr-1 inline-block size-3 rounded-sm bg-green-500" />Dentro de tu zona elegida</span>
             <span><span aria-hidden="true" className="mr-1 inline-block size-3 rounded-sm bg-yellow-400" />Otras ubicaciones</span>
-          </> : <span><span aria-hidden="true" className="mr-1 inline-block size-3 rounded-sm bg-[var(--color-degree-bright)]" />Provincias con ofertas</span>}
+          </> : <span><span aria-hidden="true" className="mr-1 inline-block size-3 rounded-sm bg-[#90B1DB]" />Provincias con ofertas</span>}
           {origin && <span><span aria-hidden="true" className="mr-1 inline-block size-3 rounded-full bg-current" />Tu provincia · {origin}</span>}
         </p>
       </div>
-      <div className="space-y-3">
-        {locations.length > 0 && <label className="block text-sm font-medium">
+      <div className="relative min-w-0">
+        <div className="flex min-h-0 flex-col gap-3 lg:absolute lg:inset-0">
+        {locations.length > 0 && <label className="block shrink-0 text-sm font-medium">
           Consulta una provincia
           <select value={active} onChange={(event) => setSelected(event.target.value)}
-            className="mt-2 block w-full border border-[var(--color-border)] bg-[var(--color-bg-card)] p-2">
+            className={degreeField}>
             {locations.map((name) => <option key={name}>{name}</option>)}
           </select>
         </label>}
-    {active && <section aria-labelledby="province-data-title" className="space-y-4 border-t border-[var(--color-border)] pt-4">
-      <h3 id="province-data-title" className="text-lg font-semibold">Datos académicos · {active}{distance !== undefined && <span className="text-sm font-normal">{" "}(a {formatDistance.format(distance)} km de {origin}, en línea recta)</span>}</h3>
-      {activeOffers.length > 0 ? <ul className="max-h-[32rem] space-y-3 overflow-y-auto">
+    {active && <section aria-labelledby="province-data-title" className="flex min-h-0 flex-col gap-4 border-t border-[var(--color-border)] pt-4 lg:flex-1">
+      <h3 id="province-data-title" className="shrink-0 text-lg font-semibold">Datos académicos · {active}{distance !== undefined && <span className="text-sm font-normal">{" "}(a {formatDistance.format(distance)} km de {origin}, en línea recta)</span>}</h3>
+      {activeOffers.length > 0 ? <ul tabIndex={0} aria-label={`Ofertas en ${active}`} className="max-h-[32rem] min-h-0 space-y-3 overflow-y-auto break-words lg:max-h-none lg:flex-1">
         {activeOffers.map((offer) => (
           <li key={offer.id} className="space-y-1 border-b border-[var(--color-border)] py-3 text-sm">
             <p className="font-semibold">{offer.degree.name} · {offer.university.name}</p>
@@ -123,11 +117,14 @@ export function DegreeLocationMap({ offerings, originProvince, mobility, allowed
         ))}
       </ul> : <p className="text-sm">El catálogo no recoge ofertas de estos grados en esta provincia.</p>}
     </section>}
-        {unmapped > 0 && <p className="text-sm">{unmapped} {unmapped === 1 ? "oferta sin provincia identificada" : "ofertas sin provincia identificada"}.</p>}
+        {unmapped > 0 && <p className="shrink-0 text-sm">{unmapped} {unmapped === 1 ? "oferta sin provincia identificada" : "ofertas sin provincia identificada"}.</p>}
+        </div>
       </div>
     </div>
+    </section>
+    {activeOffers.length > 0 && <DegreeKpiDashboard key={active} offerings={activeOffers} degrees={degrees} province={active} profile={profile} />}
     <a href="https://centrodedescargas.cnig.es/CentroDescargas/limites-municipales-provinciales-autonomicos" className="text-xs underline">
       Obra derivada de BDLJE · IGN España · CC BY 4.0
     </a>
-  </section>;
+  </div>;
 }

@@ -1,0 +1,5145 @@
+{
+  "sourceRows": 1353,
+  "centers": 1120,
+  "accepted": 478,
+  "ambiguous": 30,
+  "applied": true,
+  "unresolved": [
+    {
+      "id": "09c42dfa-753f-54f9-993d-ec3a0efe9393",
+      "center": "Facultad de Ciencias de la Actividad Física y del Deporte",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c7e7b71a-00bc-5960-a6d9-4e9a14c7481c",
+      "center": "Facultad de Ciencias Jurídicas, Económicas  y Sociales",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "df762ec0-32d4-54dd-8bba-28c1c5e2df75",
+      "center": "Facultad de Filosofía, Letras y Humanidades",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0104c59a-db55-59e3-b8f6-a46736f8ec6e",
+      "center": "Facultad de Magisterio y Ciencias de la Educación",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "eb767279-eee3-53ae-9683-123c3530b36f",
+      "center": "Facultad de Medicina y Ciencias de la Salud",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b1ce8ae4-3d7e-5516-b3cb-861d12974164",
+      "center": "Facultad de Psicología",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "407020a4-e9f2-5c55-b6a1-064fa51086ab",
+      "center": "Facultad de Veterinaria y Ciencias Experimentales",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1c32af48-419f-5007-b6ab-1419cc4e0762",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "CUNEF Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bc31f64f-1554-5b6f-938f-3f8542189987",
+      "center": "Facultad de Empresa, Economía y Derecho",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "CUNEF Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a0b30a49-edb4-579c-83bd-d20420b6df4e",
+      "center": "Escuela de Estudios Superiores ESIC Zaragoza",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "ESIC Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "61d8b2e2-3013-5ddc-953e-537fb6019335",
+      "center": "Escuela Politécnica",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "ESIC Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "623b998a-8bad-5f30-a1b0-4b3fe7a5de4c",
+      "center": "Facultad de Ciencias Jurídicas y Sociales",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "ESIC Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "45058023-5d45-5fa8-9bbe-4df1d7162fa5",
+      "center": "Centro de Estudios Superiores IE",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "IE Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b04ff172-4809-5019-9289-2ff4b7b87374",
+      "center": "Escuela de Arquitectura y Diseño / School of Architecture and Design",
+      "official_code": null,
+      "province": "Segovia",
+      "university": "IE Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ecc1aa31-bf91-54e2-81c6-3810e268b681",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Segovia",
+      "university": "IE Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "381570fe-de15-553c-87f0-3496a7900c75",
+      "center": "Facultad de Ciencias Experimentales",
+      "official_code": null,
+      "province": "Segovia",
+      "university": "IE Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3be5f7a5-1598-5a7b-ae8f-35bf3c33e8fb",
+      "center": "Facultad de Ciencias Humanas, Sociales y de Comunicación",
+      "official_code": null,
+      "province": "Segovia",
+      "university": "IE Universidad",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0228ef4c-3c09-5cb9-92b7-a5c2d7ab2c2f",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Internacional Isabel I de Castilla",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e1371423-0d64-5c9f-9343-81cf8293132b",
+      "center": "Facultad de Ciencias de la Seguridad y Criminología",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Internacional Isabel I de Castilla",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b97728d9-96bb-51f8-bbf2-b868dd6dba87",
+      "center": "Facultad de Ciencias Jurídicas y Económicas",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Internacional Isabel I de Castilla",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4c4feda2-531d-58a8-9bfc-35cb59510564",
+      "center": "Facultad de Ciencias y Tecnología",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Internacional Isabel I de Castilla",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "acb03e19-4fb7-5926-8f75-7a45ac348980",
+      "center": "Facultad de Humanidades y Ciencias Sociales",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Internacional Isabel I de Castilla",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c61e43b3-4330-5e10-942f-2497b51ff633",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Mondragon Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3551d3fb-eee1-531d-9c94-0e37189be045",
+      "center": "Facultad de Ciencias Gastronómicas",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Mondragon Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "429d5ebc-e1c2-5a1e-a512-9af780d07395",
+      "center": "Facultad de Humanidades y Ciencias de la Educación",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Mondragon Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e6935b38-ad8f-5daf-8d33-6de79f278c81",
+      "center": "Escuela de Ingeniería, Arquitectura y Diseño",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Alfonso X El Sabio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "023a9e64-1941-5283-8be3-c908e0424375",
+      "center": "Facultad de Ciencias Biomédicas y de la Salud",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Alfonso X El Sabio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "318cc3fa-1185-5c5f-ba4b-0feecc3c8ab8",
+      "center": "Facultad de Ciencias de la Educación",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Alfonso X El Sabio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "17a3e789-c42a-5d2a-92bb-12204fb6e0d1",
+      "center": "Facultad de Empresa y Tecnología",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Alfonso X El Sabio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "801f067f-5e2a-5cf0-8b91-0d8724a69ba0",
+      "center": "Facultad de Empresa y Tecnología (Campus de Chamartín)",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Alfonso X El Sabio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "aa3dcc8a-ac3a-5e30-88da-b8339cdd8114",
+      "center": "Facultad de Arte y Diseño",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Alfonso X el Sabio Mare Nostrum",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d8875d0a-53fb-5333-8dba-bb732e186333",
+      "center": "Facultad de Negocio y Tecnología",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Alfonso X el Sabio Mare Nostrum",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1a167e73-1fb4-5546-bde1-2fce024ea4f9",
+      "center": "Facultad de Salud y Deporte",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Alfonso X el Sabio Mare Nostrum",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ae6ba381-cc3f-5dfa-8b60-f4e82ebe664f",
+      "center": "Centro de Educación Superior Felipe Moreno-Nebrija",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad Antonio de Nebrija",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a393e58c-d0ec-5c2b-90a5-a6f83060c84f",
+      "center": "Facultad de Ciencias de la Vida y de la Naturaleza",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Antonio de Nebrija",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9934b2a0-6cfc-553e-9e60-a587351b3bbf",
+      "center": "Facultad de Comunicación y Artes",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Antonio de Nebrija",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "326cf4d3-94b0-5b2f-b66c-aded0cff5388",
+      "center": "Facultad de Lenguas y Educación",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Antonio de Nebrija",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e4c197b1-0231-5d61-b3f0-aa8f5dceb3a4",
+      "center": "Facultad de Medicina y Ciencias de la Salud",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Antonio de Nebrija",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3a16d4bd-27be-578e-84c3-376d3948d6bf",
+      "center": "Escuela de Ingeniería",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Autónoma de Barcelona",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "4e90b7c2-2b77-5f1b-9137-e566bfe6c125",
+      "center": "Escuela Fundación Universidad Autónoma de Barcelona-Formación",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Autónoma de Barcelona",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "28add662-4c72-52cc-93e3-e275969cd3c4",
+      "center": "Escuela Massana. Centro Municipal de Arte y Diseño",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Autónoma de Barcelona",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "95ae4547-a71d-5edd-bcec-163647ea63e9",
+      "center": "Facultad de Economía y Empresa",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Autónoma de Barcelona",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "fea4c651-504c-517c-8d2f-55a974888a56",
+      "center": "Centro de Educación Superior de Enseñanza e Investigación Educativa",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "06940969-9baa-5f84-9770-c5e22f3127f3",
+      "center": "Centro Universitario HM de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e67d07fa-f2dd-5cf3-85f1-0d5e1065a057",
+      "center": "Escuela Politécnica Superior de Tecnología y Ciencia",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a9f5e6bb-e73c-5ff6-83fc-9a84db7e63ff",
+      "center": "ESNE-Escuela Universitaria de Diseño",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "148c3f9e-fc70-56d4-886e-4c1ee1613c02",
+      "center": "Facultad de Comunicación y Diseño",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ec1160bb-9e69-590d-89a6-d931df36d120",
+      "center": "Facultad de Emprendimiento, Empresa y Ciencias Jurídicas",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ceca77f1-7bad-56ab-a9c9-41b0dd478ab3",
+      "center": "Facultad de Salud",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "803439b0-93c4-5304-b9b3-c2828e23c84e",
+      "center": "Escuela Superior de Enseñanzas Técnicas",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "55ebf9a4-4246-5b5a-a6eb-84794851a4cc",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c12f6363-f07c-5de4-9048-9e67833bf197",
+      "center": "Facultad de Ciencias de la Salud-Centro de Castellón",
+      "official_code": null,
+      "province": "Castellón/Castelló",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "378d3f45-f305-5d7f-97e3-1054bb3e5045",
+      "center": "Facultad de Ciencias de la Salud-Centro de Elche",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "75247b07-d570-5e96-a1a3-dcc76f26c6f2",
+      "center": "Facultad de Derecho, Empresa y Ciencias Políticas",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "61dd0b84-e645-572b-aae2-c707c20bd347",
+      "center": "Facultad de Derecho, Empresa y Ciencias Políticas-Centro de Castellón",
+      "official_code": null,
+      "province": "Castellón/Castelló",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b76986d8-2eac-5cf2-be4a-538e0c02da39",
+      "center": "Facultad de Derecho, Empresa y Ciencias Políticas-Centro de Elche",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ffb23729-995e-5d48-8650-168e9cf02fea",
+      "center": "Facultad de Humanidades y Ciencias de la Comunicación",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9c0072bc-cc5e-5581-84e2-45e879c7c200",
+      "center": "Facultad de Humanidades y Ciencias de la Comunicación-Centro de Castellón",
+      "official_code": null,
+      "province": "Castellón/Castelló",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3d27545e-cef7-5a05-9401-0237293bbfef",
+      "center": "Facultad de Humanidades y Ciencias de la Comunicación-Centro de Elche",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c4505b19-fe41-5663-826a-fcdb43a8b1e6",
+      "center": "Facultad de Veterinaria",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fd77cd88-601c-5871-99ff-ef03d2c30f95",
+      "center": "Centro Universitario de la Guardia Civil",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Carlos III de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c5ad2b60-bd12-56ff-80d3-78d2c8e5e6ce",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Carlos III de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f499bd5f-3eb1-5c86-b262-94604531125d",
+      "center": "Escuela Politécnica Superior. Sección Colmenarejo",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Carlos III de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "32dd5177-2ebe-558b-a0eb-344d6478ee56",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Carlos III de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "12fe6cbd-0ca8-5f29-8725-8a53393a97ca",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Carlos III de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2ab5f0cf-de6d-5359-ad97-29e783b3f8e0",
+      "center": "Facultad de Ciencias Sociales y Jurídicas. Sección Colmenarejo",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Carlos III de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4e47bb6c-64ca-5301-ad51-933c93ceecd7",
+      "center": "Facultad de Humanidades, Comunicación y Documentación",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Carlos III de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9c148ba2-6f62-546c-9e61-0cff1fd5943f",
+      "center": "Centro de Educación Superior 'Alma Mater'",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9a2af0ad-3ed4-5d92-a5ed-ec70c7a859c6",
+      "center": "Centro Universitario UCAM. Cartagena",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "62807930-5362-5971-8069-09f826f880d3",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7b40eadb-6037-58a2-a26e-8326c8069b53",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0582f753-5ade-5b16-bf3f-e1735c55d771",
+      "center": "Facultad de Ciencias Jurídicas y de la Empresa",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1214215f-1577-5fc8-83f9-91fb1dcf1ee8",
+      "center": "Facultad de Ciencias Sociales y de la Comunicación",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ae3ea2ec-80b0-5fc6-aed4-ae4b4fbfc4f1",
+      "center": "Facultad de Deporte",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "590f38ad-356a-5669-9be4-8e2a18c01e18",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bfc8fba4-3af9-53cf-8db4-84ff2b4d285a",
+      "center": "Facultad de Economía y Empresa",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1ae6c179-d260-57fd-9d21-7a5482a6a27c",
+      "center": "Facultad de Educación",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b5fddd71-3f67-55b7-86f3-be552fc84cb6",
+      "center": "Facultad de Enfermería",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "911e0305-416d-5267-b398-c4ee01c8ec54",
+      "center": "Facultad de Farmacia y Nutrición",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6c033c78-85a6-5e07-95fc-22a8674447b9",
+      "center": "Facultad de Fisioterapia, Podología y Terapia Ocupacional",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "51fae910-1fc0-5b9d-b65d-32289e2b31e9",
+      "center": "Facultad de Medicina",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Católica San Antonio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7b478f55-1309-5d56-992c-d996824db908",
+      "center": "Escuela Técnico Profesional en Ciencias de la Salud Clínica Mompía",
+      "official_code": null,
+      "province": "Cantabria",
+      "university": "Universidad Católica Santa Teresa de Jesús de Avila",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ce943adb-1ded-52b4-ae94-ee657e3f6c95",
+      "center": "Escuela Universitaria de Magisterio Fray Luis de León",
+      "official_code": null,
+      "province": "Valladolid",
+      "university": "Universidad Católica Santa Teresa de Jesús de Avila",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "97aa4c32-55cf-5b40-881e-4928252f7c1e",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Ávila",
+      "university": "Universidad Católica Santa Teresa de Jesús de Avila",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7f8240d8-3fe5-5d70-8733-419eb49b8a27",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "official_code": null,
+      "province": "Ávila",
+      "university": "Universidad Católica Santa Teresa de Jesús de Avila",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8a92b97c-540c-5fbd-a733-43bb3758855c",
+      "center": "Facultad de Ciencias y Artes",
+      "official_code": null,
+      "province": "Ávila",
+      "university": "Universidad Católica Santa Teresa de Jesús de Avila",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "59f6736d-7178-56d5-94f1-71a970585553",
+      "center": "Facultad de Humanidades y Educación",
+      "official_code": null,
+      "province": "Ávila",
+      "university": "Universidad Católica Santa Teresa de Jesús de Avila",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0e85356a-80aa-5a6a-958b-15817b92b841",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad CEU Fernando III",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "61331ff2-e001-5a01-8b85-ecc269c33a25",
+      "center": "Facultad de Ciencias de la Salud y la Vida",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad CEU Fernando III",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b30e52fd-25e6-5b12-bc6b-a39c1bb824cf",
+      "center": "Facultad de Ciencias Empresariales y Jurídicas",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad CEU Fernando III",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ec6d811f-4d4a-5089-88c8-e7758e5a39f0",
+      "center": "Facultad de Humanidades, Educación y Deporte",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad CEU Fernando III",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bc428a0f-d2f9-5716-93d9-4f409a2b0180",
+      "center": "Escuela de Arquitectura, Sección Guadalajara",
+      "official_code": null,
+      "province": "Guadalajara",
+      "university": "Universidad de Alcalá",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bba31c7f-12a0-587a-ae9e-135e6919627a",
+      "center": "Escuela Politécnica Superior, Sección Guadalajara",
+      "official_code": null,
+      "province": "Guadalajara",
+      "university": "Universidad de Alcalá",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2df965c5-d3da-59cd-8cf7-ee178ed09e34",
+      "center": "Facultad de Ciencias Económicas, Empresariales y Turismo, Sección Guadalajara",
+      "official_code": null,
+      "province": "Guadalajara",
+      "university": "Universidad de Alcalá",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ed358722-b307-5e4a-8056-0e3a2d33eb29",
+      "center": "Facultad de Educación",
+      "official_code": null,
+      "province": "Guadalajara",
+      "university": "Universidad de Alcalá",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0529005d-3d03-5b7f-b64e-91862f2a0088",
+      "center": "Facultad de Filosofía y Letras, Sección Guadalajara",
+      "official_code": null,
+      "province": "Guadalajara",
+      "university": "Universidad de Alcalá",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e24bff0c-2c12-5de4-953d-ef48eae5a306",
+      "center": "Facultad de Medicina y Ciencias de la Salud, Sección Guadalajara",
+      "official_code": null,
+      "province": "Guadalajara",
+      "university": "Universidad de Alcalá",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5af7348c-5ed6-5b93-9aa8-41e78ae7bd13",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad de Alicante",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b6ba3bb6-4353-549d-8875-02d1536779e6",
+      "center": "Escuela Universitaria de Relaciones Laborales",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad de Alicante",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "507cc059-ec14-5b39-84f7-b1e3b7a33914",
+      "center": "Facultad de Ciencias",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad de Alicante",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "39e0da11-6f7c-5289-b6ef-ca5f5af7fd7f",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad de Alicante",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4d85edca-6c1c-5335-820e-ea64f32ddc39",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad de Alicante",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ed69de7a-fde2-5b0a-abdd-8713b8fce7a0",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad de Alicante",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f83db642-de7d-5bd6-91dc-b8a85dbf5989",
+      "center": "Facultad de Educación",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad de Alicante",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2cdb99d6-f1e9-53c9-a952-fa58f294821d",
+      "center": "Facultad de Filosofía y Letras",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad de Alicante",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fb7e30e3-2cb0-5a14-b811-92b38450f41b",
+      "center": "ENTI - Escuela de Nuevas Tecnologías Interactivas",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Barcelona",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "c6186b4d-2269-5b06-9eff-0f227af11248",
+      "center": "Escuela Superior de Cine y Audiovisuales de Cataluña",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Barcelona",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "80eb5add-3ad9-52da-97dd-d37086f0a767",
+      "center": "Facultad de Ciencias de la Tierra",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Barcelona",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "003ca77b-5689-5066-8d65-6ba2929d48f0",
+      "center": "Facultad de Enfermería",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Barcelona",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "60d7050a-3fdd-5d39-9345-d7c114c542b3",
+      "center": "Facultad de Farmacia y Ciencias de la Alimentación",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Barcelona",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "3372bd4e-93eb-5e33-a34d-092f804a1db5",
+      "center": "Instituto de Seguridad Pública de Catalunya",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Barcelona",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0f0c479d-d41b-549f-a1bb-c7a70a45e516",
+      "center": "Instituto Nacional de Educación Física de Cataluña",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Barcelona",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d44c64a1-5869-5355-9427-14f26af045f5",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Universidad de Burgos",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "df8ec596-5cda-5791-98ad-e3412ea196a4",
+      "center": "Escuela Universitaria de Relaciones Laborales",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Universidad de Burgos",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b385c5ef-ef49-5a61-ad73-cbd334c4794e",
+      "center": "Facultad de Ciencias",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Universidad de Burgos",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d66abf42-aa44-5168-936f-722e7e4ab09e",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Universidad de Burgos",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "890911f5-bd45-5d82-9e0d-7f89b7f4d531",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Universidad de Burgos",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2f79521a-ecca-5b39-ad22-366990a08d02",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Universidad de Burgos",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3bfae103-880f-57f0-a321-1f4f31f8c582",
+      "center": "Facultad de Educación",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Universidad de Burgos",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "03aade81-cd15-5724-b3bc-e1c1f355791f",
+      "center": "Facultad de Humanidades y Comunicación",
+      "official_code": null,
+      "province": "Burgos",
+      "university": "Universidad de Burgos",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cae30f82-a18a-576f-be1b-7ee1fdfd522b",
+      "center": "Centro de Enfermería Salus Infirmorum",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fa82d548-278e-5371-80f7-a86d09ba43d7",
+      "center": "Centro de Magisterio Virgen de Europa",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fba6b97d-7634-5b6e-916c-40af2bf4e4eb",
+      "center": "Escuela de Ingenierías Marina, Náutica y Radioelectrónica",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b591fa21-f81e-5ab1-833b-a14d7f43815f",
+      "center": "Facultad de Ciencias del Trabajo",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "417b0fe7-4628-5bf0-9beb-aa4ee5069c73",
+      "center": "Facultad de Ciencias del Trabajo. Sede de Algeciras",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f18272de-1cfe-5047-b5f0-4cc800d444e8",
+      "center": "Facultad de Ciencias del Trabajo. Sede de Jerez",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "14a4654b-04c5-5c65-8ae4-3173c12c6a0a",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "662ced5d-14e4-5a6e-86fb-31f2dbd0238d",
+      "center": "Facultad de Ciencias Económicas y Empresariales. Sede en Algeciras",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "66060b37-6048-5035-bcf0-a01509eecaa8",
+      "center": "Facultad de Ciencias Económicas y Empresariales. Sede en Jerez",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e1d0314e-46e0-58cd-9277-bc2d54723a10",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "20dba263-a3c2-5427-b1f9-908edea224cc",
+      "center": "Facultad de Derecho. Sede de Algeciras",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "34a997e7-b80c-548b-9fa1-c927a04ea4be",
+      "center": "Facultad de Enfermería y Fisioterapia",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "6a9aabc9-fb8d-5890-9498-c22e14016071",
+      "center": "Facultad de Enfermería y Fisioterapia. Sede de Jerez",
+      "official_code": null,
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b112d6a1-40db-5557-870c-0007c8fe4543",
+      "center": "Escuela  Politécnica de Cuenca",
+      "official_code": null,
+      "province": "Cuenca",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "90b82efd-e9d6-50e8-a11e-b9b459275a9c",
+      "center": "Escuela de Arquitectura",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "322d5ef3-7e93-58a4-acfb-72617010c834",
+      "center": "Escuela de Ingeniería Industrial  y Aeroespacial de Toledo",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1ca54327-a523-523d-a6ed-97363221b074",
+      "center": "Escuela de Ingeniería Minera e Industrial de Almadén",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7d0fa053-d320-543f-8aee-68e596e32c79",
+      "center": "Escuela Superior de Informática",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "60622775-5133-5515-b82e-d57cf9ad1722",
+      "center": "Escuela Superior de Ingeniería Informática",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6d2dd7f8-f60e-511e-afa5-dd9caff2810d",
+      "center": "Escuela Técnica Superior de Ingeniería Agronómica y de Montes y Biotecnología de Albacete",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ca8ce61a-4b7a-5d01-a287-14bb3d7e2d1c",
+      "center": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9e3004b3-4e86-5f15-bcf6-1381a47d952d",
+      "center": "Escuela Técnica Superior de Ingeniería Industrial de Albacete",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b97080eb-76a1-579d-bae6-6d051a3ce435",
+      "center": "Escuela Técnica Superior de Ingeniería Industrial de Ciudad Real",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "811cc6d1-fe4e-57f7-8bc9-3331f58cb329",
+      "center": "Escuela Técnica Superior de Ingenieros Agrónomos de Ciudad Real",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f0680464-2556-531c-87e4-5d63f579a968",
+      "center": "Facultad de Bellas Artes",
+      "official_code": null,
+      "province": "Cuenca",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7059dc20-df3a-51c3-a5cb-0e80bfe7db5b",
+      "center": "Facultad de Ciencias Ambientales y Bioquímica de Toledo",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fca4acb3-7bf7-59e3-9593-d4d74419cc64",
+      "center": "Facultad de Ciencias de la Educación y Humanidades",
+      "official_code": null,
+      "province": "Cuenca",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2703a80b-469a-5106-a11f-6f445884fbe6",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cde8160a-9762-5be0-895b-81d231d024b0",
+      "center": "Facultad de Ciencias del Deporte",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "081d6747-6a2e-5ab3-b3b3-f694d953d070",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0d1f05a6-96d8-5018-8bf0-e4cbda8b56f9",
+      "center": "Facultad de Ciencias Jurídicas y Sociales",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "976c6024-e6cf-5ccc-b11c-f43fe8c15cc0",
+      "center": "Facultad de Ciencias Sociales",
+      "official_code": null,
+      "province": "Cuenca",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f49e02e1-234f-5684-8993-3ed6b112356b",
+      "center": "Facultad de Ciencias Sociales y Tecnologías de la Información",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9b891d3e-7fe3-5881-9923-cdd60c4c7f1e",
+      "center": "Facultad de Ciencias y Tecnologías Químicas de Ciudad Real",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7cc51331-1537-5d1f-bb4f-8c2b209820d6",
+      "center": "Facultad de Comunicación",
+      "official_code": null,
+      "province": "Cuenca",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7f564f19-8430-587e-9ef3-601bd15e7945",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a1710dcd-6491-5cd7-bcd1-eb8fad473cb3",
+      "center": "Facultad de Derecho y Ciencias Sociales",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "51d0ec61-be58-5feb-8be5-3cc20102f339",
+      "center": "Facultad de Educación de Albacete",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3c388d56-2d29-584e-bba2-921bf1bdd221",
+      "center": "Facultad de Educación de Ciudad Real",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "59df7b79-51ef-52d7-87e9-7c79953352af",
+      "center": "Facultad de Educación de Cuenca",
+      "official_code": null,
+      "province": "Cuenca",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "673898cd-b018-5fb0-8f32-776eaa452c12",
+      "center": "Facultad de Educación de Toledo",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ec637ee7-6008-58ee-8561-4e18fe81e0ed",
+      "center": "Facultad de Enfermería de Albacete",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9f9e03e0-f462-5efa-9b28-b1070dddca12",
+      "center": "Facultad de Enfermería de Ciudad Real",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c77aae1f-e38a-5e32-bf4c-fce6bca10c0f",
+      "center": "Facultad de Enfermería de Cuenca",
+      "official_code": null,
+      "province": "Cuenca",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "72992660-2dae-5553-beb2-e7927dee7149",
+      "center": "Facultad de Farmacia",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "96be6c05-1471-5b07-b980-e4e4babc6eba",
+      "center": "Facultad de Fisioterapia y Enfermería",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "839de87a-bc08-5c9b-a0c0-86273ae88499",
+      "center": "Facultad de Humanidades de Albacete",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8219f2cf-f631-5723-901b-9395c3020e7f",
+      "center": "Facultad de Humanidades de Toledo",
+      "official_code": null,
+      "province": "Toledo",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "46771043-28cb-5b7f-94ad-b843ecebf5e0",
+      "center": "Facultad de Letras",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a68bcb7d-e41c-5c93-9db7-0984b5cb989b",
+      "center": "Facultad de Medicina de Albacete",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "795f0f66-421a-5ff3-ad55-de45e76669eb",
+      "center": "Facultad de Medicina de Ciudad Real",
+      "official_code": null,
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4e2349b8-26b3-56a4-9109-cc3c13f392ec",
+      "center": "Facultad de Relaciones Laborales y Recursos Humanos de Albacete",
+      "official_code": null,
+      "province": "Albacete",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c4ef84e5-0726-5ef6-9727-1e1d8d21e411",
+      "center": "Facultad de Trabajo Social de Cuenca",
+      "official_code": null,
+      "province": "Cuenca",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "30767659-779f-5e28-af01-927778931443",
+      "center": "Centro Universitario Fisidec-Educación Superior, S.L.",
+      "official_code": null,
+      "province": "Córdoba",
+      "university": "Universidad de Córdoba",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b74418b0-a88f-5e19-a072-26e4be9022a7",
+      "center": "Escuela Politécnica Superior de Córdoba",
+      "official_code": null,
+      "province": "Córdoba",
+      "university": "Universidad de Córdoba",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "04ca65c8-b419-5d55-9682-8f784bfb71d4",
+      "center": "Facultad de Medicina y Enfermería",
+      "official_code": null,
+      "province": "Córdoba",
+      "university": "Universidad de Córdoba",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e42ca6f2-d7f7-5046-910d-b16ef1ce2bbd",
+      "center": "Centro Universitario Voxel",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad de Deusto",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fdbf1744-717f-50f6-8f45-1dc0d0b66dd0",
+      "center": "Escuela Universitaria de Magisterio Begoñako Andra Mari",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "292fc2c8-1eea-5f16-886b-790e303c8903",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0d246a29-3c4d-5ca6-9e87-b416717545c1",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1876e4d5-aa30-5114-8e6f-62921ff1c628",
+      "center": "Facultad de Ciencias Sociales y Humanas",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "62552875-d6e5-50d8-9d97-299a2f69fd57",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9ae66b88-4b3e-5868-ab8c-f51a1f2259ba",
+      "center": "Facultad de Educación y Deporte",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e0183347-cb72-5bda-aa43-684564cd814f",
+      "center": "Facultad de Ingeniería",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1c7d96ac-e905-5380-b5e7-3fcd7ca35ccd",
+      "center": "Facultad de Psicología y Educación",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4e2f5044-0c81-5909-8066-ebebb7ac3ed4",
+      "center": "Escuela Internacional de Diseño e Industrias Creativas",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad de Diseño, Innovación y Tecnología (UDIT)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e4c22d86-380f-5eab-8919-ee9ee37a54b7",
+      "center": "Escuela Internacional de Tecnología",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad de Diseño, Innovación y Tecnología (UDIT)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b1d6fc6e-ce62-5a43-95d7-4ccb625c6d4d",
+      "center": "Centro Universitario Santa Ana",
+      "official_code": null,
+      "province": "Badajoz",
+      "university": "Universidad de Extremadura",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "aa174d1d-b5c7-5f16-aece-51901ad90b5a",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Badajoz",
+      "university": "Universidad de Extremadura",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "19a0db6f-61f7-5e4b-92e1-65834028062c",
+      "center": "Escuela Universitaria (ERAM)",
+      "official_code": null,
+      "province": "Girona",
+      "university": "Universidad de Girona",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "ac37190f-22ab-55f2-8b4f-83518bbb6862",
+      "center": "Escuela Universitaria Formatic Barcelona",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Girona",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cc35a535-c00c-5376-9cca-4b37f3dfe572",
+      "center": "Escuela Universitaria Mediterráneo",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Girona",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "62a64248-d9c5-51b8-9cdc-30fa0f63f77a",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Girona",
+      "university": "Universidad de Girona",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "25c3c246-65da-57e3-aeaa-5a3e89921878",
+      "center": "Facultad de Turismo",
+      "official_code": null,
+      "province": "Girona",
+      "university": "Universidad de Girona",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "0744c848-df48-5f1d-b1aa-c341e30a2b96",
+      "center": "Escuela Técnica Superior de Ingenierías Informática y de Telecomunicación",
+      "official_code": null,
+      "province": "Granada",
+      "university": "Universidad de Granada",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "36fcc99b-779a-54c2-9bc8-d0606af67f28",
+      "center": "Facultad de Ciencias de la Educación y del Deporte de Melilla",
+      "official_code": null,
+      "province": "Melilla",
+      "university": "Universidad de Granada",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "580a7752-d94c-5078-ac5a-c21c25c1c8ec",
+      "center": "Facultad de Ciencias de la Salud de Ceuta",
+      "official_code": null,
+      "province": "Ceuta",
+      "university": "Universidad de Granada",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e381570e-f0d3-540a-bb68-f360010e8b4a",
+      "center": "Facultad de Ciencias de la Salud de Melilla",
+      "official_code": null,
+      "province": "Melilla",
+      "university": "Universidad de Granada",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "025b8e66-2b10-52db-8846-834866fcb63b",
+      "center": "Facultad de Ciencias Sociales y Jurídicas de Melilla",
+      "official_code": null,
+      "province": "Melilla",
+      "university": "Universidad de Granada",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8b188a3a-057f-55d2-93d8-60cb3b695623",
+      "center": "Facultad de Educación, Economía y Tecnología de Ceuta",
+      "official_code": null,
+      "province": "Ceuta",
+      "university": "Universidad de Granada",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "aad7ad56-55b1-5d18-bba9-3212c213dc14",
+      "center": "Facultad de Filosofía y Letras",
+      "official_code": null,
+      "province": "Granada",
+      "university": "Universidad de Granada",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "425c3922-6ff5-564b-9f6c-3f2c90dca7ef",
+      "center": "Centro Universitario Sagrada Familia (Úbeda)",
+      "official_code": null,
+      "province": "Jaén",
+      "university": "Universidad de Jaén",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f56f9634-7ef3-5c17-b698-5442db9033c8",
+      "center": "Escuela Politécnica Superior (Jaén)",
+      "official_code": null,
+      "province": "Jaén",
+      "university": "Universidad de Jaén",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "628a04ef-5fc4-58b1-ac7b-aa90a7d725dd",
+      "center": "Escuela Politécnica Superior (Linares)",
+      "official_code": null,
+      "province": "Jaén",
+      "university": "Universidad de Jaén",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3c3f475e-b812-59e6-a530-92517b80f996",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "official_code": null,
+      "province": "Jaén",
+      "university": "Universidad de Jaén",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f0aa54b4-e0f3-5406-aa57-401becf07c48",
+      "center": "Escuela Politécnica Superior de Ingeniería",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "acb78eec-db79-5e37-a692-61bb66d94edb",
+      "center": "Escuela Superior de Ingeniería y Tecnología",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "10c8a660-749d-539c-9323-0d0dbc31c066",
+      "center": "Escuela Superior de Turismo Iriarte",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "336b214d-0e4e-5951-8dad-9d28faa933a4",
+      "center": "Escuela Técnica Superior de Náutica, Máquinas y Radioelectrónica Naval",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "747b9d3a-77dc-5042-a53c-8c386ad6a1ed",
+      "center": "Escuela Universitaria de Enfermería Ntra. Sra. de la Candelaria",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fb7f132f-05dd-5701-9bf1-db14dd19cee8",
+      "center": "Escuela Universitaria de Estudios Empresariales",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9de5d70d-6dfb-56be-8c66-5a4fe897d281",
+      "center": "Escuela Universitaria de Turismo de Santa Cruz de Tenerife",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9a2679e4-f25b-55f2-bcf9-9d269bb072f1",
+      "center": "Facultad de Bellas Artes",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "50e90f1e-41b7-58f1-8d22-851dd70d678d",
+      "center": "Facultad de Ciencias",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6ea0900a-6a72-5a14-95bf-ff851fb5c715",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "67b6e839-8110-597c-97ef-3cf5e7985065",
+      "center": "Facultad de Ciencias Sociales y de la Comunicación",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "84e97282-5cf4-5563-94bb-7b01be145336",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4d1eb0af-fe93-5fdc-975b-acf5e43e82cb",
+      "center": "Facultad de Economía, Empresa y Turismo",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ce2918ec-8553-5ce5-b553-1b036d129a3e",
+      "center": "Facultad de Educación",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5edc7d5e-fe4a-5755-8853-b0844079f517",
+      "center": "Facultad de Enfermería",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "affa8e93-5038-5b3d-b8fd-e7175183286e",
+      "center": "Facultad de Farmacia",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8f33039b-afbb-5cc3-b8a2-76e394ea7d58",
+      "center": "Facultad de Humanidades",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "954a465c-10c9-519d-b4a9-b3400ece9588",
+      "center": "Facultad de Psicología y Logopedia",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7f3502d7-0c8f-5694-9991-879a645076be",
+      "center": "Escuela Técnica Superior de Ingeniería Industrial",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "774f25a8-bc93-519c-9491-08936fa579ed",
+      "center": "Facultad de Ciencia y Tecnología de la Universidad de La Rioja",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "99cfec8f-8ffa-5516-af3b-f83af6b2798b",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5c8ca129-a9ff-55be-aa19-ff2eac46ca48",
+      "center": "Facultad de Ciencias Empresariales",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1d7337b7-710a-57a5-b338-75c82ecb7c88",
+      "center": "Facultad de Ciencias Jurídicas y Sociales",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6964d27c-b3bd-5ded-824c-4d7821a1adcd",
+      "center": "Facultad de Letras y de la Educación",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "93443f15-48dc-5177-915e-fa55cdda4d98",
+      "center": "Escuela de Grados",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de las Hespérides",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "69fbfd28-2314-5bc6-b1cd-afcaed0f9ca1",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8429e8c1-5b25-5c68-9e68-bf878f430388",
+      "center": "Escuela Universitaria ADEMA",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1f37c7c2-41c6-5133-8fd7-47e9560e3d3f",
+      "center": "Escuela Universitaria de Hostelería de las Illes Balears",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b3beb7f1-52ff-52af-bd6a-70d91240bdf6",
+      "center": "Escuela Universitaria de Turismo del Consejo Insular de Eivissa y Formentera",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3125cbbe-f5c7-58d0-b634-9017b3e8641f",
+      "center": "Escuela Universitaria de Turismo Felipe Moreno",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "323745be-ae76-5b7d-8ba4-40a1572f0343",
+      "center": "Facultad de Ciencias",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b6dcd92a-1d4b-50a0-8c4c-8570fbfb3971",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d691c019-f524-554e-9f65-fea03e8c2b2e",
+      "center": "Facultad de Derecho. Sede Universitaria de Eivissa y Formentera",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d80ef3ff-1e4c-5323-a04f-28457d74402c",
+      "center": "Facultad de Derecho. Sede Universitaria de Menorca",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2a198f81-db4a-574d-8a55-761ced2f4007",
+      "center": "Facultad de Economía y Empresa",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3c72099b-ac53-5bd6-aef4-cdc20aa7724c",
+      "center": "Facultad de Educación",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fa2d2ac5-e9da-5c91-9cf1-93979a497427",
+      "center": "Facultad de Educación. Sede Universitaria de Eivissa y Formentera",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "68623f72-f910-5ba2-88ba-162d05280aa9",
+      "center": "Facultad de Educación. Sede Universitaria de Menorca",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d1091a51-a2b6-5b64-b37d-54dedbca4bf0",
+      "center": "Facultad de Enfermería y Fisioterapia",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c52351f9-3f5e-5843-8fc9-75b021f4a2c1",
+      "center": "Facultad de Enfermería y Fisioterapia. Sede Universitaria de Eivissa y Formentera",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cba2127f-f090-533d-93fe-00aa245dea4c",
+      "center": "Facultad de Enfermería y Fisioterapia. Sede Universitaria de Menorca",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2b1e98fb-ef5f-5f1c-b92e-5bb83b3e3bd5",
+      "center": "Facultad de Filosofía y Letras",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "88377709-4a92-5112-afba-e55fbe27e8f3",
+      "center": "Facultad de Medicina",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f61cb8ac-f3e8-515d-b6a9-66c779e76836",
+      "center": "Facultad de Psicología",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d6f6bea0-ece3-5b3e-8b8b-83a6df3e26b6",
+      "center": "Facultad de Turismo",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8c5fc023-e804-5ecd-94c7-a394a123553d",
+      "center": "Escuela de Arquitectura",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4de306a8-b3d9-5434-b471-bd68d302192f",
+      "center": "Escuela de Ingeniería de Telecomunicación y Electrónica",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a6e6f8a9-9fce-59eb-89cb-6a3b14a4f50d",
+      "center": "Escuela de Ingeniería Informática",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f2604d19-3d05-5a3b-8f9d-fad2058c8ceb",
+      "center": "Escuela de Ingenierías Industriales y Civiles",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "38b7ecc8-7b28-5ba2-9626-e2437d61bdb5",
+      "center": "Escuela Universitaria de Turismo de Lanzarote",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "77789daf-e10b-5ba7-88d5-a9bb0f0c98ef",
+      "center": "Estructura Teleformación ULPGC",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2a0d4673-de2b-50cb-a325-1a792df3358e",
+      "center": "Facultad de Ciencias de la Actividad Física y del Deporte",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5b62d896-516b-50db-910b-69d677ad22b9",
+      "center": "Facultad de Ciencias de la Educación",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "57322b91-7e21-5089-8d8b-4b29acce05da",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a2589829-409d-545c-95ec-04809d9b3bad",
+      "center": "Facultad de Ciencias de la Salud. Sección Fuerteventura",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "69087e18-f404-5703-8ae5-654bce768198",
+      "center": "Facultad de Ciencias de la Salud. Sección Lanzarote",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "40a72a86-a542-535a-a9c4-8001a2daf2e8",
+      "center": "Facultad de Ciencias del Mar",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5feb8d52-5246-5f7f-85ec-90d71fbeafc8",
+      "center": "Facultad de Ciencias Jurídicas",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cdb81bff-26bc-5ee9-a154-6a6b0e7cb8ee",
+      "center": "Facultad de Economía, Empresa y Turismo",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "70fd5a24-45a2-57bd-b38f-e2257b735a40",
+      "center": "Facultad de Filología",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "360c7dd2-4a9e-5477-b332-733f0b2af6bf",
+      "center": "Facultad de Geografía e Historia",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ab057ab8-70f3-5a6a-ab59-b0856d8a19dd",
+      "center": "Facultad de Traducción e Interpretación",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2657dd2e-ba7a-5580-abea-ed13f3e22d67",
+      "center": "Facultad de Veterinaria",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2caf0055-5ee9-5aef-964c-bbbccd99c2e8",
+      "center": "Escuela de Ingeniería Agraria y Forestal",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "97da7321-9ebb-5e81-b750-b0bcb2e685af",
+      "center": "Escuela de Ingeniería Agraria y Forestal. Extensión Ponferrada",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e5d31dc5-aa62-5dc5-85f0-252fae0da9f4",
+      "center": "Escuela de Ingenierías Industrial, Informática y Aeroespacial",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9ca6309a-42ad-5460-a865-6c5010caf24b",
+      "center": "Escuela Superior y Técnica de Ingeniería Agraria. Extensión Ponferrada",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "dcd9b6fa-11e1-5b27-ab3a-6672d2c79bb8",
+      "center": "Escuela Superior y Técnica de Ingenieros de Minas",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8642e2ac-e577-5eeb-81eb-3fac3d134542",
+      "center": "Escuela Superior y Técnica de Ingenieros de Minas. Extensión Ponferrada",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4ac60104-87eb-5f9d-b842-5a7a4e483e6f",
+      "center": "Escuela Universitaria de Trabajo Social Ntra. Sra. del Camino",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "de7c8db2-9a40-5c18-acbd-a9e00cc0f2fa",
+      "center": "Facultad de Ciencias Biológicas y Ambientales",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2ff3463b-7bd3-53d9-ba55-3e374d00fa94",
+      "center": "Facultad de Ciencias de la Actividad Física y del Deporte",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "27f9abd0-1207-5ddd-a69c-e8f9916c4427",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "96f33c78-6945-5e55-8af0-e80d88bae814",
+      "center": "Facultad de Ciencias de la Salud. Extensión Ponferrada",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "214ce767-df7f-53ca-892f-68dbbb3cf0ac",
+      "center": "Facultad de Ciencias del Trabajo",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "09dcc376-77fb-5389-87eb-f7f5979c7209",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "528ce585-8d2c-5f8c-b07f-c69742a3d232",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f076684b-9bd4-5ef1-82f1-a3ba51728c50",
+      "center": "Facultad de Educación",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "434e123a-11ec-5538-a8a9-c1b84f2b8116",
+      "center": "Facultad de Filosofía y Letras",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ceb02294-314f-50b3-8f7a-6108f9470c0c",
+      "center": "Facultad de Veterinaria",
+      "official_code": null,
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f40757bc-76c3-5a91-81f3-f9d6685b0d6c",
+      "center": "Centro Universitario EAE",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Lleida",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "e1f0a105-3cad-55b4-b0d3-27414ff83182",
+      "center": "Escuela Técnica Superior de Ingeniería Agroalimentaria y Forestal y de Veterinaria",
+      "official_code": null,
+      "province": "Lleida",
+      "university": "Universidad de Lleida",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "abe88554-eab7-57d6-bb94-da24adf0f48d",
+      "center": "Escuela Universitaria de Relaciones Laborales",
+      "official_code": null,
+      "province": "Lleida",
+      "university": "Universidad de Lleida",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "52cc8fb3-6864-5bb5-9521-823ea3977e2a",
+      "center": "Facultad de Enfermería  y Fisioterapia",
+      "official_code": null,
+      "province": "Lleida",
+      "university": "Universidad de Lleida",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "5cb75b12-7cd3-524a-b8a8-5cf2c65d56e1",
+      "center": "Instituto Nacional de Educación Física de Cataluña",
+      "official_code": null,
+      "province": "Lleida",
+      "university": "Universidad de Lleida",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f30b2fa4-6274-5bf6-97a0-8ff5179ebe20",
+      "center": "Centro de Enfermería Virgen de la Paz (Ronda)",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad de Málaga",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "50a63482-edab-51d6-9bc3-44cc9226c43a",
+      "center": "Centro de Magisterio María Inmaculada (Antequera)",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad de Málaga",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "06ec7c01-4e43-5e06-82de-bb5bec524992",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad de Málaga",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "daa907ac-b23a-5669-b02c-0fdbe90eb2e0",
+      "center": "Escuela Universitaria de Enfermería",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4f0f7054-bc53-500f-b3a1-01b7c06b83fa",
+      "center": "Facultad de Bellas Artes",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "69d7566a-761a-51fe-8a83-3735663b3036",
+      "center": "Facultad de Biología",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "afc38d8e-adac-575f-93f8-76c6b61df4ab",
+      "center": "Facultad de Ciencias del Deporte",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "edd6edcc-e5dc-57e0-bc31-4c82715d4d75",
+      "center": "Facultad de Ciencias Sociosanitarias",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e78c6aa4-b0da-5a2f-bba1-26e88773b85d",
+      "center": "Facultad de Comunicación y Documentación",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e4850b47-e59f-5caa-a127-a931ed6c68a9",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "29642898-1979-579c-8322-e097ce123f9c",
+      "center": "Facultad de Economía y Empresa",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c01dde17-d8fc-50d5-80d6-5b5b634c89eb",
+      "center": "Facultad de Educación",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cda25e19-5424-5a0b-ad5c-b31d9be7bb06",
+      "center": "Facultad de Enfermería",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f240e714-08f1-5715-99c6-25abd3373e17",
+      "center": "Facultad de Farmacia",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b3f92c21-a16e-542e-816b-2e547c4b6a5b",
+      "center": "Facultad de Filosofía",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "76f7b1c2-5b81-5036-a3b3-39fad55fc407",
+      "center": "Facultad de Informática",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6eeea5d5-1da3-5010-b548-84da4ce5cc5e",
+      "center": "Facultad de Letras",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1a1a825b-bff0-5554-b9ad-d37b5556b23e",
+      "center": "Facultad de Matemáticas",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cb859eed-25ae-5a4c-8ea2-2ae995b646af",
+      "center": "Facultad de Medicina",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "72700537-2737-543c-a629-59313e51221f",
+      "center": "Facultad de Óptica y Optometría",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bc1e23ff-baf4-529d-b04d-c65229c848aa",
+      "center": "Facultad de Psicología y Logopedia",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ec4547fc-af32-5b4b-bfe5-3deab6b09ec1",
+      "center": "Facultad de Química",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1abc0f43-b7fa-56cb-b63f-031fc6cb84cb",
+      "center": "Facultad de Relaciones Laborales y Recursos Humanos",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8911f80b-1c95-51b0-a62b-a906d4821f03",
+      "center": "Facultad de Trabajo Social",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "81ee4831-c58f-5b3c-b31e-2af7d3f3a2e0",
+      "center": "Facultad de Turismo",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "219c0b26-9983-5ee3-a4ce-350af63f3331",
+      "center": "Facultad de Veterinaria",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "97e05bfe-0ffd-51ae-a4ef-7b6e6c7f69f9",
+      "center": "ISEN Centro Universitario",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "45bbb8a3-dc89-526f-bb50-eeeeaf1ff4f8",
+      "center": "Escuela de Ingeniería",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "43d94b46-5192-5485-80ab-4705753d80c3",
+      "center": "Escuela Técnica Superior de Arquitectura",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "632f1dd9-6d82-5e9e-876b-67ec4802a856",
+      "center": "Facultad de Ciencias",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b4e32279-68b6-5236-845c-643c9a51c03c",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f9429a32-2b60-5079-858a-5947feb7e629",
+      "center": "Facultad de Comunicación",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5f9b842f-c2bb-5f09-874f-87744993cb93",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0df2710b-dec1-52d9-b2c7-b94f5247702a",
+      "center": "Facultad de Educación y Psicología",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e8ee82e2-896f-593f-89d6-864c38230da3",
+      "center": "Facultad de Enfermería",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7ae363c7-3910-5839-bd5b-034dada24bf1",
+      "center": "Facultad de Farmacia y Nutrición",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1b63185d-325b-5897-9adc-9333c94bf679",
+      "center": "Facultad de Filosofía y Letras",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3e83d3f7-743a-5298-9977-e4cb7d79d812",
+      "center": "Facultad de Medicina",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "727c28bd-ec9d-52f3-a61f-c6b6f7729fec",
+      "center": "ISSA - School of Applied Management. Campus de Pamplona",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "33a65372-00f5-5502-b947-acf063f32eca",
+      "center": "Escuela de Ingeniería Informática",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a5ecd1e3-9aaa-5261-baa0-58ee20e41986",
+      "center": "Escuela Politécnica de Ingeniería de Gijón",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0069c170-b2dc-5061-aa0f-3018a009e585",
+      "center": "Escuela Politécnica de Mieres",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e2b274a0-cfe3-52be-9644-ab0b04431f66",
+      "center": "Facultad de Ciencias",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d3899275-22bb-5948-a68d-3a505ce416bf",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e8c88295-651f-51da-bf06-678c41d5b455",
+      "center": "Facultad de Enfermería de Gijón",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d8ffe8a2-8051-5ccf-a1ef-b5aa7f119038",
+      "center": "Facultad de Filosofía y Letras",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d0bc9493-6702-53e8-a21f-7d3de30b36af",
+      "center": "Facultad de Medicina y Ciencias de la Salud",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0068c46d-6d3e-5967-a04c-0c62518cff89",
+      "center": "Facultad de Psicología",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9e99a8cb-9bef-574a-8506-d9000a3ff4f8",
+      "center": "Facultad Padre Ossó",
+      "official_code": null,
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "92f380a8-5623-5866-b170-730cbea4689e",
+      "center": "Centro Universitario de Formación de la Policía Nacional, O.A.",
+      "official_code": null,
+      "province": "Ávila",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e27d3248-7773-5529-83b1-d9dc12571c03",
+      "center": "Escuela Aeronáutica Adventia (European College of Aeronautics)",
+      "official_code": null,
+      "province": "Salamanca",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b8f92864-3073-569b-b43e-c2d0f8634a7e",
+      "center": "Escuela Politécnica Superior de Ávila",
+      "official_code": null,
+      "province": "Ávila",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b0919cf7-e1db-566a-a173-8bc8befd68be",
+      "center": "Escuela Politécnica Superior de Zamora",
+      "official_code": null,
+      "province": "Zamora",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6e8e9cc1-4ca1-5b8f-a6f5-b64d8a265716",
+      "center": "Escuela Técnica Superior de Ingeniería Industrial",
+      "official_code": null,
+      "province": "Salamanca",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7a3158e0-e2cd-5929-a958-150e996324a9",
+      "center": "Escuela Universitaria de Enfermería de Ávila",
+      "official_code": null,
+      "province": "Ávila",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "35c25fd3-a074-5f31-b7ac-f37297149326",
+      "center": "Escuela Universitaria de Enfermería SACYL",
+      "official_code": null,
+      "province": "Zamora",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c5399f00-1c99-589e-9a57-9eef513b7e86",
+      "center": "Escuela Universitaria de Relaciones Laborales",
+      "official_code": null,
+      "province": "Zamora",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "45d1028a-2cee-5a8a-aa58-e97f73a0bd32",
+      "center": "Facultad de Ciencias de la Educación",
+      "official_code": null,
+      "province": "Zamora",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "692f5054-1a0e-545d-ab63-fc89669bee9a",
+      "center": "Facultad de Educación y Turismo",
+      "official_code": null,
+      "province": "Ávila",
+      "university": "Universidad de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "639da9ca-a553-5be4-a7c9-506d78e43a3c",
+      "center": "Centro Superior de Hostelería de Galicia (CSHG)",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f10b1f7a-e41f-5f8e-8c03-2d5bd70d4187",
+      "center": "Escuela Técnica Superior de Ingeniería",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a1fa0a15-631b-5712-9358-0f4e9bd043ac",
+      "center": "Escuela Universitaria de Enfermería",
+      "official_code": null,
+      "province": "Lugo",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7973fdbe-fc91-5927-88fa-4a663eb41f65",
+      "center": "Escuela Universitaria de Relaciones Laborales",
+      "official_code": null,
+      "province": "Lugo",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6a308e34-c479-5e44-9a4b-e48a73930d43",
+      "center": "Escuela Universitaria de Trabajo Social",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3c2b973e-cecc-5b50-9ea5-0ba5cbcec4a9",
+      "center": "Facultad de Administración y Dirección de Empresas",
+      "official_code": null,
+      "province": "Lugo",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6be4c80f-d59a-5b39-9669-d361230a25f9",
+      "center": "Facultad de Ciencias de la Comunicación",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "18c22aae-d980-53d1-9ff9-ac54ce462003",
+      "center": "Facultad de Enfermería",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "df54ca35-1cd8-5780-9e7a-2b6a55e3bd2b",
+      "center": "Facultad de Humanidades",
+      "official_code": null,
+      "province": "Lugo",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4c35ab39-28d4-5655-9a52-6b2ede22a0b7",
+      "center": "Facultad de Medicina y Odontología",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a70a3c33-3965-5d94-8028-27f532cdaba8",
+      "center": "Facultad de Óptica y Optometría",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ed3df856-da47-5dfe-a740-35f380bcd25a",
+      "center": "Facultad de Relaciones Laborales",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1c17b293-b787-57c6-8eb8-8b8565c5566b",
+      "center": "Facultad de Veterinaria",
+      "official_code": null,
+      "province": "Lugo",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "36d00edc-f8e7-5301-9712-d8aff7419eb4",
+      "center": "Centro de Enfermería San Juan de Dios",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad de Sevilla",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "886dddb5-a921-527d-968e-9393aea14f48",
+      "center": "Centro de Estudios Universitarios Cardenal Spínola",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad de Sevilla",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4ef24be9-69dd-5ec3-911a-97a20fde1134",
+      "center": "Facultad de Biología",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad de Sevilla",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6c250f25-bfd8-58df-9347-026b0f13d537",
+      "center": "BAU, Centro Universitario de Artes y Diseño",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Vic-Universidad Central de Cataluña",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "aa40b2dc-f19c-5d67-a779-020c8e0ec033",
+      "center": "ESERP, The Barcelona School of Business and Social Science",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Vic-Universidad Central de Cataluña",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "23244ee9-11cf-512c-9923-c6784e84a062",
+      "center": "Facultad de Ciencias de la Salud de Manresa",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Vic-Universidad Central de Cataluña",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "5d87573d-9ad2-56c1-8c80-fbb8aa523d4a",
+      "center": "Facultad de Ciencias Sociales de Manresa",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Vic-Universidad Central de Cataluña",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "90b640ec-7f4b-5066-94bd-38a766bcd305",
+      "center": "Facultad de Ciencias, Tecnología e Ingenierías",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Vic-Universidad Central de Cataluña",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "d3e9bba9-3403-5f7c-b093-5c702fc43238",
+      "center": "Facultad de Educación, Traducción, Deportes y Psicología",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad de Vic-Universidad Central de Cataluña",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "2323db90-2609-5c0a-9898-e9a86067a8fb",
+      "center": "Centro Universitario de la Defensa en la Escuela Naval Militar de Marín",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6dd6f02b-8bf9-5a76-903f-eacbe16857ab",
+      "center": "Escuela de Ingeniería Aeronáutica y del Espacio",
+      "official_code": null,
+      "province": "Ourense",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9a1ea01d-baad-585b-8ee6-5335abb12fa0",
+      "center": "Escuela de Ingeniería de Telecomunicación",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e97750ce-ed93-5cf0-b827-cfda70291309",
+      "center": "Escuela de Ingeniería Forestal",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "817bbb22-2cac-5c4b-85a5-fc5d302bb303",
+      "center": "Escuela de Ingeniería Industrial",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "24d9a3ff-c8c6-5882-948c-62d063849330",
+      "center": "Escuela Superior de Ingeniería Informática",
+      "official_code": null,
+      "province": "Ourense",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "532be6ca-0945-5926-975b-4da5f1fbcfca",
+      "center": "Escuela Universitaria de Enfermería Meixoeiro",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "413c699b-6ab3-5805-b906-d7630661415c",
+      "center": "Escuela Universitaria de Enfermería (Ourense)",
+      "official_code": null,
+      "province": "Ourense",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3632eedd-404c-5669-810f-3c1d6924ca7e",
+      "center": "Escuela Universitaria de Enfermería (Pontevedra)",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9b6cb230-7011-59a1-a480-8e86a10500e6",
+      "center": "Escuela Universitaria de Enfermería Povisa",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9d294ab8-7aba-5a21-b73f-d376fbe536ef",
+      "center": "Escuela Universitaria de Profesorado de E.G.B. María Sedes Sapientiae",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d39f7966-5bcb-57d3-90af-f3a796b82cdf",
+      "center": "Facultad de Bellas Artes",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "dc3426c4-a889-5f4e-9959-419b1ddec26a",
+      "center": "Facultad de Ciencias",
+      "official_code": null,
+      "province": "Ourense",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8a632a72-3e23-5057-b1cf-e56f9818e1c5",
+      "center": "Facultad de Ciencias de la Educación y del Deporte",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3df42584-3b5a-50eb-8b5d-01d339b767d5",
+      "center": "Facultad de Ciencias Empresariales y Turismo",
+      "official_code": null,
+      "province": "Ourense",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f01a8469-197d-5feb-a14c-be3cba400447",
+      "center": "Facultad de Comercio",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3aef8c00-e71e-5b80-b387-b01ad09712d6",
+      "center": "Facultad de Comunicación",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bdb0761d-38d7-5017-bd3b-82d211132b36",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Ourense",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6aa4b682-3993-5564-b561-7f3997a023bd",
+      "center": "Facultad de Dirección y Gestión Pública",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9bf82de1-5af8-50a6-ae24-2b43537ac204",
+      "center": "Facultad de Diseño",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c548f15a-20db-5b91-b801-560e0b9be106",
+      "center": "Facultad de Educación y Trabajo Social",
+      "official_code": null,
+      "province": "Ourense",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c53b4d73-6c7b-5a47-831b-c5a4214f053c",
+      "center": "Facultad de Fisioterapia",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e68a7c4c-586e-5cb9-be43-d687876ab018",
+      "center": "Facultad de Historia",
+      "official_code": null,
+      "province": "Ourense",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "79e336db-0a96-563e-b872-407515342433",
+      "center": "Facultad de Relaciones Internacionales",
+      "official_code": null,
+      "province": "Ourense",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0646c380-dbf6-5fc4-bda0-c4d94c3122cc",
+      "center": "Instituto de Educación Superior Intercontinental de la Empresa (Ieside)",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "066b87d0-ace4-5519-a1b6-8a3fdff611a4",
+      "center": "Centro Universitario de la Defensa",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f36ae907-86d8-5531-ba36-9a9065fb3e92",
+      "center": "Escuela de Ingeniería y Arquitectura",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "22a36eab-eecd-5c71-a68d-30b0cfc43619",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Huesca",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3f336c84-bc95-5808-abb2-d8c28c38a17d",
+      "center": "Escuela Universitaria de Enfermería Hospital General Obispo Polanco",
+      "official_code": null,
+      "province": "Teruel",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "daa1bc37-84ad-51a6-aaf5-b81584ecb87b",
+      "center": "Escuela Universitaria de Enfermería Hospital General San Jorge",
+      "official_code": null,
+      "province": "Huesca",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "55e63560-1edd-5080-a5fe-92ef3bfed965",
+      "center": "Escuela Universitaria de Turismo",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3f113caf-7dd8-5a2d-9572-b1abac72f557",
+      "center": "Escuela Universitaria Politécnica",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "69f2ec8e-1db7-5666-9463-808c8d7934ff",
+      "center": "Escuela Universitaria Politécnica",
+      "official_code": null,
+      "province": "Teruel",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "93ec3621-45ec-5442-a5ef-fd48a02d571f",
+      "center": "Facultad de Ciencias",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d9dd0802-3e68-58f1-8d4f-089b80a7b78d",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e3d47674-1e76-50d4-8f2b-742166d64689",
+      "center": "Facultad de Ciencias de la Salud y del Deporte",
+      "official_code": null,
+      "province": "Huesca",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6df80f90-8b97-5040-8a8f-bf2ed203e9dd",
+      "center": "Facultad de Ciencias Humanas y de la Educación",
+      "official_code": null,
+      "province": "Huesca",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "255f8be9-e3e4-5aa4-87a0-814cec8c89c1",
+      "center": "Facultad de Ciencias Sociales y Humanas",
+      "official_code": null,
+      "province": "Teruel",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fa000342-47be-569b-a170-e5e8a0618f64",
+      "center": "Facultad de Economía y Empresa",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "dd0d70ef-0e76-5035-9095-b24580bfe404",
+      "center": "Facultad de Empresa y Gestión Pública",
+      "official_code": null,
+      "province": "Huesca",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8f6e234b-4841-5d2b-9eab-6e37771d0d42",
+      "center": "Escuela de Ingeniería en Sistemas de Información",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad del Atlántico Medio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "23fedd4d-929c-51ae-bee9-2eedd13d92c0",
+      "center": "Facultad de Ciencias de la Educación",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad del Atlántico Medio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c597a911-e8de-5d00-8b86-31856b8608a5",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad del Atlántico Medio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "04e95da1-c4c8-5940-9440-5af33ab85dc3",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad del Atlántico Medio",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "76e0f1b3-0b30-501a-a749-0a5853d49895",
+      "center": "Escuela de Ingeniería de Bilbao",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "01153499-a07e-56a7-9d59-a2112e5c12d9",
+      "center": "Escuela de Ingeniería de Guipuzcoa",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1c42ee7e-bf8f-52f6-86f3-eb6b3baf11cf",
+      "center": "Escuela de Ingeniería de Guipuzcoa. Sección Eibar",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c000ee6a-6b1c-5b74-93b9-eab472c9b575",
+      "center": "Escuela de Ingeniería Dual de Elgoibar",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "14e499cc-728b-563d-9ae0-5f4e10a340d2",
+      "center": "Escuela Universitaria de Enfermería de Vitoria-Gasteiz",
+      "official_code": null,
+      "province": "Araba/Álava",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "dab7af83-202e-58f8-9675-25ea1b66d731",
+      "center": "Escuela Universitaria de Estudios Empresariales de la Camara de Comercio, Industria y Navegación",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "403cdd7d-314f-5ffb-894b-2c96302138b0",
+      "center": "Facultad de Bellas Artes",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6555b897-1722-5bcd-be5c-1d3c2cf5e766",
+      "center": "Facultad de Ciencia y Tecnología",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0ae1fa33-f368-522f-ad32-3d8f82084313",
+      "center": "Facultad de Ciencias Sociales y de la Comunicación",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2d8da41b-8fce-5597-9693-5acabdf16984",
+      "center": "Facultad de Derecho. Sección Bizkaia",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f98b9ba7-1e0d-50ab-86a5-1e55384fe3e5",
+      "center": "Facultad de Economía y Empresa",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "02feaa93-877a-5813-bf25-100667043937",
+      "center": "Facultad de Economía y Empresa. Sección Álava",
+      "official_code": null,
+      "province": "Araba/Álava",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9a3792b7-da71-5050-b5b2-e316376f61c4",
+      "center": "Facultad de Economía y Empresa. Sección Guipuzcoa",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ffdb8e39-ff3a-5ae3-bedd-ad421755885d",
+      "center": "Facultad de Educación de Bilbao",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "545d996e-6483-53eb-b795-f86ed830a332",
+      "center": "Facultad de Educación, Filosofía y Antropología",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4e8b251f-6435-54dc-83b9-820f5d976653",
+      "center": "Facultad de Farmacia",
+      "official_code": null,
+      "province": "Araba/Álava",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7a583daa-c82a-5b4c-a968-9bcaabd83b1e",
+      "center": "Facultad de Letras",
+      "official_code": null,
+      "province": "Araba/Álava",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9a007b85-2419-5eef-9273-7337a64e183c",
+      "center": "Facultad de Medicina y Enfermería",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7d97795a-bf5f-5abd-bf72-2c8e42e6129b",
+      "center": "Facultad de Medicina y Enfermería. Sección Guipuzcoa",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0a01e933-ade8-5050-ac96-288c87d91d8d",
+      "center": "Facultad de Psicología",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "87ef0c0d-0aa5-5c48-9635-d98e8c598c0f",
+      "center": "Facultad de Química",
+      "official_code": null,
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ffd27a63-1787-51c1-8289-1cc41bdc4651",
+      "center": "Facultad de Relaciones Laborales y Trabajo Social",
+      "official_code": null,
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f7cff27d-1416-5ee0-9585-8256478331de",
+      "center": "Facultad de Relaciones Laborales y Trabajo Social. Sección Álava",
+      "official_code": null,
+      "province": "Araba/Álava",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000001",
+      "center": "Escuela Demo de Ingeniería",
+      "official_code": "DEMO-CENTER",
+      "province": null,
+      "university": "Universidad Demo AAAhoraQue",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b72a0675-8783-5a6b-b6aa-7d1994c4bb56",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Araba/Álava",
+      "university": "Universidad Euneiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4a501247-3b80-5582-b7b7-a6bd1d6889a4",
+      "center": "Facultad de Nuevas Tecnologías Interactivas",
+      "official_code": null,
+      "province": "Araba/Álava",
+      "university": "Universidad Euneiz",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a01d5ba4-6491-5527-b0e0-1ba6df44df53",
+      "center": "Escuela Politécnica",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Europea de Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0ca98042-bc63-5b39-a365-05849861c47b",
+      "center": "Facultad de Ciencias Biomédicas y Deporte",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Europea de Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "06ec841c-bb10-5ff3-b1c3-e3f24609901a",
+      "center": "Facultad de Ciencias Sociales",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Europea de Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "20f4a022-3185-5d92-b970-9f293e233d7b",
+      "center": "Universidad Europea de Andalucía",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Europea de Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "81a3feb5-6e8d-5aae-9d7b-0029309fab6d",
+      "center": "Escuela de Arquitectura",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad Europea de Canarias",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5790226e-a704-52a0-a5e3-309e292aea4b",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad Europea de Canarias",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "dde2a25c-734a-5d41-b786-fc6015a0ac0a",
+      "center": "Facultad de Ciencias Sociales",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad Europea de Canarias",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b73e9f02-dae0-59e5-b85c-39546c8fea7d",
+      "center": "Centro de Educación Superior Valencia",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Europea de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "95c41d3b-118f-5d23-9389-46db5a65ace7",
+      "center": "Escuela de Arquitectura, Ingeniería, Ciencia y Computación-STEAM. Campus Villaviciosa y Alcobendas",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Europea de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "85dcfd46-c589-55d8-9719-9dd5314a088d",
+      "center": "Facultad de Ciencias Biomédicas y de la Salud. Campus Villaviciosa y Alcobendas",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Europea de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bdde463a-f91f-5225-baed-525481ba34b5",
+      "center": "Facultad de Ciencias Económicas, Empresariales y de la Comunicación",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Europea de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7b910f74-7c17-50bb-9e3e-8b0e6777b6ec",
+      "center": "Facultad de Ciencias Jurídicas, Educación y Humanidades. Campus Villaviciosa y Alcobendas",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Europea de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b8f53a13-058a-5ebd-8f8f-5bd40dba01b6",
+      "center": "Facultad de Diseño y Tecnologías Creativas",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Europea de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4938cac5-fc8b-5ee3-87b1-df2f6a38b1e8",
+      "center": "Facultad de Medicina, Salud y Deportes. Campus Villaviciosa y Alcobendas",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Europea de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bfbe3ab5-3250-54ee-b6fb-c6c83a4c9d48",
+      "center": "Escuela de Ciencias, Ingeniería y Diseño",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Europea de Valencia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cbeb2d07-0476-50f0-a95c-6caa4442ed19",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Europea de Valencia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a478fb00-bbd7-506a-a7f3-97167959b572",
+      "center": "Facultad de Ciencias Sociales",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Europea de Valencia",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e915c207-ba03-5d40-b6d1-56e5942b8ed8",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Cantabria",
+      "university": "Universidad Europea del Atlántico",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d3af744b-c8c4-5063-868c-679f36d7fa6f",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Cantabria",
+      "university": "Universidad Europea del Atlántico",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fa15128c-9794-5e34-a4a4-4d3f670c330f",
+      "center": "Facultad de Ciencias Sociales y Humanidades",
+      "official_code": null,
+      "province": "Cantabria",
+      "university": "Universidad Europea del Atlántico",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "81b83de4-7632-54d0-bfca-87a709bcef01",
+      "center": "Escuela Politécnica Superior",
+      "official_code": null,
+      "province": "Valladolid",
+      "university": "Universidad Europea Miguel de Cervantes",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0bebc818-16de-52fc-a886-d222495d9fcb",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Valladolid",
+      "university": "Universidad Europea Miguel de Cervantes",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ab2301e1-6d8e-5fb3-a860-289551a899c7",
+      "center": "Facultad de Ciencias Sociales",
+      "official_code": null,
+      "province": "Valladolid",
+      "university": "Universidad Europea Miguel de Cervantes",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5055251d-57df-590b-b5a5-6b1feef30f8c",
+      "center": "Facultad de Ciencias de la Salud (FCS)",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad Fernando Pessoa-Canarias (UFP-C)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f610ea41-4f80-58d7-863c-b96a93f0207b",
+      "center": "Facultad de Ciencias Humanas y Sociales (FCHS)",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad Fernando Pessoa-Canarias (UFP-C)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "486ff6b6-ec1a-5257-846c-f80c799732f0",
+      "center": "Facultad de Ciencias y Tecnología (FCT)",
+      "official_code": null,
+      "province": "Las Palmas",
+      "university": "Universidad Fernando Pessoa-Canarias (UFP-C)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0e80555c-41c9-5b37-ba08-022155f85163",
+      "center": "Facultad de Administración de Empresas y Derecho (Campus de A Coruña)",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad Intercontinental de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d0b23503-6066-5cde-a126-a0cdb5bf0fa1",
+      "center": "Facultad de Administración de Empresas y Derecho (Campus de Vigo)",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad Intercontinental de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1a9d10e4-6170-58ac-a14b-b1a255d19b88",
+      "center": "Facultad de Ciencia, Tecnología y Gestión de la Salud (Campus de A Coruña)",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad Intercontinental de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5cbeb82d-22c3-599e-aaba-6db6cfec94df",
+      "center": "Facultad de Ciencia, Tecnología y Gestión de la Salud (Campus de Vigo)",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad Intercontinental de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e30c6bc1-23b4-559c-9ef2-6ab6a8abaf68",
+      "center": "Facultad de Ingeniería y Tecnología Empresarial (Campus de A Coruña)",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad Intercontinental de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "abcc4736-d123-5271-ab82-8de7ca80ba14",
+      "center": "Facultad de Ingeniería y Tecnología Empresarial (Campus de Vigo)",
+      "official_code": null,
+      "province": "Pontevedra",
+      "university": "Universidad Intercontinental de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ace2d512-2995-51ef-a4e2-8f20f821bd05",
+      "center": "Facultad de Ciencias de la Educación",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Internacional de Catalunya",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "1ec886df-f5b1-59df-9bf8-11ca70b73603",
+      "center": "EAE Madrid Centro Universitario",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Internacional de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "67ccc65c-2e91-527c-8994-a2e294496321",
+      "center": "Escuela Superior de Ingeniería, Ciencia y Tecnología",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Internacional de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ad2fed40-546d-5337-8d61-47b406287f9d",
+      "center": "Facultad de Ciencias de la Educación",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Internacional de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6efe5353-4441-5e6c-a9e8-7c433de13696",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Internacional de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ebd75bd9-cee5-5edb-ba75-84328001849d",
+      "center": "Facultad de Ciencias Jurídicas y Relaciones Internacionales",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Internacional de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ba2a66bb-5092-56c4-9d67-d44e51999a89",
+      "center": "Facultad de Ciencias Sociales Aplicadas y de la Comunicación",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Internacional de la Empresa",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4ac18ca7-027d-5323-abbc-46fb8dc6c616",
+      "center": "Escuela Superior de Ingeniería y Tecnología",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad Internacional de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f2adb5a2-ce84-5077-b7ad-aebddbd488f3",
+      "center": "Facultad de Artes y Ciencias Sociales",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad Internacional de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e3d9f2e7-130e-5429-81c8-f80f3e649522",
+      "center": "Facultad de Ciencias de la Educación y Humanidades",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad Internacional de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bf2b64eb-dd58-5217-b197-5bc48fc563cc",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad Internacional de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0b3adfc0-0cef-5866-918a-e8262dd86dbc",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad Internacional de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d3d146f3-8a91-5ead-bcc0-5a286bdb4698",
+      "center": "Facultad de Economía y Empresa",
+      "official_code": null,
+      "province": "La Rioja",
+      "university": "Universidad Internacional de la Rioja",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "32917314-8fce-51ab-af7f-355f79cf40c5",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Internacional Villanueva",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0d4bebd4-5d98-5b77-a171-947876127416",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Internacional Villanueva",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9d0006b4-7da3-5f00-8abd-143caec407a9",
+      "center": "Escuela Superior de Tecnología y Ciencias Experimentales",
+      "official_code": null,
+      "province": "Castellón/Castelló",
+      "university": "Universidad Jaume I de Castellón",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "65be49cc-166a-56c8-9a11-899fd765bcf8",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Castellón/Castelló",
+      "university": "Universidad Jaume I de Castellón",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "af1e087f-6a64-59b8-aae2-83a85b33ebf9",
+      "center": "Facultad de Ciencias Humanas y  Sociales",
+      "official_code": null,
+      "province": "Castellón/Castelló",
+      "university": "Universidad Jaume I de Castellón",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "133b5252-6360-5046-959c-5401cb143e59",
+      "center": "Facultad de Ciencias Jurídicas y Económicas",
+      "official_code": null,
+      "province": "Castellón/Castelló",
+      "university": "Universidad Jaume I de Castellón",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e736486c-b5e7-5003-b671-3b9456f2f50a",
+      "center": "Escuela Técnica Superior de Ingeniería (Sede de Sevilla)",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3c5b73d1-01f0-5260-a356-42402ed207cb",
+      "center": "Facultad de Ciencias de la Salud (Sede de Córdoba)",
+      "official_code": null,
+      "province": "Córdoba",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1829bae5-b265-57d2-9c80-a852252b4455",
+      "center": "Facultad de Ciencias de la Salud (Sede de Sevilla)",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0efe2b3e-4a41-55f2-a1b7-1df1d0c51437",
+      "center": "Facultad de Ciencias Económicas y Empresariales. (Sede de Córdoba)",
+      "official_code": null,
+      "province": "Córdoba",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d08076f5-1285-5c5d-854c-fb47dd27e80b",
+      "center": "Facultad de Ciencias Económicas y Empresariales. (Sede de Sevilla)",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e5987de7-3bcb-506d-83bf-6651303973ff",
+      "center": "Facultad de Ciencias Jurídicas y Políticas (Sede de Córdoba)",
+      "official_code": null,
+      "province": "Córdoba",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3ab2a9e0-cd3f-5852-b386-60e89d7dc0b5",
+      "center": "Facultad de Ciencias Jurídicas y Políticas (Sede de Sevilla)",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c527fa98-f649-5b73-a0be-b173fea6eac8",
+      "center": "Facultad de Ciencias Sociales y Humanas (Sede de Córdoba)",
+      "official_code": null,
+      "province": "Córdoba",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "399044aa-bfa8-5310-8f89-a561994c12aa",
+      "center": "Facultad de Ciencias Sociales y Humanas (Sede de Sevilla)",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "408e397e-5e36-548e-8f58-446b8ed25e79",
+      "center": "Facultad de Comunicación y Artes (Sede de Córdoba)",
+      "official_code": null,
+      "province": "Córdoba",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "314d5bd0-24a4-5825-ad31-5dead92d3c7c",
+      "center": "Facultad de Comunicación y Artes (Sede de Sevilla)",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "019e2630-0904-517f-b9cf-88bee47a79cc",
+      "center": "Facultad de Psicología y Educación (Sede de Córdoba)",
+      "official_code": null,
+      "province": "Córdoba",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "82270be6-e253-5b68-865c-f93e99f7a5f0",
+      "center": "Facultad de Psicología y Educación (Sede de Sevilla)",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad Loyola Andalucía",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6cdbb8dc-9ef3-5677-bd93-5dc6bd2aed4b",
+      "center": "Escuela Politécnica Superior de Elche",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3b134b67-3370-53fe-8796-489f0c1e22df",
+      "center": "Escuela Politécnica Superior de Orihuela",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "5b9bbc9d-1ed5-5529-8f70-46869009dcf8",
+      "center": "Escuela Superior de Gestión Comercial y Marketing (ESIC-VALENCIA)",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "fe3de77a-a86d-55be-a2a5-2101f106157b",
+      "center": "Facultad de Bellas Artes de Altea",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c2e23d5a-f95a-513f-a405-67adbfa89e9d",
+      "center": "Facultad de Ciencias Experimentales",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "eb87caa4-4a49-5fb6-aebb-ba5220695a82",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "695aed5e-663e-51b4-b14c-a19ca765e9a6",
+      "center": "Facultad de Ciencias Sociales y Jurídicas de Orihuela",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1f1abbab-ba0e-56da-bfe1-e83782581ee1",
+      "center": "Facultad de Ciencias Sociosanitarias",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8d04fb90-2618-5619-a5bf-9a35ee52bf63",
+      "center": "Facultad de Farmacia",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1af67d0b-1fcc-5fb8-8283-548843c91ba0",
+      "center": "Facultad de Medicina",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c5602c47-bbe7-5b4f-b2c0-74e12dd893a9",
+      "center": "Instituto Mediterráneo de Estudios de Protocolo",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "43cc1356-5d08-55f3-8122-e039a273ba2b",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad Pablo de Olavide",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bb8efec4-a750-51e0-89ef-20197b24229b",
+      "center": "Facultad del Deporte",
+      "official_code": null,
+      "province": "Sevilla",
+      "university": "Universidad Pablo de Olavide",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "896e3a75-8cd9-5c3c-8a25-e3a2b824bff2",
+      "center": "Centro Universitario de la Defensa",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Politécnica de Cartagena",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3e5a2ca3-501e-530e-a496-9223fbd93870",
+      "center": "Escuela Técnica Superior de Arquitectura y Edificación",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Politécnica de Cartagena",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "31decd5f-56dc-548a-9485-512dc0d345ea",
+      "center": "Escuela Técnica Superior de Ingeniería Agronómica",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Politécnica de Cartagena",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c8ada4b9-3af2-54f1-abda-71a5c5a20259",
+      "center": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos e Ingeniería de Minas",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Politécnica de Cartagena",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0cb1bba4-0a47-5f7f-ab77-1898c42cf3fc",
+      "center": "Escuela Técnica Superior de Ingeniería de Telecomunicación",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Politécnica de Cartagena",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bf18bd7f-9778-52ae-bc43-9a23b38ab167",
+      "center": "Escuela Técnica Superior de Ingeniería Industrial",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Politécnica de Cartagena",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "58b3ab6c-1271-5c64-88e8-9a6f61c6e24f",
+      "center": "Escuela Técnica Superior de Ingeniería Naval y Oceánica",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Politécnica de Cartagena",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "735ddc43-ba7d-5369-825a-55dc0fbfead0",
+      "center": "Facultad de Ciencias de la Empresa",
+      "official_code": null,
+      "province": "Murcia",
+      "university": "Universidad Politécnica de Cartagena",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "abdf1b33-dcd4-5518-bcd1-18d3dadfffdd",
+      "center": "Centro Universitario EAE",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "55925492-d546-5205-8857-76291df4ef65",
+      "center": "Centro Universitario Euncet",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "39b8b8c2-53b8-5316-92e7-a5c4a2a1a0f1",
+      "center": "Escuela Politécnica Superior de Ingenieria de Vilanova i la Geltrú",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "a1b687c0-240f-5c6f-937e-2321f4c8c799",
+      "center": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos de Barcelona",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "73c19453-936e-5238-a04b-36863d900f57",
+      "center": "Escuela Técnica Superior de Ingeniería de Telecomunicación",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cce07607-be32-5e34-a290-1a9be75181d5",
+      "center": "Escuela Universitaria Politécnica de Mataró",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7dfe1dc3-b47e-5b71-8c21-8cf42180a48e",
+      "center": "Facultad de Informática",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b1198f3a-8dc8-56bc-a7d8-bf8d6f9c2328",
+      "center": "Facultad de Náutica",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c2102e33-5ea9-5efb-924d-d17010bba28c",
+      "center": "Escuela Técnica Superior de Ingenieros de Caminos, Canales y Puertos",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Politécnica de Madrid",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "fee77358-4a74-5f07-9272-81dfa4d5930f",
+      "center": "Escuela Técnica Superior de Ingenieros en Topografía, Geodesia y Cartografía",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Politécnica de Madrid",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e57eca79-7c1d-52f4-ae10-4b603990523f",
+      "center": "Departamento de Medicina y Ciencias de la Vida",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Pompeu Fabra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "09de668a-ce20-5a13-8b24-7a0d72f8c881",
+      "center": "Facultad de Traducción y Ciencias del Lenguaje",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Pompeu Fabra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7771b4bf-d1f0-5353-b338-6d9dca82cc5b",
+      "center": "Hospital del Mar Escuela Superior de Enfermería",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Pompeu Fabra",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "d116e997-e941-5cec-ab42-61a35e07f329",
+      "center": "Centro de Enseñanza Superior Alberta Giménez",
+      "official_code": null,
+      "province": "Illes Balears",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8aa34d76-1417-533d-8f33-e9175d7abb14",
+      "center": "Escuela de Ingeniería Agrícola y Agroambiental (INEA)",
+      "official_code": null,
+      "province": "Valladolid",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "65f734c4-770c-527f-b469-3c6e68d069f1",
+      "center": "Escuela Técnica Superior de Ingeniería (ICAI)",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a8285031-786f-5fc9-bd21-8b06c62e344e",
+      "center": "Escuela Universitaria de Enfermería y Fisioterapia San Juan de Dios",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "10f3e6e8-f9ed-567f-a769-403dceedaaf8",
+      "center": "Facultad de Ciencias Económicas y Empresariales (ICADE)",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b6ddec4a-5406-58ae-b0d0-5313525ce66b",
+      "center": "Facultad de Ciencias Humanas y Sociales",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a72e5739-f032-55bc-882d-f386a8ac50f2",
+      "center": "Facultad de Derecho  (ICADE)",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4c0888e2-9a7e-5590-87ad-fb93fca588ac",
+      "center": "Madrid Culinary Campus (MACC)",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "24c8db0c-b4a3-54ae-9b9b-42956bf9cf16",
+      "center": "Centro de Enseñanza Superior Escuni",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Pontificia de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "16da8e5b-ddde-541b-bb74-cde4e2d31a4e",
+      "center": "Escuela Superior de Ingeniería y Arquitectura",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Pontificia de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8bd98f19-c4b1-5ad2-a932-949c8fe4986f",
+      "center": "Facultad de Ciencias Humanas y Sociales",
+      "official_code": null,
+      "province": "Salamanca",
+      "university": "Universidad Pontificia de Salamanca",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "400d5622-9efc-5878-a17a-6f3bd7e11a2b",
+      "center": "Escuela Técnica Superior de Ingeniería Agronómica y Biociencias",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad Pública de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "06628a29-e183-540f-b7a2-ae0107475346",
+      "center": "Escuela Técnica Superior de Ingeniería Industrial, Informática y Telecomunicación",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad Pública de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8098e779-e428-5321-945f-5d36ba43d5d9",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad Pública de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "9d4e4bbf-59ca-5388-985f-8a0f4e54e2a2",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad Pública de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "64390d50-105e-5ff6-8afd-5a32f058330a",
+      "center": "Facultad de Ciencias Humanas, Sociales y de la Educación",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad Pública de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "38830e0c-86a7-50ff-bbaf-b3953551aa8e",
+      "center": "Facultad de Ciencias Jurídicas",
+      "official_code": null,
+      "province": "Navarra",
+      "university": "Universidad Pública de Navarra",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "14eee176-31e6-5f0d-8dee-b4d87b7de380",
+      "center": "Escuela Superior de Administración y Dirección de Empresas ESADE",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Ramon Llull",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cf776e67-9596-5ce0-87e7-25462073cf2d",
+      "center": "Escuela Técnica Superior de Arquitectura La Salle",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Ramon Llull",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "d0409f1f-0b53-54db-9f1f-377a5ba3c49f",
+      "center": "Facultad de Ciencias de la Salud Blanquerna",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Ramon Llull",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "933d8816-3859-564e-8da5-69eba2062cf6",
+      "center": "Facultat de Comunicació i Relacions Internacionals Blanquerna/Blanquerna School of Communication and International Relations/Facultad de Comunicación y Relaciones Internacionales Blanquerna",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Ramon Llull",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f258cd6d-f849-5930-8224-79a1d197f434",
+      "center": "Facultat de Filosofia La Salle / Facultad de Filosofía La Salle / La Salle Faculty of Philosophy",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Ramon Llull",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "b01b36ce-bb6b-5087-8450-a3e12f7ce722",
+      "center": "La Salle International School of Commerce and Digital Economy/Facultat Internacional de Comerç i Economia Digital La Salle/Facultad Internacional de Comercio y Economía Digital La Salle",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Ramon Llull",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "22816e9b-5de6-598e-ba8c-29ad508d97fa",
+      "center": "Escuela Superior de Gestión Empresarial y Marketing (ESIC)",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad Rey Juan Carlos",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ef3e487d-b3ce-545f-83be-20fd2214dcee",
+      "center": "Centro de Estudios Superiores de la Aviación (CESDA)",
+      "official_code": null,
+      "province": "Tarragona",
+      "university": "Universidad Rovira I Virgili",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c9fec412-d6c8-5b8d-bb8d-ec51598a2988",
+      "center": "Escuela Universitaria de la Salud y el Deporte Terres de l´Ebre (EUSES-TE)",
+      "official_code": null,
+      "province": "Tarragona",
+      "university": "Universidad Rovira I Virgili",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0583c4b6-34ea-5f4a-b33b-aef91af523e1",
+      "center": "Escuelas de Estudios Superiores ESIC",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Rovira I Virgili",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "2356c054-a520-528f-af6d-717d0da70681",
+      "center": "Facultad de Ciencias de la Educación y Psicología",
+      "official_code": null,
+      "province": "Tarragona",
+      "university": "Universidad Rovira I Virgili",
+      "reason": "multiple_locations"
+    },
+    {
+      "id": "9669006f-5e17-533f-a721-8b958a284c1f",
+      "center": "Instituto de Gestión Empresarial y Management (IGEMA)",
+      "official_code": null,
+      "province": "Barcelona",
+      "university": "Universidad Rovira I Virgili",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "85de1d5b-9a5c-5066-bbd4-3936218d589d",
+      "center": "Centro de Estudios Superiores Universitarios de Galicia (CESUGA)",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidad San Jorge",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "739c7743-74cd-566d-84fe-ddc6052f536c",
+      "center": "Escuela de Arquitectura y Tecnología",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad San Jorge",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "15981cd3-8978-5622-86c7-8b441ea4805d",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad San Jorge",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "765396bd-f1b7-5427-b3fa-1d67448f3691",
+      "center": "Facultad de Comunicación y Ciencias Sociales",
+      "official_code": null,
+      "province": "Zaragoza",
+      "university": "Universidad San Jorge",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ee357368-a73b-5ab3-8204-eaf6557ff0d9",
+      "center": "Real Centro Universitario Escorial-María Cristina",
+      "official_code": null,
+      "province": "Madrid",
+      "university": "Universidad San Pablo-CEU",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "308cb009-8a69-59a0-a616-5517d6533b50",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Tecnológica Atlántico-Mediterráneo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "25bfcc82-c88d-5fae-a5ac-8fa121e4920b",
+      "center": "Facultad de Empresa Digital, Tecnología y Derecho",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Tecnológica Atlántico-Mediterráneo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cb93f9ee-6971-5a9f-8ec1-96b1b8b63638",
+      "center": "Facultad de Humanidades y Ciencias Sociales",
+      "official_code": null,
+      "province": "Málaga",
+      "university": "Universidad Tecnológica Atlántico-Mediterráneo",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7847f82a-978f-5940-8b51-0396de6c29f9",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad Tecnológica de las Islas Canarias",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "beff780f-6de9-56eb-b18d-c44903451e64",
+      "center": "Facultad de Economía y Empresa",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad Tecnológica de las Islas Canarias",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "964195e3-fa4a-5c73-9230-e7f742d9dfcb",
+      "center": "Facultad de Educación y Psicología",
+      "official_code": null,
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad Tecnológica de las Islas Canarias",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3473ad9a-a080-577d-8674-157034897c2b",
+      "center": "Escuela Politécnica de Ingeniería de Ferrol",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "279725f8-713b-5206-86d3-77acd46bfded",
+      "center": "Escuela Técnica Superior de Arquitectura",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "20752140-dd86-51c9-a301-8d1440369174",
+      "center": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "933d5b37-37d4-58e2-b7f6-3da5922b579c",
+      "center": "Escuela Técnica Superior de Náutica y Máquinas",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4bb8fbb9-7320-5a9d-8a3a-523f7e5384dc",
+      "center": "Escuela Universitaria de Arquitectura Técnica",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "72c1f3a7-e8b2-5738-b73c-82cc4c5b0d53",
+      "center": "Escuela Universitaria de Diseño Industrial",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "92e16c9b-a95c-5be8-b24c-f47185b55040",
+      "center": "Escuela Universitaria de Enfermería A Coruña",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7ce0a0fc-654b-58ff-bc7d-3909d62cfacc",
+      "center": "Escuela Universitaria de Relaciones Laborales",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "77dbb29e-3a5f-5675-bcbd-1483c5f575a0",
+      "center": "Facultad de Ciencias",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8abed6b4-5a3f-5bcf-949f-e708f836a389",
+      "center": "Facultad de Ciencias de la Comunicación",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "145276c9-fe5d-5037-82cb-b3fda2f8a4af",
+      "center": "Facultad de Ciencias de la Educación",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "aa0445ed-fa9e-5c0c-ae5c-0f7636776614",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d3e17387-9df0-5695-afb7-95059b19f005",
+      "center": "Facultad de Ciencias del Deporte y la Educación Física",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "277e70de-fc2b-57ea-b91f-2fb491274225",
+      "center": "Facultad de Ciencias del Trabajo",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c8201b95-f431-57a0-bdb2-82d8d939e855",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "dabb0c6a-64ce-59d1-8160-d7937f8147cb",
+      "center": "Facultad de Economía y Empresa",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ed2a2555-baf9-5373-932b-53cdd583b528",
+      "center": "Facultad de Enfermería y Podología",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "26607b78-31c4-5a01-baed-b5d4cb41904b",
+      "center": "Facultad de Filología",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c9ba0e89-dfa4-5aca-9284-e38625992db8",
+      "center": "Facultad de Fisioterapia",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ee93ec2a-b087-5b06-b287-079e1ecff4ea",
+      "center": "Facultad de Humanidades y Documentación",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e8dda82b-eedb-56df-b6a3-2d8d229062ca",
+      "center": "Facultad de Informática",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7dfa7fb8-8b00-5418-905c-40cc95f7dd2d",
+      "center": "Facultad de Sociología",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6d6719c3-f28f-536c-8673-60ac304ff408",
+      "center": "Facultad de Turismo",
+      "official_code": null,
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "1feff258-9cc1-5061-a580-67ba454b8cec",
+      "center": "Centro Florida Universitaria",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "dbadb6e3-097e-5409-aaa5-f290dd191d10",
+      "center": "Centro Universitario EDEM",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d1f194b2-03bf-572f-bf8a-76cd366d281a",
+      "center": "Escuela Técnica Superior de Ingeniería",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "301b6d8f-ddb4-5b17-9594-d4f122732f6c",
+      "center": "Facultad de Ciencias Biológicas",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "e4597c53-67ee-5696-b430-60250b154628",
+      "center": "Facultad de Ciencias de la Actividad Física y el Deporte",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3da452a4-3483-5856-aaf7-58a0f1d76cb1",
+      "center": "Facultad de Ciencias Matemáticas",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "633daa7a-aa72-5ac2-9be2-a24336802439",
+      "center": "Facultad de Ciencias Sociales",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8899cd40-dd59-531a-b323-fa66c204b035",
+      "center": "Facultad de Derecho",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "df2ee478-adc0-5e88-95a5-8b18e1f5b04a",
+      "center": "Facultad de Economía",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "43a18a9b-ae7e-55dc-b7ac-bc66ac085c3a",
+      "center": "Facultad de Farmacia y Ciencias de la Alimentación",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "ce532606-298c-5156-8b6e-3467a9f37821",
+      "center": "Facultad de Filología, Traducción y Comunicación",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c5e69007-b268-568f-8b2d-6dbf235ef67b",
+      "center": "Facultad de Filosofía y Ciencias de la Educación",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b105b898-080b-5bba-a9dc-59429c298aab",
+      "center": "Facultad de Física",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a286bc5f-276d-5ce8-8a73-f6c88b596c6f",
+      "center": "Facultad de Geografía e Historia",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "cc2731de-dc0b-5b85-bbe8-1f6287d54432",
+      "center": "Facultad de Medicina y Odontología",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "35728153-d8bc-59c7-902b-df22434e53e6",
+      "center": "Facultad de Psicología y Logopedia",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "a7b82b77-c485-533f-8331-ab9e9cf3133d",
+      "center": "Facultad de Química",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "65beb619-68f2-5199-8e64-39fdd8e774fe",
+      "center": "Facultat de Fisioteràpia",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "bfdac882-f472-5ff1-aec5-7f1eef6486a5",
+      "center": "Facultat de Formació del Professorat",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "eb8c0394-d665-5f30-9ca8-4278165d8a8e",
+      "center": "Facultat d´Infermeria i Podologia",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "8331f386-bc47-52e7-894d-2c0897930c34",
+      "center": "Escuela Superior de Ingeniería, Ciencia y Tecnología",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Internacional Valenciana",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "134b5b07-d06b-570f-bef0-94c35f01b663",
+      "center": "Facultad de Artes, Humanidades y Comunicación",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Internacional Valenciana",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "6d4567a4-538c-556d-a007-a5b11010801d",
+      "center": "Facultad de Ciencias de la Educación",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Internacional Valenciana",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d866fbf5-1e19-58a5-95cd-fcf7e797ec92",
+      "center": "Facultad de Ciencias de la Salud",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Internacional Valenciana",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "f73a1d09-c8ed-5a79-9136-93a530d14ac5",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Internacional Valenciana",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "3ba56b03-d52f-57e5-9f46-40f19959ee96",
+      "center": "Centro Florida Universitaria",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "c614d95f-2b49-5de4-8e13-8580bd41f2b0",
+      "center": "Centro Universitario EDEM",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "313f34ea-4459-5247-b974-110c0cf95b3f",
+      "center": "Escuela Politécnica Superior de Alcoy",
+      "official_code": null,
+      "province": "Alicante/Alacant",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "71cf757a-25db-5ab5-9054-f9f7ba56acb4",
+      "center": "Escuela Politécnica Superior de Gandía",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "df555002-28c3-5957-a04b-3d80d12f0197",
+      "center": "Escuela Técnica Superior de Arquitectura",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7fe81da4-07b8-50c2-ba48-1d5624bb2652",
+      "center": "Escuela Técnica Superior de Ingeniería Aeroespacial y Diseño Industrial",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "7de5534d-277c-564b-aca1-5dd555079225",
+      "center": "Escuela Técnica Superior de Ingeniería Agronómica y del Medio Natural",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d5c33684-86a4-59e1-a759-b79b60de24a7",
+      "center": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "d7302840-518e-54d3-b4be-bb4f49f5a912",
+      "center": "Escuela Técnica Superior de Ingeniería de Edificación",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0cb5376b-d56f-5063-a756-f4cbf512d749",
+      "center": "Escuela Técnica Superior de Ingeniería de Telecomunicación",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "0ac42b35-db50-5b95-b4e6-fe4fb6deeead",
+      "center": "Escuela Técnica Superior de Ingeniería Geodésica, Cartográfica y Topográfica",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "802c381a-ca4e-5c4e-998b-6efc673e77fe",
+      "center": "Escuela Técnica Superior de Ingeniería Industrial",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "4b161719-f480-5525-90d7-3732f6a9d173",
+      "center": "Escuela Técnica Superior de Ingeniería Informática",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "b92d8f47-de42-5698-8f85-02b594bf7642",
+      "center": "Facultad de Administración y Dirección de Empresas",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    },
+    {
+      "id": "80cc9c6d-d8c3-560d-b5c8-7b20077fc79e",
+      "center": "Facultad de Bellas Artes San Carlos",
+      "official_code": null,
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_documented_match"
+    }
+  ]
+}

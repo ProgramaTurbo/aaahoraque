@@ -1,0 +1,5 @@
+{
+  "sourceUrl": "https://sig.asturias.es/servicios/rest/services/Visor/Educacion/MapServer/2/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+  "retrievedAt": "2026-12-05T13:03:04.603Z",
+  "sha256": "ccdf81d200d471828dc048619864a50d67648bf42d1cb6a7276eee3dceefcb93"
+}

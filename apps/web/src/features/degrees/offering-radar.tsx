@@ -6,12 +6,13 @@ function point(index: number, value: number) {
   return { x: 180 + Math.cos(angle) * value, y: 165 + Math.sin(angle) * value };
 }
 
-export function OfferingRadar({ offering, activeCriteria }: { offering: DegreeSummary; activeCriteria?: string[] }) {
+export function OfferingRadar({ offering, activeCriteria, color = "var(--color-degree-bright)", embedded = false }: { offering: DegreeSummary; activeCriteria?: string[]; color?: string; embedded?: boolean }) {
   const values = chartCriteria.map(({ key }) => criterionChartValue(offering, key, activeCriteria));
   const complete = values.every(({ value }) => value !== null);
-  return <figure className="info-card info-card-degree space-y-4 p-5" aria-label={`Perfil de afinidad de ${offering.degree.name}`}>
-    <figcaption>
-      <h3 className="font-display text-xl">{offering.degree.name}</h3>
+  const Heading = embedded ? "h4" : "h3";
+  return <figure className={embedded ? "min-w-0 space-y-4" : "min-w-0 space-y-4 border-t border-gray-200 p-5 first:border-0 md:border-t-0 md:border-l"} aria-label={`Perfil de afinidad de ${offering.degree.name}`}>
+    <figcaption className={embedded ? "md:min-h-28" : undefined}>
+      <Heading className="font-display text-xl">{offering.degree.name}</Heading>
       <p className="mt-1 text-sm">Perfil de afinidad de su mejor oferta · {offering.university.name}</p>
     </figcaption>
     <svg viewBox="0 0 360 315" className="mx-auto w-full max-w-lg" aria-hidden="true">
@@ -29,15 +30,15 @@ export function OfferingRadar({ offering, activeCriteria }: { offering: DegreeSu
       {complete && <polygon points={values.map(({ value }, index) => {
         const p = value === null ? { x: 180, y: 165 } : point(index, value);
         return `${p.x},${p.y}`;
-      }).join(" ")} className="fill-[var(--color-degree-bright)]/50 stroke-[var(--color-degree-bright)]" strokeWidth={2} />}
+      }).join(" ")} fill={color} fillOpacity={0.5} stroke={color} strokeWidth={2} />}
       {!complete && <polyline points={values.flatMap(({ value }, index) => {
         if (value === null) return [];
         const p = point(index, value); return [`${p.x},${p.y}`];
-      }).join(" ")} fill="none" className="stroke-[var(--color-degree-bright)]" strokeWidth={2} />}
+      }).join(" ")} fill="none" stroke={color} strokeWidth={2} />}
       {values.map(({ value }, index) => {
         if (value === null) return null;
         const p = point(index, value);
-        return <circle key={chartCriteria[index].key} cx={p.x} cy={p.y} r={4} className="fill-[var(--color-degree-bright)]" />;
+        return <circle key={chartCriteria[index].key} cx={p.x} cy={p.y} r={4} fill={color} />;
       })}
     </svg>
     <dl className="grid gap-3 text-sm sm:grid-cols-3">

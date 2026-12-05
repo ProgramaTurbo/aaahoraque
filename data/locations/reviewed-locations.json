@@ -1,0 +1,20 @@
+[
+  {
+    "latitude": 40.4402647,
+    "longitude": -3.8339056,
+    "name": "Campus de la Universidad Francisco de Vitoria",
+    "address": "Carretera de Pozuelo a Majadahonda, km 1,800, Pozuelo de Alarcón",
+    "osmUrl": "https://www.openstreetmap.org/way/29337964",
+    "precision": "campus",
+    "sourceUrl": "https://gestiona3.madrid.org/bvirtual/BVCM051771.pdf#page=11",
+    "centerId": "2feac489-4829-5a4e-b2ed-021581548a90",
+    "university": "Universidad Francisco de Vitoria",
+    "center": "Facultad de Ciencias de la Salud",
+    "province": "Madrid",
+    "locationName": "Campus de la Universidad Francisco de Vitoria",
+    "sourceName": "Universidad Francisco de Vitoria · Revisión de dirección y cartografía OSM",
+    "verificationMethod": "manual_review",
+    "sourceRecordId": "https://www.openstreetmap.org/way/29337964",
+    "retrievedAt": "2026-12-05T12:06:08.393Z"
+  }
+]

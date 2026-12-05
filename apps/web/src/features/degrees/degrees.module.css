@@ -1,0 +1,66 @@
+.surface {
+  color: var(--color-fg);
+}
+
+.surface :global(.info-card) {
+  border-radius: 1rem;
+}
+
+.surface :where(button, a, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--color-degree);
+  outline-offset: 3px;
+}
+
+.surface :where(input[type="radio"], input[type="checkbox"], input[type="range"]) {
+  accent-color: var(--color-degree);
+}
+
+.surface :where(input[type="radio"], input[type="checkbox"]) {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+.surface progress {
+  display: block;
+  width: 100%;
+  height: 0.5rem;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  appearance: none;
+  background: var(--color-border);
+  color: var(--color-degree-fill);
+}
+
+.surface progress::-webkit-progress-bar {
+  border-radius: 999px;
+  background: var(--color-border);
+}
+
+.surface progress::-webkit-progress-value {
+  border-radius: 999px;
+  background: var(--color-degree-fill);
+}
+
+.surface progress::-moz-progress-bar {
+  border-radius: 999px;
+  background: var(--color-degree-fill);
+}
+
+.surface meter {
+  height: 0.65rem;
+}
+
+.surface meter::-webkit-meter-bar {
+  border: 0;
+  background: var(--color-border);
+}
+
+.surface meter::-webkit-meter-optimum-value {
+  background: var(--color-degree-fill);
+}
+
+.surface meter::-moz-meter-bar {
+  background: var(--color-degree-fill);
+}

@@ -61,6 +61,17 @@ export async function getOrientationCandidates() {
     .orderBy(asc(degreeOfferings.id));
 }
 
+export async function getDegreeOffersByIds(ids: string[], database: Pick<typeof db, "select"> = db) {
+  if (!ids.length) return [];
+  return database.select({ id: degreeOfferings.id, modality: degreeOfferings.modality,
+    university: { id: universities.id, name: universities.officialName },
+    center: { id: academicCenters.id, name: academicCenters.officialName },
+    degree: { id: degrees.id, name: degrees.name, academicLevel: degrees.academicLevel }, province: academicCenters.province,
+  }).from(degreeOfferings).innerJoin(universities, eq(degreeOfferings.universityId, universities.id))
+    .innerJoin(degrees, eq(degreeOfferings.degreeId, degrees.id)).leftJoin(academicCenters, eq(degreeOfferings.academicCenterId, academicCenters.id))
+    .where(inArray(degreeOfferings.id, ids)).orderBy(asc(degreeOfferings.id));
+}
+
 export async function getDegreeCutoffs(offeringIds: string[]) {
   if (offeringIds.length === 0) return new Map();
   const rows = await db.execute<{ offering_id: string; academic_year: string | null; cutoff: string | null; university_type: string | null; center_type: string | null; foreign_language: boolean }>(sql`

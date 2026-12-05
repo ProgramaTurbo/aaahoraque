@@ -1,0 +1,2912 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Servicios UCAM - Campus de los Jerónimos</name>
+    <description/>
+    <Style id="icon-1513-0F9D58-labelson-nodesc">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1526-795548-labelson-nodesc">
+      <IconStyle>
+        <color>ff485579</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1526-E65100-labelson">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1531-673AB7-labelson">
+      <IconStyle>
+        <color>ffb73a67</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1577-880E4F-labelson">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1577-F9A825-labelson">
+      <IconStyle>
+        <color>ff25a8f9</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1604-F9A825-labelson">
+      <IconStyle>
+        <color>ff25a8f9</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1608-0288D1-normal">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1608-0288D1-highlight">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1608-0288D1">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1608-0288D1-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1608-0288D1-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1608-F9A825-labelson">
+      <IconStyle>
+        <color>ff25a8f9</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1608-FF5252-labelson">
+      <IconStyle>
+        <color>ff5252ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1648-E65100-labelson">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1657-0F9D58-labelson">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1657-A52714-labelson">
+      <IconStyle>
+        <color>ff1427a5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1670-4E342E-labelson">
+      <IconStyle>
+        <color>ff2e344e</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1686-C2185B-labelson">
+      <IconStyle>
+        <color>ff5b18c2</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1726-0288D1-labelson">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1726-673AB7-labelson">
+      <IconStyle>
+        <color>ffb73a67</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1726-A52714-labelson">
+      <IconStyle>
+        <color>ff1427a5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1726-F57C00-labelson">
+      <IconStyle>
+        <color>ff007cf5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1727-000000-labelson">
+      <IconStyle>
+        <color>ff000000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1727-673AB7-labelson">
+      <IconStyle>
+        <color>ffb73a67</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1735-673AB7-labelson">
+      <IconStyle>
+        <color>ffb73a67</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1773-C2185B-labelson">
+      <IconStyle>
+        <color>ff5b18c2</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1820-FBC02D-labelson">
+      <IconStyle>
+        <color>ff2dc0fb</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1845-880E4F-labelson-nodesc">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1845-F9A825-labelson">
+      <IconStyle>
+        <color>ff25a8f9</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1893-0288D1-labelson-nodesc">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1895-1A237E-normal">
+      <IconStyle>
+        <color>ff7e231a</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1895-1A237E-highlight">
+      <IconStyle>
+        <color>ff7e231a</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1895-1A237E">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1895-1A237E-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1895-1A237E-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-0288D1-labelson">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-labelson-nodesc">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-0F9D58-labelson">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-795548-labelson">
+      <IconStyle>
+        <color>ff485579</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-9C27B0-labelson">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-A52714-labelson">
+      <IconStyle>
+        <color>ff1427a5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-DB4436-nodesc-normal">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-DB4436-nodesc-highlight">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-DB4436-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-DB4436-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-DB4436-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-E65100-labelson">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-F57C00-labelson">
+      <IconStyle>
+        <color>ff007cf5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-FBC02D-labelson">
+      <IconStyle>
+        <color>ff2dc0fb</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="line-1267FF-5000-nodesc-normal">
+      <LineStyle>
+        <color>ffff6712</color>
+        <width>5</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-1267FF-5000-nodesc-highlight">
+      <LineStyle>
+        <color>ffff6712</color>
+        <width>7.5</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="line-1267FF-5000-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-1267FF-5000-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-1267FF-5000-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-0288D1-1200-89-normal">
+      <LineStyle>
+        <color>ffd18802</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>59d18802</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-0288D1-1200-89-highlight">
+      <LineStyle>
+        <color>ffd18802</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>59d18802</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-0288D1-1200-89">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-0288D1-1200-89-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-0288D1-1200-89-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-0F9D58-1200-92-normal">
+      <LineStyle>
+        <color>ff589d0f</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>5c589d0f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-0F9D58-1200-92-highlight">
+      <LineStyle>
+        <color>ff589d0f</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>5c589d0f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-0F9D58-1200-92">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-0F9D58-1200-92-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-0F9D58-1200-92-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-3949AB-1200-102-normal">
+      <LineStyle>
+        <color>ffab4939</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>66ab4939</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-3949AB-1200-102-highlight">
+      <LineStyle>
+        <color>ffab4939</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>66ab4939</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-3949AB-1200-102">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-3949AB-1200-102-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-3949AB-1200-102-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-3949AB-1200-77-normal">
+      <LineStyle>
+        <color>ffab4939</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4dab4939</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-3949AB-1200-77-highlight">
+      <LineStyle>
+        <color>ffab4939</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4dab4939</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-3949AB-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-3949AB-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-3949AB-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-795548-1200-77-normal">
+      <LineStyle>
+        <color>ff485579</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d485579</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-795548-1200-77-highlight">
+      <LineStyle>
+        <color>ff485579</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d485579</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-795548-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-795548-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-795548-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-795548-1200-77-nodesc-normal">
+      <LineStyle>
+        <color>ff485579</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d485579</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="poly-795548-1200-77-nodesc-highlight">
+      <LineStyle>
+        <color>ff485579</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d485579</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="poly-795548-1200-77-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-795548-1200-77-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-795548-1200-77-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-7CB342-1200-77-normal">
+      <LineStyle>
+        <color>ff42b37c</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d42b37c</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-7CB342-1200-77-highlight">
+      <LineStyle>
+        <color>ff42b37c</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d42b37c</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-7CB342-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-7CB342-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-7CB342-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-87CEAC-1200-255-normal">
+      <LineStyle>
+        <color>ffacce87</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>ffacce87</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-87CEAC-1200-255-highlight">
+      <LineStyle>
+        <color>ffacce87</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>ffacce87</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-87CEAC-1200-255">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-87CEAC-1200-255-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-87CEAC-1200-255-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-87CEAC-1200-77-normal">
+      <LineStyle>
+        <color>ffacce87</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4dacce87</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-87CEAC-1200-77-highlight">
+      <LineStyle>
+        <color>ffacce87</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4dacce87</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-87CEAC-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-87CEAC-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-87CEAC-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-9C27B0-1200-105-normal">
+      <LineStyle>
+        <color>ffb0279c</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>69b0279c</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-9C27B0-1200-105-highlight">
+      <LineStyle>
+        <color>ffb0279c</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>69b0279c</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-9C27B0-1200-105">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-9C27B0-1200-105-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-9C27B0-1200-105-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-9C27B0-1200-77-normal">
+      <LineStyle>
+        <color>ffb0279c</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4db0279c</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-9C27B0-1200-77-highlight">
+      <LineStyle>
+        <color>ffb0279c</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4db0279c</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-9C27B0-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-9C27B0-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-9C27B0-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-9FA8DA-1200-77-normal">
+      <LineStyle>
+        <color>ffdaa89f</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4ddaa89f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-9FA8DA-1200-77-highlight">
+      <LineStyle>
+        <color>ffdaa89f</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4ddaa89f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-9FA8DA-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-9FA8DA-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-9FA8DA-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-A1C2FA-1200-161-normal">
+      <LineStyle>
+        <color>fffac2a1</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>a1fac2a1</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-A1C2FA-1200-161-highlight">
+      <LineStyle>
+        <color>fffac2a1</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>a1fac2a1</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-A1C2FA-1200-161">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-A1C2FA-1200-161-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-A1C2FA-1200-161-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-A52714-1200-133-normal">
+      <LineStyle>
+        <color>ff1427a5</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>851427a5</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-A52714-1200-133-highlight">
+      <LineStyle>
+        <color>ff1427a5</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>851427a5</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-A52714-1200-133">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-A52714-1200-133-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-A52714-1200-133-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-B2EBF2-1200-77-normal">
+      <LineStyle>
+        <color>fff2ebb2</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4df2ebb2</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-B2EBF2-1200-77-highlight">
+      <LineStyle>
+        <color>fff2ebb2</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4df2ebb2</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-B2EBF2-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-B2EBF2-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-B2EBF2-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-BDBDBD-1200-77-normal">
+      <LineStyle>
+        <color>ffbdbdbd</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4dbdbdbd</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-BDBDBD-1200-77-highlight">
+      <LineStyle>
+        <color>ffbdbdbd</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4dbdbdbd</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-BDBDBD-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-BDBDBD-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-BDBDBD-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-C5E1A5-1200-77-nodesc-normal">
+      <LineStyle>
+        <color>ffa5e1c5</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4da5e1c5</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="poly-C5E1A5-1200-77-nodesc-highlight">
+      <LineStyle>
+        <color>ffa5e1c5</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4da5e1c5</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="poly-C5E1A5-1200-77-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-C5E1A5-1200-77-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-C5E1A5-1200-77-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-E65100-1200-77-nodesc-normal">
+      <LineStyle>
+        <color>ff0051e6</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d0051e6</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="poly-E65100-1200-77-nodesc-highlight">
+      <LineStyle>
+        <color>ff0051e6</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d0051e6</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="poly-E65100-1200-77-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-E65100-1200-77-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-E65100-1200-77-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-F48FB1-1200-77-normal">
+      <LineStyle>
+        <color>ffb18ff4</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4db18ff4</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-F48FB1-1200-77-highlight">
+      <LineStyle>
+        <color>ffb18ff4</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4db18ff4</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-F48FB1-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-F48FB1-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-F48FB1-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-F48FB1-1200-89-normal">
+      <LineStyle>
+        <color>ffb18ff4</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>59b18ff4</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-F48FB1-1200-89-highlight">
+      <LineStyle>
+        <color>ffb18ff4</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>59b18ff4</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-F48FB1-1200-89">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-F48FB1-1200-89-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-F48FB1-1200-89-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-F57C00-1200-77-normal">
+      <LineStyle>
+        <color>ff007cf5</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d007cf5</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-F57C00-1200-77-highlight">
+      <LineStyle>
+        <color>ff007cf5</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d007cf5</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-F57C00-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-F57C00-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-F57C00-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-F9A825-1200-92-normal">
+      <LineStyle>
+        <color>ff25a8f9</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>5c25a8f9</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-F9A825-1200-92-highlight">
+      <LineStyle>
+        <color>ff25a8f9</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>5c25a8f9</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-F9A825-1200-92">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-F9A825-1200-92-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-F9A825-1200-92-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-FBC02D-1200-77-normal">
+      <LineStyle>
+        <color>ff2dc0fb</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d2dc0fb</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-FBC02D-1200-77-highlight">
+      <LineStyle>
+        <color>ff2dc0fb</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d2dc0fb</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-FBC02D-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-FBC02D-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-FBC02D-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-FF5252-1200-77-normal">
+      <LineStyle>
+        <color>ff5252ff</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d5252ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-FF5252-1200-77-highlight">
+      <LineStyle>
+        <color>ff5252ff</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d5252ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-FF5252-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-FF5252-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-FF5252-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-FF5252-1200-94-normal">
+      <LineStyle>
+        <color>ff5252ff</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>5e5252ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-FF5252-1200-94-highlight">
+      <LineStyle>
+        <color>ff5252ff</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>5e5252ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-FF5252-1200-94">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-FF5252-1200-94-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-FF5252-1200-94-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-FFCC80-1200-77-normal">
+      <LineStyle>
+        <color>ff80ccff</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d80ccff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-FFCC80-1200-77-highlight">
+      <LineStyle>
+        <color>ff80ccff</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d80ccff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-FFCC80-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-FFCC80-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-FFCC80-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-FFD600-1200-138-normal">
+      <LineStyle>
+        <color>ff00d6ff</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>8a00d6ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-FFD600-1200-138-highlight">
+      <LineStyle>
+        <color>ff00d6ff</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>8a00d6ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-FFD600-1200-138">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-FFD600-1200-138-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-FFD600-1200-138-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-FFD600-1200-77-normal">
+      <LineStyle>
+        <color>ff00d6ff</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d00d6ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-FFD600-1200-77-highlight">
+      <LineStyle>
+        <color>ff00d6ff</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4d00d6ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-FFD600-1200-77">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-FFD600-1200-77-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-FFD600-1200-77-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-FFD600-1200-94-normal">
+      <LineStyle>
+        <color>ff00d6ff</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>5e00d6ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-FFD600-1200-94-highlight">
+      <LineStyle>
+        <color>ff00d6ff</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>5e00d6ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-FFD600-1200-94">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-FFD600-1200-94-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-FFD600-1200-94-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Pabellones</name>
+      <Placemark>
+        <name>Pabellón 1</name>
+        <description><![CDATA[PLANTA BAJA: <br>P1_0_A03<br>P1_0_A05<br>P1_0_A07<br>P1_0_A06<br>P1_0_A04<br>P1_0_A02<br>P1_0_Aula Juzgado<br><br>PLANTA 1: <br>P1_1_A01	<br>P1_1_A03	<br>P1_1_A05	<br>P1_1_A07	<br>P1_1_A06	<br>P1_1_A04	<br>P1_1_A02 ]]></description>
+        <styleUrl>#poly-B2EBF2-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.184734,37.9921181,0
+                -1.1845876,37.9919753,0
+                -1.184255,37.992212,0
+                -1.1843891,37.9923452,0
+                -1.184734,37.9921181,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Pabellón 2</name>
+        <description><![CDATA[PLANTA BAJA: <br>P2_0_A01	<br>P2_0_A05	<br>P2_0_A04	<br>P2_0_A02	<br>P2_0_A03	<br><br>PRIMERA PLANTA: <br>P2_1_API01	<br>P2_1_API03	<br>P2_1_API04	<br>P2_1_API02]]></description>
+        <styleUrl>#poly-B2EBF2-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1843567,37.992365,0
+                -1.1842146,37.992235,0
+                -1.1839598,37.9924115,0
+                -1.1841086,37.9925404,0
+                -1.1843567,37.992365,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Pabellón 3</name>
+        <description><![CDATA[PLANTA BAJA: <br>P3_0_A01<br>P3_0_A03<br>P3_0_A05<br>P3_0_A02<br><br>SEMISÓTANO: <br>P3_S_L04<br>P3_S_L01<br>P3_S_L03<br>P3_S_L05<br>P3_S_L07<br>P3_S_L06<br><br>PRIMERA PLANTA: <br>P3_1_A01<br>P3_1_A03<br>P3_1_A06<br>P3_1_A04<br>P3_1_A02]]></description>
+        <styleUrl>#poly-B2EBF2-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1848128,37.9918217,0
+                -1.1845499,37.9915754,0
+                -1.1843756,37.9916928,0
+                -1.1846424,37.9919411,0
+                -1.1848128,37.9918217,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Pabellón 4</name>
+        <description><![CDATA[PLANTA BAJA: <br>P4_0_A01<br>P4_0_A03<br>P4_0_A05<br>P4_0_A06<br>P4_0_A04<br><br>SEMISÓTANO: <br>P4_S_A07<br>P4_S_Pr06<br>P4_S_Pr04<br>P4_S_Pr02<br>P4_S_Pr01<br>P4_S_Pr03<br><br>PRIMERA PLANTA: <br>P4_1_A01<br>P4_1_A03<br>P4_1_A05<br>P4_1_A04<br>P4_1_A02]]></description>
+        <styleUrl>#poly-B2EBF2-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1849965,37.991697,0
+                -1.1847216,37.9914518,0
+                -1.1845566,37.9915649,0
+                -1.1848302,37.9918122,0
+                -1.1849965,37.991697,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Pabellón 5</name>
+        <description><![CDATA[SÓTANO:<br>P5_S_API01<br>P5_S_API02<br>P5_S_API04<br>P5_S_API06<br>P5_S_API11<br>P5_S_API09<br>P5_S_L12<br>P5_S_L07<br>P5_S_MAC08<br><br>PLANTA BAJA:<br>P5_0_A01<br>P5_0_A03<br>P5_0_A05<br>P5_0_A07<br>P5_0_A09<br>P5_0_A11<br>P5_0_A12<br>P5_0_A10<br>P5_0_A08<br>P5_0_A06<br>P5_0_A04<br>P5_0_A02 <br><br>PRIMERA PLANTA: <br>P5_1_A12<br>P5_1_A10<br>P5_1_A02<br>P5_1_A08<br>P5_1_A06<br>P5_1_A04<br><br>SEGUNDA PLANTA: <br>P5_2_A01<br>P5_2_A03<br>P5_2_A05<br>P5_2_A08<br>P5_2_A06<br>P5_2_A04Dib<br>P5_2_A02<br>P5_2_A07Dib<br>P5_2_A10]]></description>
+        <styleUrl>#poly-B2EBF2-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1841799,37.9914609,0
+                -1.184475,37.9912612,0
+                -1.1842175,37.9910234,0
+                -1.1841156,37.9910889,0
+                -1.1840887,37.9910699,0
+                -1.1839949,37.9911248,0
+                -1.1840244,37.9911565,0
+                -1.1839278,37.9912263,0
+                -1.1841799,37.9914609,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Pabellón 6</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhrubYKbnJIXcWGdpKxb_-URJ6FvfJolx-6AB0WWpoBXWEJ2bNrqoH4oUF-gYcqBaYglcpK6dSI_u6lzqo5rCE4UKioOIwSJyc3IVgjvYjaEFYwXkNxdTY1q1xQGbgHh4PxS2iIHwQJ5zs2QqqLHpyXxLJJcX3bPeQChVwRhhPpYuEfXMAZbLWuUtIVEPNbXNxinGhRDMMntA?fife=s16383" height="200" width="auto" /><br><br>SEMISÓTANO:<br>P6_SE_Pr04<br>P6_SE_Pr01<br>P6_SE_Pr02<br>P6_SE_Pr03<br><br>PLANTA BAJA: <br>P6_0_Pr01<br>P6_0_Pr02	<br><br>PRIMERA PLANTA: <br>P6_1_A01<br>P6_1_A02]]></description>
+        <styleUrl>#poly-B2EBF2-1200-77</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhrubYKbnJIXcWGdpKxb_-URJ6FvfJolx-6AB0WWpoBXWEJ2bNrqoH4oUF-gYcqBaYglcpK6dSI_u6lzqo5rCE4UKioOIwSJyc3IVgjvYjaEFYwXkNxdTY1q1xQGbgHh4PxS2iIHwQJ5zs2QqqLHpyXxLJJcX3bPeQChVwRhhPpYuEfXMAZbLWuUtIVEPNbXNxinGhRDMMntA?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1840204,37.9910086,0
+                -1.1841009,37.991017,0
+                -1.184176,37.9909895,0
+                -1.1843557,37.9908627,0
+                -1.1843905,37.9908162,0
+                -1.1843905,37.9907612,0
+                -1.1842806,37.9907739,0
+                -1.1840767,37.9909008,0
+                -1.1840204,37.9910086,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Pabellón 7</name>
+        <description><![CDATA[PLANTA BAJA:<br>P7_0_CAI04<br>P7_0_CAI06<br>P7_0_CAI08<br>P7_0_CAI10	<br><br>PRIMERA PLANTA: <br>P7_1_Pr03<br>P7_1_Pr04<br>P7_1_Pr01<br>P7_1_Pr02<br>P7_1_Pr06<br>P7_1_Pr10<br>P7_1_Pr08]]></description>
+        <styleUrl>#poly-B2EBF2-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1851,37.9908822,0
+                -1.1850102,37.9908008,0
+                -1.1847929,37.9909414,0
+                -1.1846119,37.9907754,0
+                -1.1844858,37.9908653,0
+                -1.1847594,37.9911158,0
+                -1.1851,37.9908822,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Pabellón 8</name>
+        <description><![CDATA[PLANTA BAJA: <br>P8_0_A01	<br>P8_0_A05	<br>P8_0_A07	<br>P8_0_A08	<br>P8_0_A06	<br>P8_0_A04	<br>P8_0_A02	<br>P8_0_Pr09	<br>P8_0_Pr11	<br>P8_0_MAC03	<br><br>PRIMERA PLANTA: <br>P8_1_A03<br>P8_1_A05<br>P8_1_A07<br>P8_1_A08<br>P8_1_A06<br>P8_1_A04<br>P8_1_A02<br>P8_1_Pr01]]></description>
+        <styleUrl>#poly-B2EBF2-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1856605,37.9903216,0
+                -1.1850973,37.9907359,0
+                -1.1852099,37.9908162,0
+                -1.1853601,37.9907021,0
+                -1.1854406,37.9907486,0
+                -1.1858322,37.9904568,0
+                -1.1856605,37.9903216,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Pabellón 9</name>
+        <description><![CDATA[PLANTA BAJA:<br>P9_0_A01<br>P9_0_A05<br>P9_0_A07<br>P9_0_A09<br>P9_0_A11<br>P9_0_A14<br>P9_0_A12<br>P9_0_A10<br>P9_0_A08<br>P9_0_A06<br>P9_0_A02<br>P9_0_A04<br>P9_0_A03<br><br>PRIMERA PLANTA: <br>P9_1_A01<br>P9_1_A03<br>P9_1_A05<br>P9_1_A07<br>P9_1_A09<br>P9_1_A10<br>P9_1_A08<br>P9_1_A06<br>P9_1_A04<br>P9_1_A02<br>P9_1_A11<br>P9_1_Pr12]]></description>
+        <styleUrl>#poly-B2EBF2-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1846386,37.9904716,0
+                -1.1844964,37.9902518,0
+                -1.1840271,37.9904442,0
+                -1.1841746,37.990664,0
+                -1.1846386,37.9904716,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Plató de TV</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZha-dNXiXbdOsBHdug-LXLA91IpU6TUhPRAe1oOXHUkLt0B3dFbMeFqa34tBuDFHsZkDIKXD83_ExLDvFO02HHx-SMJAD4kxaLcdXBhn2IvbNy9EbsIBZnLrfNzzvpcEkOUellYO7F_Jwdof6wgWdFh9t1e6V77WJ71Q3Gu9FkBsq9k86vfyF_5fIKRSeZ3EfhRRIvhjFE0KJo?fife=s16383" height="200" width="auto" /><br><br>- Horario de atención:<br>8:00 - 21:00h <br><br>- Teléfono: <br>968 278 765<br><br>- E-mail: <br>ertv@pdi.ucam.edu ]]></description>
+        <styleUrl>#poly-9C27B0-1200-77</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZha-dNXiXbdOsBHdug-LXLA91IpU6TUhPRAe1oOXHUkLt0B3dFbMeFqa34tBuDFHsZkDIKXD83_ExLDvFO02HHx-SMJAD4kxaLcdXBhn2IvbNy9EbsIBZnLrfNzzvpcEkOUellYO7F_Jwdof6wgWdFh9t1e6V77WJ71Q3Gu9FkBsq9k86vfyF_5fIKRSeZ3EfhRRIvhjFE0KJo?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1861111,37.990719,0
+                -1.1862265,37.990626,0
+                -1.1861124,37.9905435,0
+                -1.1860012,37.9906249,0
+                -1.1861111,37.990719,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Punto 11</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1838451,37.9906946,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Servicios</name>
+      <Placemark>
+        <name>Servicio de reprografia para profesorado</name>
+        <styleUrl>#icon-1845-880E4F-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1853324,37.9907383,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Radio y TV</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhl-TKDDnvCnaVTdqMp2yjlJVC19T_TEq8gJAw3PCqKCUrTTX9z71XsvQx_JKiyw0UhqWKDI_FwfNDyY_RTB0i16FdrbpcIss6G1RTv_CmW0HOTg3XdABNURr8w16iN3awjt2kTQ0OS3aENPAyot08iKzWkMwxlSbbxJyIVYKblWK2NNnGj17tnL2hV-02fWAnC-m4aJDCqWew?fife=s16383" height="200" width="auto" /><br><br>- Horario de atención:<br>8:00 - 21:00h <br><br>- Teléfono: <br>968 278 765<br><br>- E-mail: <br>ertv@pdi.ucam.edu ]]></description>
+        <styleUrl>#icon-1727-673AB7-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhl-TKDDnvCnaVTdqMp2yjlJVC19T_TEq8gJAw3PCqKCUrTTX9z71XsvQx_JKiyw0UhqWKDI_FwfNDyY_RTB0i16FdrbpcIss6G1RTv_CmW0HOTg3XdABNURr8w16iN3awjt2kTQ0OS3aENPAyot08iKzWkMwxlSbbxJyIVYKblWK2NNnGj17tnL2hV-02fWAnC-m4aJDCqWew?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -1.186114,37.9906572,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Departamento de Idiomas</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 13:30h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 893<br><br>- E-mail: <br>gmerino@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1848432,37.9910586,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Secretaría UCAM FP</name>
+        <description><![CDATA[Contacto:<br>formacionprofesional@ucam.edu<br>968278848]]></description>
+        <styleUrl>#poly-3949AB-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1849918,37.9922965,0
+                -1.184965,37.992269,0
+                -1.1849073,37.9923057,0
+                -1.1849248,37.992325,0
+                -1.1849918,37.9922965,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Claustro</name>
+        <styleUrl>#poly-C5E1A5-1200-77-nodesc</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1853038,37.9915917,0
+                -1.1857772,37.9912525,0
+                -1.1854024,37.9909317,0
+                -1.184925,37.9912889,0
+                -1.1853038,37.9915917,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Cafetería Grande</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgKS-b7WQwJiWQ-67Mi8A3tCzKOKPUD0rF4uKBR4Nrorts7NeD1msuLOZJLxo2plHHe7tXCG_6pNMIkKNyW5eYdSIAuqwn9S1Lz1YLT0HsgVvkAcf-aQ8U3slewrA2SwmUoRZHC15xCU-YuVTSWYAwGx8z5q7E6UHtObRJRbHaU4p8q4fgbc04-vBmPeCPsG2LSlc-w337fEw?fife=s16383" height="200" width="auto" /><br><br>- Horario de atención: <br>9:00 a 20:00h (Lunes a Viernes) <br> <br>- Teléfono<br>968 27 86 15<br> <br>- Correo electrónico<br>asevangelista@ucam.edu]]></description>
+        <styleUrl>#poly-FFCC80-1200-77</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgKS-b7WQwJiWQ-67Mi8A3tCzKOKPUD0rF4uKBR4Nrorts7NeD1msuLOZJLxo2plHHe7tXCG_6pNMIkKNyW5eYdSIAuqwn9S1Lz1YLT0HsgVvkAcf-aQ8U3slewrA2SwmUoRZHC15xCU-YuVTSWYAwGx8z5q7E6UHtObRJRbHaU4p8q4fgbc04-vBmPeCPsG2LSlc-w337fEw?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1848534,37.9922248,0
+                -1.184734,37.9921181,0
+                -1.184152,37.9925218,0
+                -1.1842271,37.9925916,0
+                -1.1844269,37.9924563,0
+                -1.1844564,37.9924838,0
+                -1.1845034,37.992451,0
+                -1.1844953,37.9924415,0
+                -1.1845275,37.9924235,0
+                -1.1845409,37.9924383,0
+                -1.1848534,37.9922248,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Cafetería Grande</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh7Ch7mzO04kJsOZ5yEtmwkvr7wHcWv5ZotxaquV5jxa3rXZoUAtlp1Jb0kpIq2uoi21DLdEf3niwKdl_cxjgiKf0YjiKHkjCfPnFBjzVlTY9i1TS_yFpO-EjE4rCQyTyvGvH9hIpD5tVZzzhNjuRk9LYS_fPQDu6eFBof9-UloBJU0_a0ba0Z46TjFxAq_I94fMb7vawR4mw?fife=s16383" height="200" width="auto" /><br><br>- Horario de atención: <br>9:00 a 20:00h (Lunes a Viernes) <br><br>- Teléfono<br>968 27 86 15<br><br>- Correo electrónico<br>asevangelista@ucam.edu]]></description>
+        <styleUrl>#icon-1577-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh7Ch7mzO04kJsOZ5yEtmwkvr7wHcWv5ZotxaquV5jxa3rXZoUAtlp1Jb0kpIq2uoi21DLdEf3niwKdl_cxjgiKf0YjiKHkjCfPnFBjzVlTY9i1TS_yFpO-EjE4rCQyTyvGvH9hIpD5tVZzzhNjuRk9LYS_fPQDu6eFBof9-UloBJU0_a0ba0Z46TjFxAq_I94fMb7vawR4mw?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -1.1847753,37.9921828,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cafetería Pequeña</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjbsjhhDoKL2DceaHotlj4nxhHhzpBQi9qgyjkOxrEMksoQxSWPtSTBblgWkxYwE2TDqO67YvID-_9KCreJb1HzLDo7gjSM5rRoO3oCKu9oHegTPuACZQ83aBQ9CQ0HUvBDQWfJcRRrq3L-Ikn0Fn6tjb5Z2fdwcngqU8hKZqVFYZoWaaYHO4SGQMPCDoUe5Nl6y2zc2ERVuTU?fife=s16383" height="200" width="auto" /><br><br>- Horario de atención: <br>9:00 a 20:00h (Lunes a Viernes) <br> <br>- Teléfono<br>968 27 86 15<br> <br>- Correo electrónico<br>asevangelista@ucam.edu]]></description>
+        <styleUrl>#poly-9C27B0-1200-105</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjbsjhhDoKL2DceaHotlj4nxhHhzpBQi9qgyjkOxrEMksoQxSWPtSTBblgWkxYwE2TDqO67YvID-_9KCreJb1HzLDo7gjSM5rRoO3oCKu9oHegTPuACZQ83aBQ9CQ0HUvBDQWfJcRRrq3L-Ikn0Fn6tjb5Z2fdwcngqU8hKZqVFYZoWaaYHO4SGQMPCDoUe5Nl6y2zc2ERVuTU?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1848398,37.9908458,0
+                -1.1849685,37.9907549,0
+                -1.1848478,37.9906471,0
+                -1.1847164,37.9907316,0
+                -1.1848398,37.9908458,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Cafetería Pequeña </name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjo6D8iRuGeruYcE-sfTaEN2JFI5CXj0TFJ3enalw560z0Ul9o1p2hNnqxI4l_Mrm_ZUyZmccyAcd_7DVzcFyaquIQgv2ol6-NT5FosMLrNcJH6LHlMHgk0Plfz6Ra9ISkIOTn4r7eeh0iJvtFQ_V4JbmYZLUhKZp8PX6UYejyw3S9AOQIf_pCWGXLywMifGATQP7_tzA7OhrE?fife=s16383" height="200" width="auto" /><br><br>- Horario de atención: <br>9:00 a 20:00h (Lunes a Viernes) <br><br>- Teléfono<br>968 27 86 15<br><br>- Correo electrónico<br>asevangelista@ucam.edu]]></description>
+        <styleUrl>#icon-1577-880E4F-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjo6D8iRuGeruYcE-sfTaEN2JFI5CXj0TFJ3enalw560z0Ul9o1p2hNnqxI4l_Mrm_ZUyZmccyAcd_7DVzcFyaquIQgv2ol6-NT5FosMLrNcJH6LHlMHgk0Plfz6Ra9ISkIOTn4r7eeh0iJvtFQ_V4JbmYZLUhKZp8PX6UYejyw3S9AOQIf_pCWGXLywMifGATQP7_tzA7OhrE?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -1.1848483,37.9906642,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Popular TV</name>
+        <description><![CDATA[- Horario:<br>De Lunes a Viernes de 08:00h a 21:00h <br><br>- Teléfono:<br>968 278 558<br><br>- Web: <br>https://www.populartvrm.com/]]></description>
+        <styleUrl>#poly-87CEAC-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1859609,37.9906587,0
+                -1.1860977,37.9905509,0
+                -1.1860508,37.990516,0
+                -1.1859126,37.9906207,0
+                -1.1859609,37.9906587,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Secretaría </name>
+        <description><![CDATA[- Horario de atención: <br>9:00 a 14:00h / 16:30 a 19:00<br> <br>- Teléfono<br>968 27 88 00<br> <br>- Correo electrónico<br>secretaria@ucam.edu]]></description>
+        <styleUrl>#poly-F48FB1-1200-89</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1856961,37.9908375,0
+                -1.186026,37.9905786,0
+                -1.1860045,37.990549,0
+                -1.185959,37.9905068,0
+                -1.1856183,37.9907699,0
+                -1.1856961,37.9908375,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Secretaría </name>
+        <description><![CDATA[- Horario de atención: <br>9:00 a 14:00h / 16:30 a 19:00<br><br>- Teléfono<br>968 27 88 00<br><br>- Correo electrónico<br>secretaria@ucam.edu]]></description>
+        <styleUrl>#icon-1608-FF5252-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.185823,37.9906572,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Departamento de Ciencias Humanas y Religiosas</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 13:30h / 17:00 - 19:30h <br>9:00 a 14:00h (Periodos vacacionales) <br><br>- Teléfono: <br>968 278 704<br><br>- E-mail: <br>ucreligions@ucam.edu ]]></description>
+        <styleUrl>#icon-1670-4E342E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.185574,37.9911564,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dpt de Ingeniería Civil</name>
+        <styleUrl>#icon-1526-795548-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1840466,37.9912676,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Biblioteca</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiqmhb5EU0Qz3wdu_2MCvkD6l-TF3drPODLgTejltoaKp3LwCVSjIv_BppN0IUpIqlv49YMZ0ecPxUZpqi-0U-LU6aXeE7RyMGrnpDS6f_9yD_y8n0dfEUJlyDWoPHlw4ILeULVv3Lcyd9Nv5ne8BZj_N1-1mFhUH5DTCcbVjPHQJkHRToST-Ak6RlazaaUfFfvpe9oBVaMG5Y?fife=s16383" height="200" width="auto" /><br><br>- Horario de atención al usuario:<br>9:15h. a 19h (Lunes a Jueves)<br>9:15h. a 18:30h (Viernes) <br> <br>- Horario de depósito (De Lunes a Viernes)<br>Mañanas: 13 h.<br>Tardes: 18 h.<br> <br>- Horario Sala de Estudio:<br>De las 9 h. hasta las 4:00 h.<br> <br>- Teléfono: <br>968 27 88 56<br> <br>- Correo electrónico Biblioteca:<br>biblioteca@ucam.edu<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh9FIJEEUSlKyRqfz0E9hRhyV2isiyppgaaydAGGDX0DIBJyzk9fch8_tCSC3kYhkL5M2b7ASqAbMiYyNhbEj9_ZJQz-UvBYo74_5pU0OygjsjjQax31xWJBRJlfZdyWOdA41N2w8Tf_Qz-wnrDzOrYawQW067gtVmpdQKbgQr391i_10VtpOqCOMs6EbktUC7P084lWnAzGv8?fife=s16383" height="200" width="auto" />]]></description>
+        <styleUrl>#poly-FFCC80-1200-77</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiqmhb5EU0Qz3wdu_2MCvkD6l-TF3drPODLgTejltoaKp3LwCVSjIv_BppN0IUpIqlv49YMZ0ecPxUZpqi-0U-LU6aXeE7RyMGrnpDS6f_9yD_y8n0dfEUJlyDWoPHlw4ILeULVv3Lcyd9Nv5ne8BZj_N1-1mFhUH5DTCcbVjPHQJkHRToST-Ak6RlazaaUfFfvpe9oBVaMG5Y?fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh9FIJEEUSlKyRqfz0E9hRhyV2isiyppgaaydAGGDX0DIBJyzk9fch8_tCSC3kYhkL5M2b7ASqAbMiYyNhbEj9_ZJQz-UvBYo74_5pU0OygjsjjQax31xWJBRJlfZdyWOdA41N2w8Tf_Qz-wnrDzOrYawQW067gtVmpdQKbgQr391i_10VtpOqCOMs6EbktUC7P084lWnAzGv8?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1860045,37.991105,0
+                -1.1861655,37.9909782,0
+                -1.1858812,37.9907499,0
+                -1.1857256,37.9908725,0
+                -1.1860045,37.991105,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Biblioteca</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhnz1q3zVpHAeFgLda-sfTAR14yjt8DmJs48FLRrR--5Q7l5S0JOkGCvnhkr_T8gLeFuvRDZlc5srYikAriIIYj5pkFnq25QPKzBAPKuvrGIv3e12wkxadHYVVqqDZpO8TpsUeLQCzMMpFgeIcVmSRUZ8-WJaE7pBH6gyJttqbIzQViWnotXQA-8Li2uOJnkDvg_Xk4109tskU?fife=s16383" height="200" width="auto" /><br><br>Horario de atención al usuario:<br>9:00 h - 18:30h de lunes a viernes.<br><br>Horario Sala de Estudio:<br>De 8:30 h. a 10:00 h. de de lunes a domingos.<br><br>- Teléfono: <br>968 27 88 56<br><br>- Correo electrónico Biblioteca:<br>biblioteca@ucam.edu<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjP3tAUO3QvYhPAxCAbUqWcDMelX4in3QwICrcFDqc8AYo6KY_AK5xuX-8px0mdI00OAAh3G2K2IcEoUHxpk-Vbr_4V0ZSnxAYz_LX_mCPrtVm86_2RD9SD8dvrPYV_gjOA1e4GVmkBEtTcphhMv6UXsOMJ1VgcGSQiRuYutlzuvExmACvSCxNSxXrqp4m_n-_LVs0Y6llzorU?fife=s16383" height="200" width="auto" />]]></description>
+        <styleUrl>#icon-1526-E65100-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhnz1q3zVpHAeFgLda-sfTAR14yjt8DmJs48FLRrR--5Q7l5S0JOkGCvnhkr_T8gLeFuvRDZlc5srYikAriIIYj5pkFnq25QPKzBAPKuvrGIv3e12wkxadHYVVqqDZpO8TpsUeLQCzMMpFgeIcVmSRUZ8-WJaE7pBH6gyJttqbIzQViWnotXQA-8Li2uOJnkDvg_Xk4109tskU?fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjP3tAUO3QvYhPAxCAbUqWcDMelX4in3QwICrcFDqc8AYo6KY_AK5xuX-8px0mdI00OAAh3G2K2IcEoUHxpk-Vbr_4V0ZSnxAYz_LX_mCPrtVm86_2RD9SD8dvrPYV_gjOA1e4GVmkBEtTcphhMv6UXsOMJ1VgcGSQiRuYutlzuvExmACvSCxNSxXrqp4m_n-_LVs0Y6llzorU?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -1.1859449,37.9909333,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Calidad</name>
+        <description><![CDATA[- Teléfono:<br>968 27 85 21 <br> <br>- Correo electrónico: <br>vicerrectoradocalidadordenacion@ucam.edu]]></description>
+        <styleUrl>#poly-795548-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1853581,37.9908599,0
+                -1.1854372,37.9908028,0
+                -1.1853473,37.9907352,0
+                -1.1852763,37.9907954,0
+                -1.1853581,37.9908599,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Calidad </name>
+        <description><![CDATA[- Teléfono:<br>968 27 85 21 <br><br>- Correo electrónico: <br>vicerrectoradocalidadordenacion@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-795548-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1853971,37.9908193,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Magisterio</name>
+        <description><![CDATA[- EDUCACIÓN INFANTIL<br>Tlf: 968 271 81<br>educacioninfantil@ucam.edu<br><br>- EDUCACIÓN PRIMARIA<br>Tlf: 968 27 81 81<br>educacionprimaria@ucam.edu]]></description>
+        <styleUrl>#poly-F48FB1-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1856484,37.991891,0
+                -1.1858777,37.9916997,0
+                -1.1858227,37.9916553,0
+                -1.1855036,37.9919175,0
+                -1.1855438,37.9919481,0
+                -1.1856484,37.991891,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>ITM</name>
+        <description><![CDATA[Horario de atención:<br>9:30 - 14:00h / 17:30 - 19:30h<br><br>Teléfono:<br>968 278 567<br><br>E-mail:<br>itm@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-9C27B0-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1799245,37.9941891,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ITM</name>
+        <description><![CDATA[Horario de atención:<br>9:30 - 14:00h / 17:30 - 19:30h<br><br>Teléfono:<br>968 278 567<br><br>E-mail:<br>itm@ucam.edu ]]></description>
+        <styleUrl>#poly-9C27B0-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1802799,37.994204,0
+                -1.1801015,37.9939885,0
+                -1.1799131,37.9940994,0
+                -1.179722,37.9942463,0
+                -1.1799366,37.9944957,0
+                -1.1800975,37.9944154,0
+                -1.1800385,37.9943393,0
+                -1.1802799,37.994204,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Ordenación Académica</name>
+        <description><![CDATA[- Teléfono:<br>968 27 85 87 <br> <br>- Correo electrónico: <br>vicerrectoradocalidadordenacion@ucam.edu]]></description>
+        <styleUrl>#poly-F57C00-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1852669,37.9909297,0
+                -1.1853447,37.9908663,0
+                -1.1852588,37.9908028,0
+                -1.1851864,37.9908641,0
+                -1.1852669,37.9909297,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>SIE</name>
+        <description><![CDATA[SERVICIO DE INFORMACIÓN AL ESTUDIANTE <br><br>- Horario de atención: <br>9:00 a 14:00 <br><br>- Teléfono: <br>968 27 86 48<br><br>- Correo electrónico: <br>info@ucam.edu]]></description>
+        <styleUrl>#poly-FBC02D-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1853028,37.9921593,0
+                -1.1852625,37.9921043,0
+                -1.1852397,37.9921149,0
+                -1.1852451,37.9921234,0
+                -1.1851124,37.9921931,0
+                -1.1851472,37.9922386,0
+                -1.1853028,37.9921593,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>SIE</name>
+        <description><![CDATA[SERVICIO DE INFORMACIÓN AL ESTUDIANTE <br><br>- Horario de atención: <br>9:00 a 14:00 <br><br>- Teléfono: <br>968 27 86 48<br><br>- Correo electrónico: <br>info@ucam.edu]]></description>
+        <styleUrl>#icon-1608-F9A825-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1852425,37.9921359,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tutorías</name>
+        <description><![CDATA[- Horario de atención:<br>9:30 - 14:30h<br><br>- Teléfono: <br>968 278 153<br><br>- E-mail: <br>tutorias@ucam.edu  ]]></description>
+        <styleUrl>#icon-1726-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1846322,37.9920916,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tarjeta Universitaria Inteligente UCAM</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgSr7oj8VeYljCknMbhUZZc5yFOaRFEi56Z8pyzBqISjTHTpbGrn6KC2NLEhe5sNQIOFWt_N9ailY5wvVBL9uGLK7FsJnNiE5gpq7PUinc3MubOPU1IBxT5EDgQE3crYxnvJTR_tmg7VwIrsb0ylZyO-w_pQwrCFafj6otZ35RbAs4tBfM__UpRW-yJ_8N4MAoGuKte1icjkhA?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgSr7oj8VeYljCknMbhUZZc5yFOaRFEi56Z8pyzBqISjTHTpbGrn6KC2NLEhe5sNQIOFWt_N9ailY5wvVBL9uGLK7FsJnNiE5gpq7PUinc3MubOPU1IBxT5EDgQE3crYxnvJTR_tmg7VwIrsb0ylZyO-w_pQwrCFafj6otZ35RbAs4tBfM__UpRW-yJ_8N4MAoGuKte1icjkhA?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -1.1845879,37.9912356,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Control y Seguridad</name>
+        <description><![CDATA[- Horario de atención:<br>7:00 - 22:00h (L-V)<br>9:00 - 14:00h (Sábados)<br><br>- Teléfono: <br>968 278 617<br><br>- E-mail: <br>serviciocontrol@ucam.edu ]]></description>
+        <styleUrl>#icon-1657-A52714-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1854518,37.9920528,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Becas</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:00h <br><br>- Teléfono: <br>968 278 865<br><br>- E-mail: <br>becas@ucam.edu ]]></description>
+        <styleUrl>#icon-1726-673AB7-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1857871,37.990678,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Polimedia</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiFBRbRUos35G59Mr0CwvK113BsztoAXnfcNETCoVWB7w30UiJtVZmW79bRghWqiN-U_C5hMljBUL_q3E4pLRr7dBPAqx4VwhTmwioGE-E7wxRY8tpeYfbjNS-ixZiNmnNcFOcVxY0J-VuQDIdWejrdEo_kDX-ZkQMu2c7MP5EIMcpfxchb0gnpy6aIr_fuoqRcfSEM6Oyq93Q?fife=s16383" height="200" width="auto" /><br><br>- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 193<br><br>- E-mail: <br>polimedia@ucam.edu ]]></description>
+        <styleUrl>#poly-BDBDBD-1200-77</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiFBRbRUos35G59Mr0CwvK113BsztoAXnfcNETCoVWB7w30UiJtVZmW79bRghWqiN-U_C5hMljBUL_q3E4pLRr7dBPAqx4VwhTmwioGE-E7wxRY8tpeYfbjNS-ixZiNmnNcFOcVxY0J-VuQDIdWejrdEo_kDX-ZkQMu2c7MP5EIMcpfxchb0gnpy6aIr_fuoqRcfSEM6Oyq93Q?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1858356,37.9906019,0
+                -1.1858785,37.9905638,0
+                -1.1858409,37.9905406,0
+                -1.1858007,37.9905765,0
+                -1.1858356,37.9906019,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Polimedia</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjB2-EAiuDrq5-qlmxvmWiJiqWdLiS-lK3sa0ckse9CU2iuvI8u7-dMmX4r2iFjlRt0Ok3U9HbebEsT_roh6fh8hpo2jHKbkThJlQYNG8EJhpSmQVgn9ZL_19Pqlyx8UMqa6H9rlXr2T7H74LTMHjlvlYhACDT3hmUykZ0L_fh64Tj3_kCIyBNNqPKVUIJC1Uyv4wOv4R_nzUM?fife=s16383" height="200" width="auto" /><br><br>- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 193<br><br>- E-mail: <br>polimedia@ucam.edu ]]></description>
+        <styleUrl>#icon-1727-000000-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjB2-EAiuDrq5-qlmxvmWiJiqWdLiS-lK3sa0ckse9CU2iuvI8u7-dMmX4r2iFjlRt0Ok3U9HbebEsT_roh6fh8hpo2jHKbkThJlQYNG8EJhpSmQVgn9ZL_19Pqlyx8UMqa6H9rlXr2T7H74LTMHjlvlYhACDT3hmUykZ0L_fh64Tj3_kCIyBNNqPKVUIJC1Uyv4wOv4R_nzUM?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -1.1858363,37.990574,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Reprografía</name>
+        <description><![CDATA[- Horario de atención: <br>8:45 a 20:00h <br>- Horario de Verano Julio:<br>8:00 a 20:00h <br>- Horario de Verano Agosto:<br>8:00 a 15:00h <br> <br>- Teléfono<br>968 27 87 01<br> <br>- Correo electrónico<br>libreria@ucam.edu]]></description>
+        <styleUrl>#poly-FFD600-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1848029,37.9911675,0
+                -1.1848672,37.9912108,0
+                -1.1850241,37.9910903,0
+                -1.1849678,37.9910428,0
+                -1.1848029,37.9911675,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Reprografía y Librería </name>
+        <description><![CDATA[- Horario de atención: <br>8:45 a 20:00h <br>- Horario de Verano Julio:<br>8:00 a 20:00h <br>- Horario de Verano Agosto:<br>8:00 a 15:00h <br><br>- Teléfono<br>968 27 87 01<br><br>- Correo electrónico<br>libreria@ucam.edu]]></description>
+        <styleUrl>#icon-1845-F9A825-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1849007,37.9911047,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Store</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj_bPHQzHjMGFaBFJPX13WXKDijkgVQgszZjxncuXtZgpLNDvyT1W7QDfWtih326ipHKs01M7SujF_R3IlFSmhINeD15lx_6G5GfjHIP1bMN8LTtKo89xFoXUADtcH7Y8h9bnzDE4szM-ijbb_iGxz4lNMMf7bof7Ai_FeknR1OGJ_eEeLnMhFhVHc2JmYsCJKg5FpQ7BMdiTg?fife=s16383" height="200" width="auto" /><br><br>Teléfono: <br>968 27 87 01 <br><br>Correo electrónico: <br>soporte@store.ucam.edu <br><br>Web: <br>https://store.ucam.edu/ ]]></description>
+        <styleUrl>#poly-FF5252-1200-77</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj_bPHQzHjMGFaBFJPX13WXKDijkgVQgszZjxncuXtZgpLNDvyT1W7QDfWtih326ipHKs01M7SujF_R3IlFSmhINeD15lx_6G5GfjHIP1bMN8LTtKo89xFoXUADtcH7Y8h9bnzDE4szM-ijbb_iGxz4lNMMf7bof7Ai_FeknR1OGJ_eEeLnMhFhVHc2JmYsCJKg5FpQ7BMdiTg?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1850241,37.9910903,0
+                -1.1850885,37.9910375,0
+                -1.1850282,37.990992,0
+                -1.1849678,37.9910428,0
+                -1.1850241,37.9910903,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Store</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi-x5uFYoSRPIvP4XR6IB5_tk7fwfjhGtXTtrQCz8ID7wvcKCl7-x-SKs4iKV-d2dJMmD6a97hNgH_xCVrzjDubZA3Q1ASE6HUWUed7r4G1vIpMF4-zDzuCY1_qFydyw440QtNf3vWyNTALNxi-s474oSaYevnQVFPCKXqXLrEtcP-GZQBfY5kHLIekK7StNeu0XVQwt9_W0-E?fife=s16383" height="200" width="auto" /><br><br>Teléfono: <br>968 27 87 01 <br><br>Correo electrónico: <br>soporte@store.ucam.edu <br><br>Web: <br>https://store.ucam.edu/ ]]></description>
+        <styleUrl>#icon-1686-C2185B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi-x5uFYoSRPIvP4XR6IB5_tk7fwfjhGtXTtrQCz8ID7wvcKCl7-x-SKs4iKV-d2dJMmD6a97hNgH_xCVrzjDubZA3Q1ASE6HUWUed7r4G1vIpMF4-zDzuCY1_qFydyw440QtNf3vWyNTALNxi-s474oSaYevnQVFPCKXqXLrEtcP-GZQBfY5kHLIekK7StNeu0XVQwt9_W0-E?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -1.1850068,37.9910225,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Capellanía</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 832<br><br>- E-mail: <br>lepascual@ucam.edu ]]></description>
+        <styleUrl>#icon-1670-4E342E-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1855204,37.9916745,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Compañía de Danza</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 873<br><br>- E-mail: <br>danza@ucam.edu ]]></description>
+        <styleUrl>#icon-1773-C2185B-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1874439,37.9980503,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Defensor Universitario</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 881<br><br>- E-mail: <br>defensor@ucam.edu ]]></description>
+        <styleUrl>#icon-1726-F57C00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1853178,37.9908799,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ordenación Académica </name>
+        <description><![CDATA[- Teléfono:<br>968 27 85 21 <br><br>- Correo electrónico: <br>vicerrectoradocalidadordenacion@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-F57C00-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1853031,37.9908859,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gestión Económica</name>
+        <styleUrl>#icon-1513-0F9D58-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1850847,37.9922347,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SOIL</name>
+        <description><![CDATA[- Horario de atención:<br>10:00 - 13:30h / 15:00 - 19:00h <br><br>- Teléfono: <br>968 278 826<br><br>- E-mail: <br>soil@ucam.edu ]]></description>
+        <styleUrl>#icon-1531-673AB7-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1851608,37.99083,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SOIL</name>
+        <description><![CDATA[SERVICIO DE ORIENTACIÓN E INSERCIÓN LABORAL<br><br>- Horario de atención al público: <br>10:00-13:30h / 15:00-19:00h<br><br>- Correo:<br>soil@ucam.edu<br><br>- Tlf:<br>968 278 826 ]]></description>
+        <styleUrl>#poly-9FA8DA-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1851784,37.9908652,0
+                -1.1852294,37.9908272,0
+                -1.1851757,37.9907839,0
+                -1.1851288,37.990824,0
+                -1.1851784,37.9908652,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>UCAM Sports Center</name>
+        <styleUrl>#icon-1893-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1818519,37.9938905,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>UCAM Sports Center</name>
+        <description><![CDATA[- Horario:<br>L-V: 07:00 a 22:30h<br>S: 09:00 a 21:00h<br><br>- Horario VERANO (Julio)<br>L-V: 07:00 a 22:30h<br>S: 09:00 a 14:00h<br><br>- Horario VERANO (Agosto)<br>L-V: 07:00 a 22:30h<br><br>- Teléfono:<br>968 278 830<br><br>- Web:<br>www.sportscenter.ucam.edu]]></description>
+        <styleUrl>#poly-87CEAC-1200-255</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1820182,37.9941072,0
+                -1.1820115,37.993807,0
+                -1.181935,37.9936855,0
+                -1.1814992,37.9936992,0
+                -1.1815005,37.9938652,0
+                -1.1813905,37.9938705,0
+                -1.181361,37.9938895,0
+                -1.1815837,37.9941188,0
+                -1.1820182,37.9941072,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>General</name>
+      <Placemark>
+        <name>Plaza de las Pérgolas</name>
+        <styleUrl>#poly-795548-1200-77-nodesc</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1849073,37.9923057,0
+                -1.185315,37.9920383,0
+                -1.1849958,37.9917434,0
+                -1.1846444,37.9919908,0
+                -1.1848845,37.9922127,0
+                -1.1848429,37.9922529,0
+                -1.1849073,37.9923057,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Plaza Juan Pablo II</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh59GfVYP5t2mLYkFBbycJZUkSLf-k4Vo9oimRyq8aPjIv1z2rhK__WLwZu2dGt2tls_3ohgjkEv1m6zbqnmg8QPp6RztCX4ZeDzQOHxeHWzU_lF5jVpK7Ae4jmLA4tio81mdK68IZNVMmujEjWmkygTaEn6meMld4BY7FlT28HbW7NlWcTbjGfDQdWj7OjKMOii-J9VSlShXI?fife=s16383" height="200" width="auto" /><br><br><br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhOomiu9P813G4vVziIWL6_tdMT8xYUis0nx94MQTYyqPabeC0ZsGvzEe2E-Mmd2xOawh-Wn9a9kawyUr41-acqivTpJ-9jKaDHm1v2UCMJwLlogo567GsLvy1qBkE2JyADQAKgAjyZMPvqCMpwFHnbzzxAYSPnCyVZmrOPg5p7skfjKeXJ11OtJ1blV-DhudE7Tw5N37TqgxM?fife=s16383" height="200" width="auto" />]]></description>
+        <styleUrl>#poly-795548-1200-77</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh59GfVYP5t2mLYkFBbycJZUkSLf-k4Vo9oimRyq8aPjIv1z2rhK__WLwZu2dGt2tls_3ohgjkEv1m6zbqnmg8QPp6RztCX4ZeDzQOHxeHWzU_lF5jVpK7Ae4jmLA4tio81mdK68IZNVMmujEjWmkygTaEn6meMld4BY7FlT28HbW7NlWcTbjGfDQdWj7OjKMOii-J9VSlShXI?fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhOomiu9P813G4vVziIWL6_tdMT8xYUis0nx94MQTYyqPabeC0ZsGvzEe2E-Mmd2xOawh-Wn9a9kawyUr41-acqivTpJ-9jKaDHm1v2UCMJwLlogo567GsLvy1qBkE2JyADQAKgAjyZMPvqCMpwFHnbzzxAYSPnCyVZmrOPg5p7skfjKeXJ11OtJ1blV-DhudE7Tw5N37TqgxM?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1859501,37.9914004,0
+                -1.1861163,37.9912854,0
+                -1.1856871,37.9909091,0
+                -1.1855289,37.9910317,0
+                -1.1859501,37.9914004,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Templo </name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjO1oRPVCrY7joB51633nVmB_Da5JouILRcamtqj47L0E1yRkLeA2h889nfmsMw1-q2Jwd4FfCeincjHRLiIUSePjC4hT4RXE4vq6C1l-vOJB_m_NvJQQ_ctSzeK5i288K5MvDnMepcwyoLBO3Z-csLhA2P1JFDBEy7dk9SDNdqE7nwLezqzZwuIiKyeYmik1k_zIuiXYA2p98?fife=s16383" height="200" width="auto" /><br><br>Templo del Monasterio de los Jerónimos]]></description>
+        <styleUrl>#poly-795548-1200-77</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjO1oRPVCrY7joB51633nVmB_Da5JouILRcamtqj47L0E1yRkLeA2h889nfmsMw1-q2Jwd4FfCeincjHRLiIUSePjC4hT4RXE4vq6C1l-vOJB_m_NvJQQ_ctSzeK5i288K5MvDnMepcwyoLBO3Z-csLhA2P1JFDBEy7dk9SDNdqE7nwLezqzZwuIiKyeYmik1k_zIuiXYA2p98?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1859501,37.9914004,0
+                -1.1857785,37.9912525,0
+                -1.1853051,37.9915917,0
+                -1.1855009,37.9917503,0
+                -1.1859501,37.9914004,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Monasterio Planta Sotano</name>
+      <Placemark>
+        <name>Esports</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiO6qeflUXzyPAxb6ms2GooO06aF0VcJGNnxOCQizydymIssni8jSUuTPX9vg9QEWwbLmZDjdsxMttT6bXTfEj3RYEQDsbUNqS29Ly9MY0bgP0y0H7iOrYLHh80SVzmN-Gzhv5QX36aERjMYZ2JgBKML41AzkHMvGWMaQC_ZxvxFw4vBi_DhCe9nXG80OSPLpgIbkpOo5uwjzw?fife=s16383" height="200" width="auto" /><br><br>Zona del Club de Esports UCAM<br><br>- Teléfono: <br>968 278 768<br><br>- Correo electrónico:<br>esports@ucam.edu<br><br>- Web: <br>https://www.ucamesports.com/<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi5b2buyiWccXGunm75Ch6oJPeE1mdNRLV2ktSh2GXUEqNfOUQ9xDI3uCG-kh4tJIE6Pujtb6PUEdcS4fC5CuPVKmtmsk7gNjQclS-Ol3nn9TfGg122HeYh9CxVrLQpvybABBoMG79LvR1JpXxsfgQS6St2fpP3stg0alI-1mUQRzB45FhLT-eB4X_5GMtjDW12mPWg7EbMeUI?fife=s16383" height="200" width="auto" /><br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg7eTb82xA4CPPWTqCwWvaPXq-yx7DLrNzTC7a5F0o7Z5kZN8rLyHujq1nVivmaQ48kno8NDad5tSHDdL5FOc-dh04FMIW__Of1MgWhfAutytX5ZjmlhrAm4CaOF8HM7wshZsDd7YlGL9iPp3Dizb9adroV5Fb1uTq8WcwyVbKnj5AKBkMUyOqk2eaa9KqsZzuvOYMYoBJnaG4?fife=s16383" height="200" width="auto" />]]></description>
+        <styleUrl>#poly-FFD600-1200-77</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiO6qeflUXzyPAxb6ms2GooO06aF0VcJGNnxOCQizydymIssni8jSUuTPX9vg9QEWwbLmZDjdsxMttT6bXTfEj3RYEQDsbUNqS29Ly9MY0bgP0y0H7iOrYLHh80SVzmN-Gzhv5QX36aERjMYZ2JgBKML41AzkHMvGWMaQC_ZxvxFw4vBi_DhCe9nXG80OSPLpgIbkpOo5uwjzw?fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi5b2buyiWccXGunm75Ch6oJPeE1mdNRLV2ktSh2GXUEqNfOUQ9xDI3uCG-kh4tJIE6Pujtb6PUEdcS4fC5CuPVKmtmsk7gNjQclS-Ol3nn9TfGg122HeYh9CxVrLQpvybABBoMG79LvR1JpXxsfgQS6St2fpP3stg0alI-1mUQRzB45FhLT-eB4X_5GMtjDW12mPWg7EbMeUI?fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg7eTb82xA4CPPWTqCwWvaPXq-yx7DLrNzTC7a5F0o7Z5kZN8rLyHujq1nVivmaQ48kno8NDad5tSHDdL5FOc-dh04FMIW__Of1MgWhfAutytX5ZjmlhrAm4CaOF8HM7wshZsDd7YlGL9iPp3Dizb9adroV5Fb1uTq8WcwyVbKnj5AKBkMUyOqk2eaa9KqsZzuvOYMYoBJnaG4?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1855997,37.9908197,0
+                -1.1855742,37.9907954,0
+                -1.1854307,37.9909042,0
+                -1.1854616,37.9909201,0
+                -1.1855997,37.9908197,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Zona de estudio</name>
+        <styleUrl>#poly-E65100-1200-77-nodesc</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1855997,37.9908197,0
+                -1.1857271,37.9907319,0
+                -1.1856949,37.9907034,0
+                -1.1855742,37.9907954,0
+                -1.1855997,37.9908197,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Monasterio Planta 0</name>
+      <Placemark>
+        <name>Sala Capitular</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiF2b4jifExzjDDlNmMj3necbeE3qhsPoIGmExNNzI8-rWfCkUCChGzoGCibSfxIxPEiUMlcfKsaNlEr-0mAUG9WcXVulgCCskl_jGKIbrMfpovs4CL0PxDCnjuA3u0J5GTkpgyMehgcNtAVM2hvZVbXB5yN2NTyepBl2dXRWT7pgmGegIpuI99cUyWewKVcwtX0DSAMnQCrw?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+        <styleUrl>#poly-FF5252-1200-94</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiF2b4jifExzjDDlNmMj3necbeE3qhsPoIGmExNNzI8-rWfCkUCChGzoGCibSfxIxPEiUMlcfKsaNlEr-0mAUG9WcXVulgCCskl_jGKIbrMfpovs4CL0PxDCnjuA3u0J5GTkpgyMehgcNtAVM2hvZVbXB5yN2NTyepBl2dXRWT7pgmGegIpuI99cUyWewKVcwtX0DSAMnQCrw?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.185569,37.9910709,0
+                -1.1855288,37.9910382,0
+                -1.1854657,37.9910836,0
+                -1.1855073,37.9911185,0
+                -1.185569,37.9910709,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Administración</name>
+        <description><![CDATA[Tlf: 968 27 88 74<br><br>administracion@ucam.edu]]></description>
+        <styleUrl>#poly-3949AB-1200-102</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1852123,37.9915207,0
+                -1.18529,37.9914604,0
+                -1.1852431,37.9914213,0
+                -1.185164,37.9914826,0
+                -1.1852123,37.9915207,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Conserjería </name>
+        <description><![CDATA[- Teléfono: <br>968 27 88 05]]></description>
+        <styleUrl>#poly-7CB342-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1856874,37.9908988,0
+                -1.1857256,37.9908725,0
+                -1.1856887,37.9908439,0
+                -1.1856498,37.9908735,0
+                -1.1856874,37.9908988,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Conserjería </name>
+        <description><![CDATA[- Teléfono: <br>968 27 88 05]]></description>
+        <styleUrl>#icon-1657-0F9D58-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1856883,37.990871,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>San Antonio Technologies </name>
+        <description><![CDATA[- Horario de atención:<br>8:00 - 14:00h / 16:00 - 19:30h <br><br>- Teléfono: <br>968 278 775<br><br>- E-mail: <br>info@sat.ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1850722,37.9913587,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Secretaria de Presidencia y Rectorado</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 803<br><br>- E-mail: <br>presidencia@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1849849,37.9913196,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Secretario General</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 800<br><br>- E-mail: <br>jalarcon@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1849635,37.9913069,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vicerrectorado de Extensión Universitaria</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 704<br><br>- E-mail: <br>extensionuniversitaria@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1857275,37.991238,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Instituto Internacional de Caridad y Voluntariado</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 a 19:30h <br><br>- Teléfono: <br>968 278 599<br><br>- E-mail: <br>voluntario@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1857154,37.9912327,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Servicio de Alojamiento</name>
+        <description><![CDATA[Aquí encontrarás todas las opciones de búsqueda de alojamiento para estudiar en la UCAM.<br><br>- Contacto:<br> (+34) 968 27 79 71<br>(+34) 659 68 56 73<br><br>info@spainhousing.es <br><br> De 09:00 a 14:00h<br><br> Se encuentra ubicado en Admisiones internacionales junto a la biblioteca, situado en la planta baja del monasterio.<br><br>https://www.ucam.edu/servicios/alojamientos]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1859268,37.9905527,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Servicio de Alojamiento</name>
+        <description><![CDATA[Aquí encontrarás todas las opciones de búsqueda de alojamiento para estudiar en la UCAM.<br><br>- Contacto:<br>(+34) 968 27 79 71<br>(+34) 659 68 56 73<br><br>info@spainhousing.es<br><br>De 09:00 a 14:00h<br><br>Se encuentra ubicado en Admisiones internacionales junto a la biblioteca, situado en la planta baja del monasterio.<br><br>https://www.ucam.edu/servicios/alojamientos]]></description>
+        <styleUrl>#poly-A1C2FA-1200-161</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.185955,37.9905601,0
+                -1.1859268,37.9905347,0
+                -1.1858946,37.9905601,0
+                -1.1859241,37.9905844,0
+                -1.185955,37.9905601,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Sección de Títluos</name>
+        <description><![CDATA[En sección de títulos te proporcionamos toda la información necesaria para que obtengas tu título oficial tras concluir tus estudios.<br><br>https://www.ucam.edu/servicios/seccion-de-titulos<br><br>968 278 694<br><br>titulos@ucam.edu]]></description>
+        <styleUrl>#icon-1726-A52714-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1858756,37.9906064,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sección de Títulos</name>
+        <description><![CDATA[En sección de títulos te proporcionamos toda la información necesaria para que obtengas tu título oficial tras concluir tus estudios.<br><br>https://www.ucam.edu/servicios/seccion-de-titulos<br><br>968 278 694<br><br>titulos@ucam.edu]]></description>
+        <styleUrl>#poly-A52714-1200-133</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1858717,37.9905715,0
+                -1.1858356,37.9906019,0
+                -1.1858716,37.9906234,0
+                -1.1859078,37.9905969,0
+                -1.1858717,37.9905715,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Monasterio Planta 1</name>
+      <Placemark>
+        <name>Gabinete de Comunicación </name>
+        <description><![CDATA[Horario de atención:<br>8:00 - 15:00h / 17:00 - 19:30h <br><br>Teléfono: <br>968 278 743<br><br>E-mail: <br>gabicom@ucam.edu ]]></description>
+        <styleUrl>#icon-1648-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1853402,37.9915324,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Protocolo</name>
+        <description><![CDATA[- Horario de atención: <br>9:00 a 14:00 / 17:00 a 19:30<br> <br>- Teléfono<br>968 278 720<br> <br>- Correo electrónico<br>protocolo@ucam.edu]]></description>
+        <styleUrl>#poly-0F9D58-1200-92</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1854832,37.9913793,0
+                -1.1855381,37.9914269,0
+                -1.1855944,37.9913814,0
+                -1.1855382,37.9913402,0
+                -1.1854832,37.9913793,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Protocolo</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 720<br><br>- E-mail: <br>protocolo@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0F9D58-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1855471,37.9913836,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Investigación</name>
+        <description><![CDATA[- Teléfono de contacto: <br>968 27 88 22 <br> <br>- Correo electrónico: <br>serinvestigacion@ucam.edu <br> <br>- Web:<br>http://investigacion.ucam.edu/]]></description>
+        <styleUrl>#poly-FFD600-1200-94</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1858812,37.9907499,0
+                -1.1858305,37.9907039,0
+                -1.1857688,37.9907472,0
+                -1.1858225,37.9907938,0
+                -1.1858812,37.9907499,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Investigación </name>
+        <description><![CDATA[- Teléfono de contacto: <br>968 27 88 22 <br><br>- Correo electrónico: <br>serinvestigacion@ucam.edu <br><br>- Web:<br>http://investigacion.ucam.edu/]]></description>
+        <styleUrl>#icon-1899-FBC02D-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1858319,37.9907531,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>RRHH</name>
+        <description><![CDATA[- Horario de atención al público: <br>09:00 a 14:00h / 17:00 a 19:30h<br><br>- Teléfono: <br>968 278 863<br><br>- Correo: <br>rrhh@ucam.edu ]]></description>
+        <styleUrl>#poly-F9A825-1200-92</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1857232,37.991207,0
+                -1.1856427,37.991263,0
+                -1.1856964,37.9913106,0
+                -1.1857785,37.9912525,0
+                -1.1857232,37.991207,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>RRHH</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 863<br><br>- E-mail: <br>rrhh@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-FBC02D-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1857081,37.991261,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ORI</name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1855819,37.9908046,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OTRI</name>
+        <description><![CDATA[- Horario de atención:<br>10:00 - 13:30h / 17:00 - 19:00h <br><br>- Teléfono: <br>968 278 968<br><br>- E-mail: <br>otri@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1855433,37.9908439,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OPRI</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 a 19:30h <br><br>- Teléfono: <br>968 278 712<br><br>- E-mail: <br>opri@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.185649,37.9907539,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vicerrectorado de Enseñanza Virtual</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 20:30h <br><br>- Teléfono: <br>968 278 613<br><br>- E-mail: <br>vicerrectoradoeduacionvirtual@ucam.edu ]]></description>
+        <styleUrl>#icon-1820-FBC02D-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1841576,37.9913566,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vicerrectorado de RRII y Comunicación</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 a 19:30h <br><br>- Teléfono: <br>968 278 579<br><br>- E-mail: <br>mbruno@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1856661,37.9907764,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ESI - Idiomas</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfono: <br>968 278 640 / 968 278 642<br><br>- E-mail: <br>escueladeidiomas@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1855202,37.9908514,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Proyectos Educativos Internacionales </name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 16:00 - 19:30h <br><br>- Teléfono: <br>968 278 604<br><br>- E-mail: <br>eduprojects@ucam.edu ]]></description>
+        <styleUrl>#icon-1899-E65100-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1853149,37.9915494,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Atención a la Diversidad y Discapacidad</name>
+        <description><![CDATA[- Horario de atención:<br>9:00 - 14:00h / 17:00 - 19:30h <br><br>- Teléfonos de contacto: <br>968 278 550 (Educación)<br>968 278 788 (Psicología) <br><br>- E-mail: seap@ucam.edu ]]></description>
+        <styleUrl>#icon-1735-673AB7-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1852503,37.9915191,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Departamento de Relaciones Institucionales </name>
+        <description><![CDATA[- Dirección de Comunicación<br>- Dirección Multimedia<br>- Marketing Nacional e Internacional<br>- International Admissions  ]]></description>
+        <styleUrl>#poly-FF5252-1200-77</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1854236,37.9915073,0
+                -1.1853767,37.9914671,0
+                -1.1852587,37.9915559,0
+                -1.1853038,37.9915917,0
+                -1.1854236,37.9915073,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Planificación de horarios y espacios</name>
+        <description><![CDATA[planificacionhorarios@ucam.edu<br>Ext. 686]]></description>
+        <styleUrl>#poly-FFD600-1200-138</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1856174,37.9909517,0
+                -1.1855839,37.99092,0
+                -1.1855374,37.9909531,0
+                -1.1855777,37.9909826,0
+                -1.1856174,37.9909517,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Planificación de horarios y espacios</name>
+        <description><![CDATA[planificacionhorarios@ucam.edu<br>Ext. 686]]></description>
+        <styleUrl>#icon-1604-F9A825-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1855731,37.9909538,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Monasterio Planta 2</name>
+      <Placemark>
+        <name>Atención al Usuario </name>
+        <description><![CDATA[- Teléfono: <br>968 27 88 58<br><br>- E-mail: <br>atenuser@ucam.edu]]></description>
+        <styleUrl>#poly-0288D1-1200-89</styleUrl>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -1.1855168,37.9910296,0
+                -1.1855777,37.9909826,0
+                -1.1855374,37.9909531,0
+                -1.1854792,37.9909965,0
+                -1.1855168,37.9910296,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Atención al Usuario </name>
+        <description><![CDATA[- Teléfono: <br>968 27 88 58<br><br>- E-mail: <br>atenuser@ucam.edu]]></description>
+        <styleUrl>#icon-1608-0288D1</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1855203,37.990994,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Informática</name>
+        <description><![CDATA[-Horario de atención:<br>8:00h a 19:30h<br>Horario de verano:<br>8:00h a 15:00h<br><br>- Teléfono:<br>968 278 858<br><br>- E-mail:<br>atenuser@ucam.edu]]></description>
+        <styleUrl>#icon-1895-1A237E</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1854872,37.9910533,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Indicaciones de 37.9911, -1.1849 a Reprografía y Librería </name>
+      <Placemark>
+        <name>Indicaciones de 37.9911, -1.1849 a Reprografía y Librería </name>
+        <styleUrl>#line-1267FF-5000-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            -1.18473,37.99116,0
+            -1.18473,37.99117,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>37.9911, -1.1849</name>
+        <styleUrl>#icon-1899-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1847312,37.9911614,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Reprografía y Librería </name>
+        <styleUrl>#icon-1899-DB4436-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -1.1847336,37.9911655,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

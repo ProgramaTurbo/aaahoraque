@@ -11,6 +11,10 @@
     "db:status": "docker compose ps",
     "test": "turbo test && pnpm test:engine",
     "test:engine": "cd services/decision-engine && .venv/bin/python -m pytest",
+    "test:degree-kpis": "node --test apps/web/src/lib/degrees/kpi-model.test.mjs scripts/test-degree-kpi-catalog.mjs",
+    "test:degree-kpis:db": "node scripts/test-degree-kpis-db.mjs",
+    "test:degree-kpis:api": "node scripts/test-degree-kpis-api.mjs",
+    "degree-kpis": "node scripts/degree-kpis.mjs",
     "build": "turbo build",
     "lint": "turbo lint"
   },

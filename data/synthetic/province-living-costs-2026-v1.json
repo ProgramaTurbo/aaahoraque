@@ -1,0 +1,532 @@
+{
+  "countryCode": "ES",
+  "dataKind": "synthetic",
+  "currency": "EUR",
+  "referenceYear": 2026,
+  "scenario": "student_shared_room",
+  "simulationVersion": "province-living-costs-2026-v1",
+  "sourceName": "AAAhoraQue · escenario editorial sintético de costes de vida",
+  "assumptions": "DATOS SINTÉTICOS. Presupuesto mensual por estudiante en habitación de piso compartido, cocina en casa y transporte público. Referencia urbana universitaria orientativa para la provincia; no es una media observada ni una tarifa real. Suministros e internet se pagan aparte del alquiler. No incluye matrícula, fianza, mudanza, coche, deudas ni gastos extraordinarios grandes. Importes editoriales para simulación, sin calibración estadística.",
+  "provinces": [
+    {
+      "provinceCode": "01",
+      "provinceName": "Araba/Álava",
+      "housingMonthly": 470,
+      "foodMonthly": 245,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "02",
+      "provinceName": "Albacete",
+      "housingMonthly": 310,
+      "foodMonthly": 220,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "03",
+      "provinceName": "Alacant/Alicante",
+      "housingMonthly": 480,
+      "foodMonthly": 240,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "04",
+      "provinceName": "Almería",
+      "housingMonthly": 340,
+      "foodMonthly": 225,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "05",
+      "provinceName": "Ávila",
+      "housingMonthly": 310,
+      "foodMonthly": 220,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "06",
+      "provinceName": "Badajoz",
+      "housingMonthly": 290,
+      "foodMonthly": 215,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "07",
+      "provinceName": "Illes Balears",
+      "housingMonthly": 650,
+      "foodMonthly": 265,
+      "utilitiesInternetMonthly": 65,
+      "transportMonthly": 45,
+      "personalLeisureMonthly": 110,
+      "contingencyMonthly": 55
+    },
+    {
+      "provinceCode": "08",
+      "provinceName": "Barcelona",
+      "housingMonthly": 680,
+      "foodMonthly": 265,
+      "utilitiesInternetMonthly": 65,
+      "transportMonthly": 45,
+      "personalLeisureMonthly": 110,
+      "contingencyMonthly": 55
+    },
+    {
+      "provinceCode": "09",
+      "provinceName": "Burgos",
+      "housingMonthly": 350,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "10",
+      "provinceName": "Cáceres",
+      "housingMonthly": 290,
+      "foodMonthly": 215,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "11",
+      "provinceName": "Cádiz",
+      "housingMonthly": 410,
+      "foodMonthly": 235,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "12",
+      "provinceName": "Castelló/Castellón",
+      "housingMonthly": 360,
+      "foodMonthly": 225,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "13",
+      "provinceName": "Ciudad Real",
+      "housingMonthly": 290,
+      "foodMonthly": 215,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "14",
+      "provinceName": "Córdoba",
+      "housingMonthly": 320,
+      "foodMonthly": 220,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "15",
+      "provinceName": "A Coruña",
+      "housingMonthly": 390,
+      "foodMonthly": 235,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "16",
+      "provinceName": "Cuenca",
+      "housingMonthly": 300,
+      "foodMonthly": 220,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "17",
+      "provinceName": "Girona",
+      "housingMonthly": 470,
+      "foodMonthly": 245,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "18",
+      "provinceName": "Granada",
+      "housingMonthly": 390,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "19",
+      "provinceName": "Guadalajara",
+      "housingMonthly": 410,
+      "foodMonthly": 235,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "20",
+      "provinceName": "Gipuzkoa",
+      "housingMonthly": 620,
+      "foodMonthly": 260,
+      "utilitiesInternetMonthly": 65,
+      "transportMonthly": 45,
+      "personalLeisureMonthly": 110,
+      "contingencyMonthly": 55
+    },
+    {
+      "provinceCode": "21",
+      "provinceName": "Huelva",
+      "housingMonthly": 330,
+      "foodMonthly": 220,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "22",
+      "provinceName": "Huesca",
+      "housingMonthly": 350,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "23",
+      "provinceName": "Jaén",
+      "housingMonthly": 280,
+      "foodMonthly": 210,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "24",
+      "provinceName": "León",
+      "housingMonthly": 300,
+      "foodMonthly": 220,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "25",
+      "provinceName": "Lleida",
+      "housingMonthly": 350,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "26",
+      "provinceName": "La Rioja",
+      "housingMonthly": 360,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "27",
+      "provinceName": "Lugo",
+      "housingMonthly": 280,
+      "foodMonthly": 215,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "28",
+      "provinceName": "Madrid",
+      "housingMonthly": 650,
+      "foodMonthly": 260,
+      "utilitiesInternetMonthly": 65,
+      "transportMonthly": 45,
+      "personalLeisureMonthly": 110,
+      "contingencyMonthly": 55
+    },
+    {
+      "provinceCode": "29",
+      "provinceName": "Málaga",
+      "housingMonthly": 550,
+      "foodMonthly": 250,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 55
+    },
+    {
+      "provinceCode": "30",
+      "provinceName": "Murcia",
+      "housingMonthly": 350,
+      "foodMonthly": 225,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "31",
+      "provinceName": "Navarra",
+      "housingMonthly": 480,
+      "foodMonthly": 245,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "32",
+      "provinceName": "Ourense",
+      "housingMonthly": 280,
+      "foodMonthly": 215,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "33",
+      "provinceName": "Asturias",
+      "housingMonthly": 360,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "34",
+      "provinceName": "Palencia",
+      "housingMonthly": 280,
+      "foodMonthly": 215,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "35",
+      "provinceName": "Las Palmas",
+      "housingMonthly": 470,
+      "foodMonthly": 245,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "36",
+      "provinceName": "Pontevedra",
+      "housingMonthly": 390,
+      "foodMonthly": 235,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "37",
+      "provinceName": "Salamanca",
+      "housingMonthly": 340,
+      "foodMonthly": 225,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "38",
+      "provinceName": "Santa Cruz de Tenerife",
+      "housingMonthly": 490,
+      "foodMonthly": 250,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "39",
+      "provinceName": "Cantabria",
+      "housingMonthly": 450,
+      "foodMonthly": 245,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "40",
+      "provinceName": "Segovia",
+      "housingMonthly": 420,
+      "foodMonthly": 235,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "41",
+      "provinceName": "Sevilla",
+      "housingMonthly": 430,
+      "foodMonthly": 240,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "42",
+      "provinceName": "Soria",
+      "housingMonthly": 320,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "43",
+      "provinceName": "Tarragona",
+      "housingMonthly": 420,
+      "foodMonthly": 240,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "44",
+      "provinceName": "Teruel",
+      "housingMonthly": 270,
+      "foodMonthly": 215,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "45",
+      "provinceName": "Toledo",
+      "housingMonthly": 350,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "46",
+      "provinceName": "València/Valencia",
+      "housingMonthly": 500,
+      "foodMonthly": 245,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 55
+    },
+    {
+      "provinceCode": "47",
+      "provinceName": "Valladolid",
+      "housingMonthly": 350,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "48",
+      "provinceName": "Bizkaia",
+      "housingMonthly": 580,
+      "foodMonthly": 255,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 55
+    },
+    {
+      "provinceCode": "49",
+      "provinceName": "Zamora",
+      "housingMonthly": 270,
+      "foodMonthly": 210,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "50",
+      "provinceName": "Zaragoza",
+      "housingMonthly": 400,
+      "foodMonthly": 235,
+      "utilitiesInternetMonthly": 70,
+      "transportMonthly": 35,
+      "personalLeisureMonthly": 95,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "51",
+      "provinceName": "Ceuta",
+      "housingMonthly": 350,
+      "foodMonthly": 235,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    },
+    {
+      "provinceCode": "52",
+      "provinceName": "Melilla",
+      "housingMonthly": 330,
+      "foodMonthly": 230,
+      "utilitiesInternetMonthly": 55,
+      "transportMonthly": 25,
+      "personalLeisureMonthly": 80,
+      "contingencyMonthly": 45
+    }
+  ]
+}
