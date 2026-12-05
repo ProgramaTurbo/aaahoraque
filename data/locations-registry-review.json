@@ -1,0 +1,832 @@
+{
+  "startedAt": "2026-12-05T13:34:31.583Z",
+  "mode": "numbered-portals",
+  "pendingAtStart": 320,
+  "totalCandidates": 100,
+  "completed": true,
+  "checked": 100,
+  "accepted": [
+    {
+      "centerId": "3c388d56-2d29-584e-bba2-921bf1bdd221",
+      "university": "Universidad de Castilla-La Mancha",
+      "center": "Facultad de Educación de Ciudad Real",
+      "latitude": 38.99084466883975,
+      "longitude": -3.9216877801812493,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=034&codigoCentro=13003713&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Ronda+de+Calatrava+3%2C+Ciudad+Real&cod_postal_filter=13003&limit=33",
+      "portalId": "08.13.G13_130340097120",
+      "address": "Ronda de Calatrava, 3",
+      "registryPostcode": "13003",
+      "geographicPostcode": "13003",
+      "retrievedAt": "2026-12-05T12:55:52.083Z"
+    },
+    {
+      "centerId": "747b9d3a-77dc-5042-a53c-8c386ad6a1ed",
+      "university": "Universidad de La Laguna",
+      "center": "Escuela Universitaria de Enfermería Ntra. Sra. de la Candelaria",
+      "latitude": 28.4495280231259,
+      "longitude": -16.28448923721848,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=015&codigoCentro=38008390&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Ctra.+del+Rosario+145%2C+Santa+Cruz+de+Tenerife&cod_postal_filter=38010&limit=33",
+      "portalId": "05.38.038_380380004727",
+      "address": "Ctra. del Rosario, 145",
+      "registryPostcode": "38010",
+      "geographicPostcode": "38010",
+      "retrievedAt": "2026-12-05T13:34:33.142Z"
+    },
+    {
+      "centerId": "ba2a66bb-5092-56c4-9d67-d44e51999a89",
+      "university": "Universidad Internacional de la Empresa",
+      "center": "Facultad de Ciencias Sociales Aplicadas y de la Comunicación",
+      "latitude": 40.61963909007992,
+      "longitude": -3.7271497394947803,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=094&codigoCentro=28055250&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Avenida+de+Espa%C3%B1a+4%2C+Tres+Cantos&cod_postal_filter=28760&limit=33",
+      "portalId": "13.PV.MUN_289030494747",
+      "address": "Avenida de España, número 4,",
+      "registryPostcode": "28760",
+      "geographicPostcode": "28760",
+      "retrievedAt": "2026-12-05T13:34:37.863Z"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "c7e7b71a-00bc-5960-a6d9-4e9a14c7481c",
+      "center": "Facultad de Ciencias Jurídicas, Económicas  y Sociales",
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Jorge Juan nº 18"
+    },
+    {
+      "id": "df762ec0-32d4-54dd-8bba-28c1c5e2df75",
+      "center": "Facultad de Filosofía, Letras y Humanidades",
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Guillem de Castro, 94"
+    },
+    {
+      "id": "eb767279-eee3-53ae-9683-123c3530b36f",
+      "center": "Facultad de Medicina y Ciencias de la Salud",
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "registry_detail_mismatch",
+      "address": "C/ Quevedo nº 2"
+    },
+    {
+      "id": "407020a4-e9f2-5c55-b6a1-064fa51086ab",
+      "center": "Facultad de Veterinaria y Ciencias Experimentales",
+      "province": "Valencia/València",
+      "university": "Católica de Valencia San Vicente Mártir",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Guillem de Castro, 94"
+    },
+    {
+      "id": "b04ff172-4809-5019-9289-2ff4b7b87374",
+      "center": "Escuela de Arquitectura y Diseño / School of Architecture and Design",
+      "province": "Segovia",
+      "university": "IE Universidad",
+      "reason": "no_unique_exact_portal",
+      "address": "Campus de Santa Cruz la Real. Cardenal Zúñiga, 12"
+    },
+    {
+      "id": "c61e43b3-4330-5e10-942f-2497b51ff633",
+      "center": "Escuela Politécnica Superior",
+      "province": "Gipuzkoa",
+      "university": "Mondragon Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Loramendi, 4"
+    },
+    {
+      "id": "3551d3fb-eee1-531d-9c94-0e37189be045",
+      "center": "Facultad de Ciencias Gastronómicas",
+      "province": "Gipuzkoa",
+      "university": "Mondragon Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Paseo Juan Avelino Barriola, 101"
+    },
+    {
+      "id": "e6935b38-ad8f-5daf-8d33-6de79f278c81",
+      "center": "Escuela de Ingeniería, Arquitectura y Diseño",
+      "province": "Madrid",
+      "university": "Universidad Alfonso X El Sabio",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida de la Universidad, 1"
+    },
+    {
+      "id": "023a9e64-1941-5283-8be3-c908e0424375",
+      "center": "Facultad de Ciencias Biomédicas y de la Salud",
+      "province": "Madrid",
+      "university": "Universidad Alfonso X El Sabio",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida de la Universidad, 1"
+    },
+    {
+      "id": "68999781-b154-56ca-b3bd-f18221a2b964",
+      "center": "Facultad de Derecho y de Relaciones Internacionales",
+      "province": "Madrid",
+      "university": "Universidad Antonio de Nebrija",
+      "reason": "no_unique_exact_portal",
+      "address": "C. de Sta. Cruz de Marcenado, 27"
+    },
+    {
+      "id": "06940969-9baa-5f84-9770-c5e22f3127f3",
+      "center": "Centro Universitario HM de Ciencias de la Salud",
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Castillo de Alarcón, número 49"
+    },
+    {
+      "id": "e67d07fa-f2dd-5cf3-85f1-0d5e1065a057",
+      "center": "Escuela Politécnica Superior de Tecnología y Ciencia",
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Castillo de Alarcón, 49   Urbanización Villafranca del Castillo"
+    },
+    {
+      "id": "148c3f9e-fc70-56d4-886e-4c1ee1613c02",
+      "center": "Facultad de Comunicación y Diseño",
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Castillo de Alarcón, 49   Urbanización Villafranca del Castillo"
+    },
+    {
+      "id": "ceca77f1-7bad-56ab-a9c9-41b0dd478ab3",
+      "center": "Facultad de Salud",
+      "province": "Madrid",
+      "university": "Universidad Camilo José Cela",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Castillo de Alarcón, 49   Urbanización Villafranca del Castillo"
+    },
+    {
+      "id": "378d3f45-f305-5d7f-97e3-1054bb3e5045",
+      "center": "Facultad de Ciencias de la Salud-Centro de Elche",
+      "province": "Alicante/Alacant",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Carmelitas, 3"
+    },
+    {
+      "id": "b76986d8-2eac-5cf2-be4a-538e0c02da39",
+      "center": "Facultad de Derecho, Empresa y Ciencias Políticas-Centro de Elche",
+      "province": "Alicante/Alacant",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Carmelitas, 3"
+    },
+    {
+      "id": "3d27545e-cef7-5a05-9401-0237293bbfef",
+      "center": "Facultad de Humanidades y Ciencias de la Comunicación-Centro de Elche",
+      "province": "Alicante/Alacant",
+      "university": "Universidad Cardenal Herrera-CEU",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Carmelitas, 3"
+    },
+    {
+      "id": "9c148ba2-6f62-546c-9e61-0cff1fd5943f",
+      "center": "Centro de Educación Superior 'Alma Mater'",
+      "province": "Madrid",
+      "university": "Universidad Católica San Antonio",
+      "reason": "registry_detail_mismatch",
+      "address": "Avenida de la Constitución nº 190"
+    },
+    {
+      "id": "fb7e30e3-2cb0-5a14-b811-92b38450f41b",
+      "center": "ENTI - Escuela de Nuevas Tecnologías Interactivas",
+      "province": "Barcelona",
+      "university": "Universidad de Barcelona",
+      "reason": "no_unique_exact_portal",
+      "address": "calle Baldiri i Reixac, núm. 7"
+    },
+    {
+      "id": "cae30f82-a18a-576f-be1b-7ee1fdfd522b",
+      "center": "Centro de Enfermería Salus Infirmorum",
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "registry_detail_mismatch",
+      "address": "C/ Ancha, nº 29"
+    },
+    {
+      "id": "b591fa21-f81e-5ab1-833b-a14d7f43815f",
+      "center": "Facultad de Ciencias del Trabajo",
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "registry_detail_mismatch",
+      "address": "Calle Enrique Villegas Vélez, nº 1"
+    },
+    {
+      "id": "f18272de-1cfe-5047-b5f0-4cc800d444e8",
+      "center": "Facultad de Ciencias del Trabajo. Sede de Jerez",
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "registry_detail_mismatch",
+      "address": "Avda. de la Universidad, nº 4"
+    },
+    {
+      "id": "66060b37-6048-5035-bcf0-a01509eecaa8",
+      "center": "Facultad de Ciencias Económicas y Empresariales. Sede en Jerez",
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "registry_detail_mismatch",
+      "address": "Avenida de la Universidad, nº 4"
+    },
+    {
+      "id": "e1d0314e-46e0-58cd-9277-bc2d54723a10",
+      "center": "Facultad de Derecho",
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "registry_detail_mismatch",
+      "address": "Avenida de la Universidad, nº 4"
+    },
+    {
+      "id": "7d0fa053-d320-543f-8aee-68e596e32c79",
+      "center": "Escuela Superior de Informática",
+      "province": "Ciudad Real",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_unique_exact_portal",
+      "address": "Paseo de la Universidad, 4. Edificio Fermín Caballero"
+    },
+    {
+      "id": "fdbf1744-717f-50f6-8f45-1dc0d0b66dd0",
+      "center": "Escuela Universitaria de Magisterio Begoñako Andra Mari",
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Barrainkua, 2"
+    },
+    {
+      "id": "0d246a29-3c4d-5ca6-9e87-b416717545c1",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_unique_exact_portal",
+      "address": "Hermanos Aguirre, 2"
+    },
+    {
+      "id": "1876e4d5-aa30-5114-8e6f-62921ff1c628",
+      "center": "Facultad de Ciencias Sociales y Humanas",
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida de las Universidades, 24"
+    },
+    {
+      "id": "62552875-d6e5-50d8-9d97-299a2f69fd57",
+      "center": "Facultad de Derecho",
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida de las Universidades, 24"
+    },
+    {
+      "id": "e0183347-cb72-5bda-aa43-684564cd814f",
+      "center": "Facultad de Ingeniería",
+      "province": "Bizkaia",
+      "university": "Universidad de Deusto",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida de las Universidades, 24"
+    },
+    {
+      "id": "580a7752-d94c-5078-ac5a-c21c25c1c8ec",
+      "center": "Facultad de Ciencias de la Salud de Ceuta",
+      "province": "Ceuta",
+      "university": "Universidad de Granada",
+      "reason": "no_unique_exact_portal",
+      "address": "Hospital de la Cruz Roja. Paseo de la Marina, 39"
+    },
+    {
+      "id": "e381570e-f0d3-540a-bb68-f360010e8b4a",
+      "center": "Facultad de Ciencias de la Salud de Melilla",
+      "province": "Melilla",
+      "university": "Universidad de Granada",
+      "reason": "no_unique_exact_portal",
+      "address": "Campus de Melilla. Calle Santander, 1"
+    },
+    {
+      "id": "425c3922-6ff5-564b-9f6c-3f2c90dca7ef",
+      "center": "Centro Universitario Sagrada Familia (Úbeda)",
+      "province": "Jaén",
+      "university": "Universidad de Jaén",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida Cristo Rey, 25"
+    },
+    {
+      "id": "acb78eec-db79-5e37-a692-61bb66d94edb",
+      "center": "Escuela Superior de Ingeniería y Tecnología",
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_unique_exact_portal",
+      "address": "Camino San Francisco de Paula, nº 19."
+    },
+    {
+      "id": "67b6e839-8110-597c-97ef-3cf5e7985065",
+      "center": "Facultad de Ciencias Sociales y de la Comunicación",
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_unique_exact_portal",
+      "address": "Camino La Hornera, 37"
+    },
+    {
+      "id": "84e97282-5cf4-5563-94bb-7b01be145336",
+      "center": "Facultad de Derecho",
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_unique_exact_portal",
+      "address": "Facultad de Derecho. Apartado 456."
+    },
+    {
+      "id": "4d1eb0af-fe93-5fdc-975b-acf5e43e82cb",
+      "center": "Facultad de Economía, Empresa y Turismo",
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_unique_exact_portal",
+      "address": "Camino La Hornera, 37"
+    },
+    {
+      "id": "affa8e93-5038-5b3d-b8fd-e7175183286e",
+      "center": "Facultad de Farmacia",
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_unique_exact_portal",
+      "address": "C/ Santa María de la Soledad s/n. Apartado 456"
+    },
+    {
+      "id": "774f25a8-bc93-519c-9491-08936fa579ed",
+      "center": "Facultad de Ciencia y Tecnología de la Universidad de La Rioja",
+      "province": "La Rioja",
+      "university": "Universidad de la Rioja",
+      "reason": "no_unique_exact_portal",
+      "address": "Edificio CCT. Madre de Dios, 53"
+    },
+    {
+      "id": "d80ef3ff-1e4c-5323-a04f-28457d74402c",
+      "center": "Facultad de Derecho. Sede Universitaria de Menorca",
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_unique_exact_portal",
+      "address": "Can Salord. Carrer Mayor, 14"
+    },
+    {
+      "id": "68623f72-f910-5ba2-88ba-162d05280aa9",
+      "center": "Facultad de Educación. Sede Universitaria de Menorca",
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_unique_exact_portal",
+      "address": "Can Salord. Carrer Mayor, 14"
+    },
+    {
+      "id": "cba2127f-f090-533d-93fe-00aa245dea4c",
+      "center": "Facultad de Enfermería y Fisioterapia. Sede Universitaria de Menorca",
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_unique_exact_portal",
+      "address": "Can Salord. Carrer Mayor, 14"
+    },
+    {
+      "id": "88377709-4a92-5112-afba-e55fbe27e8f3",
+      "center": "Facultad de Medicina",
+      "province": "Illes Balears",
+      "university": "Universidad de las Illes Balears",
+      "reason": "no_unique_exact_portal",
+      "address": "Hospital Universitario Son Espases. Carretera de Valldemossa, 79"
+    },
+    {
+      "id": "38b7ecc8-7b28-5ba2-9626-e2437d61bdb5",
+      "center": "Escuela Universitaria de Turismo de Lanzarote",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Rafael Alberti, 50"
+    },
+    {
+      "id": "69087e18-f404-5703-8ae5-654bce768198",
+      "center": "Facultad de Ciencias de la Salud. Sección Lanzarote",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_portal",
+      "address": "Plaza de la Constitución, 9"
+    },
+    {
+      "id": "2657dd2e-ba7a-5580-abea-ed13f3e22d67",
+      "center": "Facultad de Veterinaria",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_portal",
+      "address": "Campus Universitario de Montaña Cardones.  Autovia de Bañaderos a Las Palmas, 80"
+    },
+    {
+      "id": "4ac60104-87eb-5f9d-b842-5a7a4e483e6f",
+      "center": "Escuela Universitaria de Trabajo Social Ntra. Sra. del Camino",
+      "province": "León",
+      "university": "Universidad de León",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Cardenal Landázuri, 27"
+    },
+    {
+      "id": "e1f0a105-3cad-55b4-b0d3-27414ff83182",
+      "center": "Escuela Técnica Superior de Ingeniería Agroalimentaria y Forestal y de Veterinaria",
+      "province": "Lleida",
+      "university": "Universidad de Lleida",
+      "reason": "no_unique_exact_portal",
+      "address": "Campus de ETSEA. Av. Alcalde Rovira Roure, 191"
+    },
+    {
+      "id": "e8c88295-651f-51da-bf06-678c41d5b455",
+      "center": "Facultad de Enfermería de Gijón",
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_unique_exact_portal",
+      "address": "Camino de los Prados, 395"
+    },
+    {
+      "id": "92f380a8-5623-5866-b170-730cbea4689e",
+      "center": "Centro Universitario de Formación de la Policía Nacional, O.A.",
+      "province": "Ávila",
+      "university": "Universidad de Salamanca",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida Juan Carlos I, 46"
+    },
+    {
+      "id": "b0919cf7-e1db-566a-a173-8bc8befd68be",
+      "center": "Escuela Politécnica Superior de Zamora",
+      "province": "Zamora",
+      "university": "Universidad de Salamanca",
+      "reason": "no_unique_exact_portal",
+      "address": "Campus Viriato. Avenida Cardenal Cisneros, 34"
+    },
+    {
+      "id": "c5399f00-1c99-589e-9a57-9eef513b7e86",
+      "center": "Escuela Universitaria de Relaciones Laborales",
+      "province": "Zamora",
+      "university": "Universidad de Salamanca",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle San Torcuato, 43"
+    },
+    {
+      "id": "45d1028a-2cee-5a8a-aa58-e97f73a0bd32",
+      "center": "Facultad de Ciencias de la Educación",
+      "province": "Zamora",
+      "university": "Universidad de Salamanca",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida Cardenal Cisneros, 34"
+    },
+    {
+      "id": "6c250f25-bfd8-58df-9347-026b0f13d537",
+      "center": "BAU, Centro Universitario de Artes y Diseño",
+      "province": "Barcelona",
+      "university": "Universidad de Vic-Universidad Central de Cataluña",
+      "reason": "no_unique_exact_portal",
+      "address": "C/ Pujades, 118 y 128"
+    },
+    {
+      "id": "9d294ab8-7aba-5a21-b73f-d376fbe536ef",
+      "center": "Escuela Universitaria de Profesorado de E.G.B. María Sedes Sapientiae",
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_unique_exact_portal",
+      "address": "Carretera de Madrid, 8"
+    },
+    {
+      "id": "9bf82de1-5af8-50a6-ae24-2b43537ac204",
+      "center": "Facultad de Diseño",
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_unique_exact_portal",
+      "address": "Maestranza, 2"
+    },
+    {
+      "id": "e3d47674-1e76-50d4-8f2b-742166d64689",
+      "center": "Facultad de Ciencias de la Salud y del Deporte",
+      "province": "Huesca",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_unique_exact_portal",
+      "address": "Plaza de la Universidad, 3"
+    },
+    {
+      "id": "23fedd4d-929c-51ae-bee9-2eedd13d92c0",
+      "center": "Facultad de Ciencias de la Educación",
+      "province": "Las Palmas",
+      "university": "Universidad del Atlántico Medio",
+      "reason": "no_unique_exact_portal",
+      "address": "Carretera de Quilmes, 37"
+    },
+    {
+      "id": "1c42ee7e-bf8f-52f6-86f3-eb6b3baf11cf",
+      "center": "Escuela de Ingeniería de Guipuzcoa. Sección Eibar",
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Avda Otaola, 29"
+    },
+    {
+      "id": "c000ee6a-6b1c-5b74-93b9-eab472c9b575",
+      "center": "Escuela de Ingeniería Dual de Elgoibar",
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Azkue Auzoa, 1"
+    },
+    {
+      "id": "dab7af83-202e-58f8-9675-25ea1b66d731",
+      "center": "Escuela Universitaria de Estudios Empresariales de la Camara de Comercio, Industria y Navegación",
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Licenciado Poza, 17"
+    },
+    {
+      "id": "f98b9ba7-1e0d-50ab-86a5-1e55384fe3e5",
+      "center": "Facultad de Economía y Empresa",
+      "province": "Bizkaia",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Avda. Lehendakari Agirre, 83"
+    },
+    {
+      "id": "02feaa93-877a-5813-bf25-100667043937",
+      "center": "Facultad de Economía y Empresa. Sección Álava",
+      "province": "Araba/Álava",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Comandante Izarduy, 23"
+    },
+    {
+      "id": "545d996e-6483-53eb-b795-f86ed830a332",
+      "center": "Facultad de Educación, Filosofía y Antropología",
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida Tolosa, 70"
+    },
+    {
+      "id": "4e8b251f-6435-54dc-83b9-820f5d976653",
+      "center": "Facultad de Farmacia",
+      "province": "Araba/Álava",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Paseo de la Universidad, 7"
+    },
+    {
+      "id": "7a583daa-c82a-5b4c-a968-9bcaabd83b1e",
+      "center": "Facultad de Letras",
+      "province": "Araba/Álava",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Paseo de la Universidad, 5"
+    },
+    {
+      "id": "7d97795a-bf5f-5abd-bf72-2c8e42e6129b",
+      "center": "Facultad de Medicina y Enfermería. Sección Guipuzcoa",
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Paseo Doctor José Beguiristaín, 105"
+    },
+    {
+      "id": "0a01e933-ade8-5050-ac96-288c87d91d8d",
+      "center": "Facultad de Psicología",
+      "province": "Gipuzkoa",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida de Tolosa, 70"
+    },
+    {
+      "id": "f7cff27d-1416-5ee0-9585-8256478331de",
+      "center": "Facultad de Relaciones Laborales y Trabajo Social. Sección Álava",
+      "province": "Araba/Álava",
+      "university": "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "reason": "no_unique_exact_portal",
+      "address": "C/ Los Apraiz, 2"
+    },
+    {
+      "id": "bfbe3ab5-3250-54ee-b6fb-c6c83a4c9d48",
+      "center": "Escuela de Ciencias, Ingeniería y Diseño",
+      "province": "Valencia/València",
+      "university": "Universidad Europea de Valencia",
+      "reason": "no_unique_exact_portal",
+      "address": "Paseo de la Alameda, 7"
+    },
+    {
+      "id": "cbeb2d07-0476-50f0-a95c-6caa4442ed19",
+      "center": "Facultad de Ciencias de la Salud",
+      "province": "Valencia/València",
+      "university": "Universidad Europea de Valencia",
+      "reason": "no_unique_exact_portal",
+      "address": "Paseo de la Alameda, 7"
+    },
+    {
+      "id": "a478fb00-bbd7-506a-a7f3-97167959b572",
+      "center": "Facultad de Ciencias Sociales",
+      "province": "Valencia/València",
+      "university": "Universidad Europea de Valencia",
+      "reason": "no_unique_exact_portal",
+      "address": "Paseo de la Alameda, 7"
+    },
+    {
+      "id": "5055251d-57df-590b-b5a5-6b1feef30f8c",
+      "center": "Facultad de Ciencias de la Salud (FCS)",
+      "province": "Las Palmas",
+      "university": "Universidad Fernando Pessoa-Canarias (UFP-C)",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Alcalde Francisco Hernández González, 28"
+    },
+    {
+      "id": "f610ea41-4f80-58d7-863c-b96a93f0207b",
+      "center": "Facultad de Ciencias Humanas y Sociales (FCHS)",
+      "province": "Las Palmas",
+      "university": "Universidad Fernando Pessoa-Canarias (UFP-C)",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Alcalde Francisco Hernández González, 28"
+    },
+    {
+      "id": "486ff6b6-ec1a-5257-846c-f80c799732f0",
+      "center": "Facultad de Ciencias y Tecnología (FCT)",
+      "province": "Las Palmas",
+      "university": "Universidad Fernando Pessoa-Canarias (UFP-C)",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Alcalde Francisco Hernández González, 28"
+    },
+    {
+      "id": "0e80555c-41c9-5b37-ba08-022155f85163",
+      "center": "Facultad de Administración de Empresas y Derecho (Campus de A Coruña)",
+      "province": "A Coruña",
+      "university": "Universidad Intercontinental de la Empresa",
+      "reason": "no_unique_exact_portal",
+      "address": "Ronda de Nelle, 31"
+    },
+    {
+      "id": "1a9d10e4-6170-58ac-a14b-b1a255d19b88",
+      "center": "Facultad de Ciencia, Tecnología y Gestión de la Salud (Campus de A Coruña)",
+      "province": "A Coruña",
+      "university": "Universidad Intercontinental de la Empresa",
+      "reason": "registry_detail_mismatch",
+      "address": "Ronda de Nelle, 31"
+    },
+    {
+      "id": "e30c6bc1-23b4-559c-9ef2-6ab6a8abaf68",
+      "center": "Facultad de Ingeniería y Tecnología Empresarial (Campus de A Coruña)",
+      "province": "A Coruña",
+      "university": "Universidad Intercontinental de la Empresa",
+      "reason": "registry_detail_mismatch",
+      "address": "Ronda de Nelle, 31"
+    },
+    {
+      "id": "32917314-8fce-51ab-af7f-355f79cf40c5",
+      "center": "Facultad de Ciencias de la Salud",
+      "province": "Madrid",
+      "university": "Universidad Internacional Villanueva",
+      "reason": "registry_detail_mismatch",
+      "address": "C/ Costa Brava nº 6"
+    },
+    {
+      "id": "0d4bebd4-5d98-5b77-a171-947876127416",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "province": "Madrid",
+      "university": "Universidad Internacional Villanueva",
+      "reason": "registry_detail_mismatch",
+      "address": "C/ Costa Brava nº 6"
+    },
+    {
+      "id": "abdf1b33-dcd4-5518-bcd1-18d3dadfffdd",
+      "center": "Centro Universitario EAE",
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Aragón, 55 y Calle Tarragona, 110"
+    },
+    {
+      "id": "cce07607-be32-5e34-a290-1a9be75181d5",
+      "center": "Escuela Universitaria Politécnica de Mataró",
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "no_unique_exact_portal",
+      "address": "Edificio del Conocimiento del Tecnocampus. Avenida Ernest Lluch, 32"
+    },
+    {
+      "id": "7771b4bf-d1f0-5353-b338-6d9dca82cc5b",
+      "center": "Hospital del Mar Escuela Superior de Enfermería",
+      "province": "Barcelona",
+      "university": "Universidad Pompeu Fabra",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Salvat Papasseit, 5"
+    },
+    {
+      "id": "d116e997-e941-5cec-ab42-61a35e07f329",
+      "center": "Centro de Enseñanza Superior Alberta Giménez",
+      "province": "Illes Balears",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_unique_exact_portal",
+      "address": "Carrer Costa de Saragossa, 16"
+    },
+    {
+      "id": "a8285031-786f-5fc9-bd21-8b06c62e344e",
+      "center": "Escuela Universitaria de Enfermería y Fisioterapia San Juan de Dios",
+      "province": "Madrid",
+      "university": "Universidad Pontificia Comillas",
+      "reason": "no_unique_exact_portal",
+      "address": "Avenida San Juan de Dios, 1"
+    },
+    {
+      "id": "24c8db0c-b4a3-54ae-9b9b-42956bf9cf16",
+      "center": "Centro de Enseñanza Superior Escuni",
+      "province": "Madrid",
+      "university": "Universidad Pontificia de Salamanca",
+      "reason": "registry_detail_mismatch",
+      "address": "Avenida Nuestra Señora de Fátima nº 102"
+    },
+    {
+      "id": "85de1d5b-9a5c-5066-bbd4-3936218d589d",
+      "center": "Centro de Estudios Superiores Universitarios de Galicia (CESUGA)",
+      "province": "A Coruña",
+      "university": "Universidad San Jorge",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle Obradoiro, 47"
+    },
+    {
+      "id": "49e2b1ea-6e1e-50c2-b9e2-53bf31b60b63",
+      "center": "Facultad de Humanidades y Ciencias de la Comunicación",
+      "province": "Madrid",
+      "university": "Universidad San Pablo-CEU",
+      "reason": "no_unique_exact_portal",
+      "address": "Campus de Argüelles. Paseo de Juan XXIII, 6, 8 y 10"
+    },
+    {
+      "id": "308cb009-8a69-59a0-a616-5517d6533b50",
+      "center": "Facultad de Ciencias de la Salud",
+      "province": "Málaga",
+      "university": "Universidad Tecnológica Atlántico-Mediterráneo",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle de Marie Curie, 1"
+    },
+    {
+      "id": "25bfcc82-c88d-5fae-a5ac-8fa121e4920b",
+      "center": "Facultad de Empresa Digital, Tecnología y Derecho",
+      "province": "Málaga",
+      "university": "Universidad Tecnológica Atlántico-Mediterráneo",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle de Marie Curie, 1"
+    },
+    {
+      "id": "cb93f9ee-6971-5a9f-8ec1-96b1b8b63638",
+      "center": "Facultad de Humanidades y Ciencias Sociales",
+      "province": "Málaga",
+      "university": "Universidad Tecnológica Atlántico-Mediterráneo",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle de Marie Curie, 1"
+    },
+    {
+      "id": "933d5b37-37d4-58e2-b7f6-3da5922b579c",
+      "center": "Escuela Técnica Superior de Náutica y Máquinas",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Paseo de Ronda, 51. Campus de Riazor"
+    },
+    {
+      "id": "6d6719c3-f28f-536c-8673-60ac304ff408",
+      "center": "Facultad de Turismo",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_unique_exact_portal",
+      "address": "Rúa da Maestranza 9"
+    },
+    {
+      "id": "65beb619-68f2-5199-8e64-39fdd8e774fe",
+      "center": "Facultat de Fisioteràpia",
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_unique_exact_portal",
+      "address": "Campus de Blasco Ibáñez. Calle Gascó Oliag, 5"
+    },
+    {
+      "id": "bfdac882-f472-5ff1-aec5-7f1eef6486a5",
+      "center": "Facultat de Formació del Professorat",
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_unique_exact_portal",
+      "address": "Calle de l'Alcalde Reig, 8"
+    },
+    {
+      "id": "3ba56b03-d52f-57e5-9f46-40f19959ee96",
+      "center": "Centro Florida Universitaria",
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "registry_detail_mismatch",
+      "address": "Rei en Jaume I,  nº 2"
+    },
+    {
+      "id": "313f34ea-4459-5247-b974-110c0cf95b3f",
+      "center": "Escuela Politécnica Superior de Alcoy",
+      "province": "Alicante/Alacant",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_unique_exact_portal",
+      "address": "Plaza Ferrándiz y Carbonell, 2"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-05T13:34:38.838Z"
+}

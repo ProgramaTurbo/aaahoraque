@@ -50,6 +50,55 @@
       "when": 1794850260011,
       "tag": "0006_student-decision-panel",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795429771157,
+      "tag": "0007_degree-academic-kpis",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1795431347606,
+      "tag": "0008_degree-kpi-value-integrity",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796233822947,
+      "tag": "0009_degree-saved-comparisons",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796308709948,
+      "tag": "0010_degree-orientation-profile",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796471883884,
+      "tag": "0011_degree-center-locations",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1796500352187,
+      "tag": "0012_degree-province-living-costs",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796502813177,
+      "tag": "0013_degree-capital-travel",
+      "breakpoints": true
     }
   ]
 }

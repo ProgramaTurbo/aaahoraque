@@ -1,0 +1,12 @@
+[{"ide_roc":"1","ide_cif":"Q0818001J","ide_sac":"164","des_sigla":"UB","des_universitat":"Universitat de Barcelona","ide_mec":"004"}
+,{"ide_roc":"2","ide_cif":"Q0818002H","ide_sac":"244","des_sigla":"UAB","des_universitat":"Universitat Autònoma de Barcelona","ide_mec":"022"}
+,{"ide_roc":"3","ide_cif":"Q0818003F","ide_sac":"325","des_sigla":"UPC","des_universitat":"Universitat Politècnica de Catalunya","ide_mec":"024"}
+,{"ide_roc":"4","ide_cif":"Q5850017D","ide_sac":"373","des_sigla":"UPF","des_universitat":"Universitat Pompeu Fabra","ide_mec":"039"}
+,{"ide_roc":"5","ide_cif":"Q7550001G","ide_sac":"426","des_sigla":"UdL","des_universitat":"Universitat de Lleida","ide_mec":"044"}
+,{"ide_roc":"6","ide_cif":"Q6750002E","ide_sac":"403","des_sigla":"UdG","des_universitat":"Universitat de Girona","ide_mec":"043"}
+,{"ide_roc":"7","ide_cif":"Q9350003A","ide_sac":"450","des_sigla":"URV","des_universitat":"Universitat Rovira i Virgili","ide_mec":"042"}
+,{"ide_roc":"8","ide_cif":"G59069740","ide_sac":"477","des_sigla":"URL","des_universitat":"Universitat Ramon Llull","ide_mec":"041"}
+,{"ide_roc":"9","ide_cif":"G60667813","ide_sac":"500","des_sigla":"UOC","des_universitat":"Universitat Oberta de Catalunya","ide_mec":"054"}
+,{"ide_roc":"10","ide_cif":"G58020124","ide_sac":"7858","des_sigla":"UVic-UCC","des_universitat":"Universitat de Vic - Universitat Central de Catalunya","ide_mec":"060"}
+,{"ide_roc":"11","ide_cif":"G61737409","ide_sac":"8144","des_sigla":"UIC","des_universitat":"Universitat Internacional de Catalunya","ide_mec":"062"}
+,{"ide_roc":"12","ide_cif":"G63095848","ide_sac":"9105","des_sigla":"UAO CEU","des_universitat":"Universitat Abat Oliba CEU","ide_mec":"070"}]

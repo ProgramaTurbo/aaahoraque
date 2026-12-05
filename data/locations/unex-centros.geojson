@@ -1,0 +1,855 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.01147,
+          38.8842
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/1-facultad-de-ciencias",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentcien@unex.es",
+        "aiiso_code": "1",
+        "schema_url": "http://ciencias.centros.unex.es",
+        "geo_long": "-7.01147",
+        "schema_telephone": "924289405",
+        "foaf_name": "Facultad De Ciencias",
+        "geo_lat": "38.8842",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas s/n."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.01147,
+          38.8842
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/1-facultad-de-ciencias",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentcien@unex.es",
+        "aiiso_code": "1",
+        "schema_url": "http://ciencias.centros.unex.es",
+        "geo_long": "-7.01147",
+        "schema_telephone": "924289405",
+        "foaf_name": "Facultad De Ciencias",
+        "geo_lat": "38.8842",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas s/n."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.08398,
+          40.0355
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/12-centro-universitario-de-plasencia",
+        "ou_campusUniversitario": "Plasencia",
+        "schema_email": "dircentcupl@unex.es",
+        "aiiso_code": "12",
+        "schema_url": "http://plasencia.centros.unex.es",
+        "geo_long": "-6.08398",
+        "schema_telephone": "927427000",
+        "foaf_name": "Centro Universitario De Plasencia",
+        "geo_lat": "40.0355",
+        "schema_address_addressLocality": "Plasencia",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10600",
+        "schema_address_streetAddress": "Avenida Virgen del Puerto, 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.08398,
+          40.0355
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/12-centro-universitario-de-plasencia",
+        "ou_campusUniversitario": "Plasencia",
+        "schema_email": "dircentcupl@unex.es",
+        "aiiso_code": "12",
+        "schema_url": "http://plasencia.centros.unex.es",
+        "geo_long": "-6.08398",
+        "schema_telephone": "927427000",
+        "foaf_name": "Centro Universitario De Plasencia",
+        "geo_lat": "40.0355",
+        "schema_address_addressLocality": "Plasencia",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10600",
+        "schema_address_streetAddress": "Avenida Virgen del Puerto, 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.97386,
+          38.8792
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/17-facultad-de-ciencias-de-la-documentacion-y-la-comunicacion",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentcdyc@unex.es",
+        "aiiso_code": "17",
+        "schema_url": "http://alcazaba.centros.unex.es",
+        "geo_long": "-6.97386",
+        "schema_telephone": "924286400",
+        "foaf_name": "Facultad De Ciencias De La Documentaci\u00f3n Y La Comunicaci\u00f3n",
+        "geo_lat": "38.8792",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Antiguo Hospital Militar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.97386,
+          38.8792
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/17-facultad-de-ciencias-de-la-documentacion-y-la-comunicacion",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentcdyc@unex.es",
+        "aiiso_code": "17",
+        "schema_url": "http://alcazaba.centros.unex.es",
+        "geo_long": "-6.97386",
+        "schema_telephone": "924286400",
+        "foaf_name": "Facultad De Ciencias De La Documentaci\u00f3n Y La Comunicaci\u00f3n",
+        "geo_lat": "38.8792",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Antiguo Hospital Militar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.96922,
+          38.8954
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/5-escuela-de-ingenierias-agrarias",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentinag@unex.es",
+        "aiiso_code": "5",
+        "schema_url": "http://eia.centros.unex.es",
+        "geo_long": "-6.96922",
+        "schema_telephone": "924286200",
+        "foaf_name": "Escuela De Ingenier\u00edas Agrarias",
+        "geo_lat": "38.8954",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06007",
+        "schema_address_streetAddress": "Avda. Adolfo Su\u00e1rez s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.96922,
+          38.8954
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/5-escuela-de-ingenierias-agrarias",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentinag@unex.es",
+        "aiiso_code": "5",
+        "schema_url": "http://eia.centros.unex.es",
+        "geo_long": "-6.96922",
+        "schema_telephone": "924286200",
+        "foaf_name": "Escuela De Ingenier\u00edas Agrarias",
+        "geo_lat": "38.8954",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06007",
+        "schema_address_streetAddress": "Avda. Adolfo Su\u00e1rez s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.00416,
+          38.8955
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/8-escuela-de-ingenierias-industriales",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentinin@unex.es",
+        "aiiso_code": "8",
+        "schema_url": "http://eii.centros.unex.es",
+        "geo_long": "-7.00416",
+        "schema_telephone": "924289600",
+        "foaf_name": "Escuela De Ingenier\u00edas Industriales",
+        "geo_lat": "38.8955",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.00416,
+          38.8955
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/8-escuela-de-ingenierias-industriales",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentinin@unex.es",
+        "aiiso_code": "8",
+        "schema_url": "http://eii.centros.unex.es",
+        "geo_long": "-7.00416",
+        "schema_telephone": "924289600",
+        "foaf_name": "Escuela De Ingenier\u00edas Industriales",
+        "geo_lat": "38.8955",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33845,
+          38.9073
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/15-centro-universitario-de-merida",
+        "ou_campusUniversitario": "M\u00e9rida",
+        "schema_email": "dircentcume@unex.es",
+        "aiiso_code": "15",
+        "schema_url": "http://cum.centros.unex.es",
+        "geo_long": "-6.33845",
+        "schema_telephone": "924387068",
+        "foaf_name": "Centro Universitario De M\u00e9rida",
+        "geo_lat": "38.9073",
+        "schema_address_addressLocality": "M\u00e9rida",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06800",
+        "schema_address_streetAddress": "C/ Santa Teresa de Jornet, 38"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33845,
+          38.9073
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/15-centro-universitario-de-merida",
+        "ou_campusUniversitario": "M\u00e9rida",
+        "schema_email": "dircentcume@unex.es",
+        "aiiso_code": "15",
+        "schema_url": "http://cum.centros.unex.es",
+        "geo_long": "-6.33845",
+        "schema_telephone": "924387068",
+        "foaf_name": "Centro Universitario De M\u00e9rida",
+        "geo_lat": "38.9073",
+        "schema_address_addressLocality": "M\u00e9rida",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06800",
+        "schema_address_streetAddress": "C/ Santa Teresa de Jornet, 38"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.99906,
+          38.8869
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/2-facultad-de-medicina-y-ciencias-de-la-salud",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentmedi@unex.es",
+        "aiiso_code": "2",
+        "schema_url": "http://medicina.centros.unex.es",
+        "geo_long": "-6.99906",
+        "schema_telephone": "924289466",
+        "foaf_name": "Facultad De Medicina Y Ciencias De La Salud",
+        "geo_lat": "38.8869",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas s/n."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.99906,
+          38.8869
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/2-facultad-de-medicina-y-ciencias-de-la-salud",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircentmedi@unex.es",
+        "aiiso_code": "2",
+        "schema_url": "http://medicina.centros.unex.es",
+        "geo_long": "-6.99906",
+        "schema_telephone": "924289466",
+        "foaf_name": "Facultad De Medicina Y Ciencias De La Salud",
+        "geo_lat": "38.8869",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas s/n."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.01137,
+          38.8854
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/6-facultad-de-educacion-y-psicologia",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircenteduc@unex.es",
+        "aiiso_code": "6",
+        "schema_url": "http://educacion.centros.unex.es",
+        "geo_long": "-7.01137",
+        "schema_telephone": "924289501",
+        "foaf_name": "Facultad De Educaci\u00f3n Y Psicolog\u00eda",
+        "geo_lat": "38.8854",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.01137,
+          38.8854
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/6-facultad-de-educacion-y-psicologia",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "dircenteduc@unex.es",
+        "aiiso_code": "6",
+        "schema_url": "http://educacion.centros.unex.es",
+        "geo_long": "-7.01137",
+        "schema_telephone": "924289501",
+        "foaf_name": "Facultad De Educaci\u00f3n Y Psicolog\u00eda",
+        "geo_lat": "38.8854",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.00698,
+          38.8832
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/11-facultad-ciencias-economicas-y-empresariales",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "secretariaeconomicas@unex.es",
+        "aiiso_code": "11",
+        "schema_url": "http://eco.centros.unex.es",
+        "geo_long": "-7.00698",
+        "schema_telephone": "924289520",
+        "foaf_name": "Facultad Ciencias Econ\u00f3micas Y Empresariales",
+        "geo_lat": "38.8832",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas, s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.00698,
+          38.8832
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/11-facultad-ciencias-economicas-y-empresariales",
+        "ou_campusUniversitario": "Badajoz",
+        "schema_email": "secretariaeconomicas@unex.es",
+        "aiiso_code": "11",
+        "schema_url": "http://eco.centros.unex.es",
+        "geo_long": "-7.00698",
+        "schema_telephone": "924289520",
+        "foaf_name": "Facultad Ciencias Econ\u00f3micas Y Empresariales",
+        "geo_lat": "38.8832",
+        "schema_address_addressLocality": "Badajoz",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "06071",
+        "schema_address_streetAddress": "Avenida de Elvas, s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34573,
+          39.4799
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/10-facultad-de-veterinaria",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentvete@unex.es",
+        "aiiso_code": "10",
+        "schema_url": "http://veterinaria.centros.unex.es",
+        "geo_long": "-6.34573",
+        "schema_telephone": "927257106",
+        "foaf_name": "Facultad De Veterinaria",
+        "geo_lat": "39.4799",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34573,
+          39.4799
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/10-facultad-de-veterinaria",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentvete@unex.es",
+        "aiiso_code": "10",
+        "schema_url": "http://veterinaria.centros.unex.es",
+        "geo_long": "-6.34573",
+        "schema_telephone": "927257106",
+        "foaf_name": "Facultad De Veterinaria",
+        "geo_lat": "39.4799",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34722,
+          39.4788
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/13-facultad-de-enfermeria-y-terapia-ocupacional",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircenteyto@unex.es",
+        "aiiso_code": "13",
+        "schema_url": "http://enfermeria.centros.unex.es",
+        "geo_long": "-6.34722",
+        "schema_telephone": "927257450",
+        "foaf_name": "Facultad De Enfermer\u00eda Y Terapia Ocupacional",
+        "geo_lat": "39.4788",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avda. de la Universidad, s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34722,
+          39.4788
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/13-facultad-de-enfermeria-y-terapia-ocupacional",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircenteyto@unex.es",
+        "aiiso_code": "13",
+        "schema_url": "http://enfermeria.centros.unex.es",
+        "geo_long": "-6.34722",
+        "schema_telephone": "927257450",
+        "foaf_name": "Facultad De Enfermer\u00eda Y Terapia Ocupacional",
+        "geo_lat": "39.4788",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avda. de la Universidad, s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.35793,
+          39.4818
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/14-facultad-de-empresa-finanzas-y-turismo",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircenteeyt@unex.es",
+        "aiiso_code": "14",
+        "schema_url": "http://feet.centros.unex.es",
+        "geo_long": "-6.35793",
+        "schema_telephone": "927257480",
+        "foaf_name": "Facultad De Empresa, Finanzas Y Turismo",
+        "geo_lat": "39.4818",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avda. de la Universidad, s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.35793,
+          39.4818
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/14-facultad-de-empresa-finanzas-y-turismo",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircenteeyt@unex.es",
+        "aiiso_code": "14",
+        "schema_url": "http://feet.centros.unex.es",
+        "geo_long": "-6.35793",
+        "schema_telephone": "927257480",
+        "foaf_name": "Facultad De Empresa, Finanzas Y Turismo",
+        "geo_lat": "39.4818",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avda. de la Universidad, s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34274,
+          39.479
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/16-escuela-politecnica",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentpoli@unex.es",
+        "aiiso_code": "16",
+        "schema_url": "http://epcc.centros.unex.es",
+        "geo_long": "-6.34274",
+        "schema_telephone": "927257195",
+        "foaf_name": "Escuela Polit\u00e9cnica",
+        "geo_lat": "39.479",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34274,
+          39.479
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/16-escuela-politecnica",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentpoli@unex.es",
+        "aiiso_code": "16",
+        "schema_url": "http://epcc.centros.unex.es",
+        "geo_long": "-6.34274",
+        "schema_telephone": "927257195",
+        "foaf_name": "Escuela Polit\u00e9cnica",
+        "geo_lat": "39.479",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33876,
+          39.4776
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/3-facultad-de-derecho",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentdere@unex.es",
+        "aiiso_code": "3",
+        "schema_url": "http://derecho.centros.unex.es",
+        "geo_long": "-6.33876",
+        "schema_telephone": "927257270",
+        "foaf_name": "Facultad De Derecho",
+        "geo_lat": "39.4776",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida de la Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33876,
+          39.4776
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/3-facultad-de-derecho",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentdere@unex.es",
+        "aiiso_code": "3",
+        "schema_url": "http://derecho.centros.unex.es",
+        "geo_long": "-6.33876",
+        "schema_telephone": "927257270",
+        "foaf_name": "Facultad De Derecho",
+        "geo_lat": "39.4776",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida de la Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33775,
+          39.4801
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/4-facultad-de-filosofia-y-letras",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentfyle@unex.es",
+        "aiiso_code": "4",
+        "schema_url": "http://fyl.centros.unex.es",
+        "geo_long": "-6.33775",
+        "schema_telephone": "927257400",
+        "foaf_name": "Facultad De Filosof\u00eda Y Letras",
+        "geo_lat": "39.4801",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida de la Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33775,
+          39.4801
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/4-facultad-de-filosofia-y-letras",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentfyle@unex.es",
+        "aiiso_code": "4",
+        "schema_url": "http://fyl.centros.unex.es",
+        "geo_long": "-6.33775",
+        "schema_telephone": "927257400",
+        "foaf_name": "Facultad De Filosof\u00eda Y Letras",
+        "geo_lat": "39.4801",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida de la Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33955,
+          39.4802
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/7-facultad-de-formacion-del-profesorado",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentfopr@unex.es",
+        "aiiso_code": "7",
+        "schema_url": "http://profesorado.centros.unex.es",
+        "geo_long": "-6.33955",
+        "schema_telephone": "927257050",
+        "foaf_name": "Facultad De Formaci\u00f3n Del Profesorado",
+        "geo_lat": "39.4802",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33955,
+          39.4802
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/7-facultad-de-formacion-del-profesorado",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentfopr@unex.es",
+        "aiiso_code": "7",
+        "schema_url": "http://profesorado.centros.unex.es",
+        "geo_long": "-6.33955",
+        "schema_telephone": "927257050",
+        "foaf_name": "Facultad De Formaci\u00f3n Del Profesorado",
+        "geo_lat": "39.4802",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida Universidad s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34318,
+          39.4821
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/9-facultad-de-ciencias-del-deporte",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentcdep@unex.es",
+        "aiiso_code": "9",
+        "schema_url": "http://ccdeporte.centros.unex.es",
+        "geo_long": "-6.34318",
+        "schema_telephone": "927257460",
+        "foaf_name": "Facultad De Ciencias Del Deporte",
+        "geo_lat": "39.4821",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida Universidad, s/n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34318,
+          39.4821
+        ]
+      },
+      "properties": {
+        "uri": "https://opendata.unex.es/recurso/educacion/universidad/Centro/9-facultad-de-ciencias-del-deporte",
+        "ou_campusUniversitario": "C\u00e1ceres",
+        "schema_email": "dircentcdep@unex.es",
+        "aiiso_code": "9",
+        "schema_url": "http://ccdeporte.centros.unex.es",
+        "geo_long": "-6.34318",
+        "schema_telephone": "927257460",
+        "foaf_name": "Facultad De Ciencias Del Deporte",
+        "geo_lat": "39.4821",
+        "schema_address_addressLocality": "C\u00e1ceres",
+        "schema_address_addressCountry": "ES",
+        "schema_address_postalCode": "10071",
+        "schema_address_streetAddress": "Avenida Universidad, s/n"
+      }
+    }
+  ]
+}

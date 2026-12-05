@@ -78,7 +78,7 @@ export type OrientationProfile = {
   access_grade: number | null; admission_grade: number | null;
   origin_province: string | null; allowed_provinces: string[];
   mobility: "unknown" | "anywhere" | "prefer_province" | "require_province" | "prefer_region" | "require_region";
-  budget: number | null; budget_strict: boolean;
+  budget: number | null; budget_period?: "monthly" | "annual"; budget_strict: boolean;
   institution: "unknown" | "public" | "private" | "either";
   modality: "unknown" | "on_site" | "online" | "hybrid";
   modality_strict: boolean; max_years: number | null; distance: string;
@@ -88,7 +88,7 @@ export const emptyProfile: OrientationProfile = {
   schemaVersion: 2, answers: {}, comparisons: {},
   interests: {}, aptitudes: {}, activities: [], goals: [], access_route: "unknown",
   previous_studies: "", subjects: "", access_grade: null, admission_grade: null,
-  origin_province: null, allowed_provinces: [], mobility: "unknown", budget: null,
+  origin_province: null, allowed_provinces: [], mobility: "unknown", budget: null, budget_period: "monthly",
   budget_strict: false, institution: "unknown", modality: "unknown", modality_strict: false,
   max_years: null, distance: "", priorities: { interests: 1, location: 1, modality: 1 },
 };
@@ -118,7 +118,7 @@ export function createRandomProfile(random: () => number = Math.random): Orienta
     origin_province: province,
     allowed_provinces: [...regions[region]],
     mobility: pick(["anywhere", "prefer_province", "require_province", "prefer_region", "require_region"] as const),
-    budget: integer(10, 250) * 100,
+    budget: integer(30, 200) * 10,
     budget_strict: random() < 0.5,
     institution: pick(["public", "private", "either"] as const),
     modality: pick(["on_site", "online", "hybrid"] as const),
@@ -354,6 +354,10 @@ export function migrateOrientationProfile(value: unknown): OrientationProfile {
   for (const key of ["access_grade", "admission_grade", "budget", "max_years"] as const) {
     profile[key] = typeof value[key] === "number" && Number.isFinite(value[key]) ? value[key] : null;
   }
+  // Profiles without a unit were collected by the annual-budget form.
+  // Persist the unit with every normalized answer to make this conversion idempotent.
+  if (profile.budget !== null && profile.budget >= 0 && value.budget_period !== "monthly") profile.budget = Math.round(profile.budget / 12 * 100) / 100;
+  profile.budget_period = "monthly";
   profile.budget_strict = value.budget_strict === true;
   profile.modality_strict = value.modality_strict === true;
   if (!isRecord(profile.academicStatus)) profile.academicStatus = undefined;
@@ -404,7 +408,7 @@ export function profileValidationMessages(profile: OrientationProfile): string[]
   if (profile.access_grade !== null && profile.admission_grade !== null && profile.admission_grade < profile.access_grade) {
     messages.push("La nota de admisión indicada es menor que la de acceso. Revisa ambas estimaciones.");
   }
-  if (profile.budget !== null && (!Number.isFinite(profile.budget) || profile.budget < 0 || profile.budget > 1000000)) messages.push("Revisa el presupuesto anual indicado.");
+  if (profile.budget !== null && (!Number.isFinite(profile.budget) || profile.budget < 0 || profile.budget > 1000000)) messages.push("Revisa el presupuesto mensual indicado.");
   if (profile.max_years !== null && (!Number.isInteger(profile.max_years) || profile.max_years < 1 || profile.max_years > 10)) messages.push("Indica una duración máxima de 1 a 10 años.");
   if (profile.budget_strict && profile.budget === null) messages.push("Indica el presupuesto máximo o cambia su nivel de exigencia.");
   if (profile.modality_strict && profile.modality === "unknown") messages.push("Elige una modalidad para establecerla como obligatoria.");

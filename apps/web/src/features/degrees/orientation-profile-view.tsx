@@ -2,6 +2,7 @@ import {
   areas, deriveOrientationProfile, interestChoices, comparisonOptions, requirementLabels,
   type OrientationProfile, type ProfileMeasure,
 } from "./orientation-profile";
+import { degreeInset } from "./styles";
 
 export function ProfileMeasureChart({ title, measures }: {
   title: string;
@@ -30,7 +31,7 @@ export function OrientationProfileView({ profile, onEdit }: { profile: Orientati
   return <div className="space-y-4">
     <p className="text-sm">{derived.coverage.valid}/{derived.coverage.applicable} preguntas del perfil con valoración · {derived.coverage.percent}% de cobertura. Las preguntas adicionales se cuentan solo para las áreas exploradas.</p>
     <p className="text-sm">El ranking utiliza el interés declarado, la ubicación y la modalidad con los pesos elegidos. Las demás dimensiones ayudan a describir tu perfil.</p>
-    <details open className="space-y-4 border border-[var(--color-border)] p-4">
+    <details open className={`${degreeInset} space-y-4`}>
       <summary className="cursor-pointer font-semibold">Intereses generales y subintereses</summary>
       <ProfileMeasureChart title="Interés declarado por área · 0–100" measures={areas.map(([id, label]) => ({
         ...derived.generalInterests[id], label,
@@ -40,7 +41,7 @@ export function OrientationProfileView({ profile, onEdit }: { profile: Orientati
       {derived.exploredAreas.length === 0 && <p className="text-sm">Valora positivamente alguna área para explorar sus subintereses.</p>}
       {editButton(0)}
     </details>
-    <details className="space-y-4 border border-[var(--color-border)] p-4">
+    <details className={`${degreeInset} space-y-4`}>
       <summary className="cursor-pointer font-semibold">Preferencias A/B y evidencias sobre actividades</summary>
       <p className="text-sm">La escala comparativa indica qué actividad prefieres frente a otra. «Ambas» y «Ninguna» se cuentan como evidencia propia y conservan tu interés declarado.</p>
       <div className="grid gap-4 sm:grid-cols-2">
@@ -70,7 +71,7 @@ export function OrientationProfileView({ profile, onEdit }: { profile: Orientati
       </details>
       {editButton(1)}
     </details>
-    <details className="space-y-4 border border-[var(--color-border)] p-4">
+    <details className={`${degreeInset} space-y-4`}>
       <summary className="cursor-pointer font-semibold">Actividades, capacidades percibidas y motivaciones</summary>
       <ProfileMeasureChart title="Actividades valoradas directamente" measures={derived.activityPreferences} />
       <ProfileMeasureChart title="Capacidades autopercibidas" measures={derived.perceivedCapacities} />
@@ -100,7 +101,7 @@ export function OrientationProfileView({ profile, onEdit }: { profile: Orientati
         <p>Mudarse · {feasibilityLabels[profile.locationPreferences.moving]} · Desplazarse · {feasibilityLabels[profile.locationPreferences.commuting]}</p>
       </>}
       {editButton(4)}
-      <p>Presupuesto · {profile.budget ?? "Sin definir"} €/año · {profile.budget_strict ? "Límite obligatorio" : "Preferencia"}</p>
+      <p>Presupuesto · {profile.budget ?? "Sin definir"} €/mes · {profile.budget_strict ? "Límite obligatorio" : "Preferencia"}</p>
       <p>Universidad · {institutionLabels[profile.institution]} · Modalidad · {modalityLabels[profile.modality]} · Duración máxima · {profile.max_years ?? "Sin definir"}</p>
       {Object.entries(profile.requirements ?? {}).map(([key, value]) => <p key={key}>{conditionLabels[key]} · {requirementLabels[value]}</p>)}
       <p>Pesos del ranking (0–5) · Intereses {profile.priorities.interests} · Ubicación {profile.priorities.location} · Modalidad {profile.priorities.modality}</p>

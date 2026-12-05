@@ -1,0 +1,5 @@
+{
+  "sourceUrl": "https://ide.aytosalamanca.es/geoserver/ide_salamanca_callejero/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=ide_salamanca_callejero%3Agemdig_dot_10_cuni_puntos&outputFormat=application%2Fjson&srsName=EPSG%3A4326",
+  "retrievedAt": "2026-12-05T13:02:48.126Z",
+  "sha256": "a12ee72928676ae3faf95415bcea30df2ce5ca31efbbae4edb759d6fc9ca6206"
+}
