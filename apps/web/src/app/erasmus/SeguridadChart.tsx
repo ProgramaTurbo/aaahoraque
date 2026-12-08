@@ -1,5 +1,7 @@
 "use client";
 
+import { fuenteIndicadores } from "./FuenteIndicadores";
+
 import {
   Bar,
   BarChart,
@@ -11,9 +13,10 @@ import {
 } from "recharts";
 
 export type DatosSeguridadConvivencia = {
-  codigoCiudad: string;
-  ciudad: string;
-  anio: number;
+  codigoCiudad: string | null;
+  ciudad: string | null;
+  anio: number | null;
+  simulados?: string[];
   seguridadCiudad: number | null;
   seguridadBarrio: number | null;
   confianzaVecinal: number | null;
@@ -30,10 +33,6 @@ type Destino = {
 const colores = ["#38bdf8", "#a78bfa", "#f59e0b"];
 const dimensiones = [
   { clave: "seguridadCiudad", etiqueta: "Seguridad nocturna · ciudad" },
-  { clave: "seguridadBarrio", etiqueta: "Seguridad nocturna · barrio" },
-  { clave: "confianzaVecinal", etiqueta: "Confianza en vecinos" },
-  { clave: "confianzaCiudad", etiqueta: "Confianza en habitantes" },
-  { clave: "acogidaInmigrantes", etiqueta: "Ciudad acogedora¹" },
 ] as const;
 
 export default function SeguridadConvivenciaChart({ destinos }: { destinos: Destino[] }) {
@@ -58,15 +57,13 @@ export default function SeguridadConvivenciaChart({ destinos }: { destinos: Dest
     <section className="space-y-6 rounded-2xl border border-zinc-700 p-6">
       <div>
         <p className="text-xs font-semibold uppercase tracking-widest text-sky-400">
-          Seguridad y convivencia
+          Seguridad nocturna
         </p>
         <h3 className="mt-2 text-xl font-semibold">
-          Compara cómo se perciben la seguridad y la convivencia
+          Compara la seguridad percibida al caminar de noche
         </h3>
         <p className="mt-2 text-sm text-zinc-500">
-          Porcentajes de respuestas favorables en la encuesta urbana de Eurostat.
-          Son percepciones de residentes, no estadísticas de delitos ni una
-          medición directa de la experiencia Erasmus.
+          Indicador de seguridad nocturna de Eurostat cuando está disponible, o valor de respaldo ficticio señalado. No es una tasa de delitos ni una medición directa de la experiencia Erasmus.
         </p>
       </div>
 
@@ -90,16 +87,14 @@ export default function SeguridadConvivenciaChart({ destinos }: { destinos: Dest
                 <div className="min-w-0">
                   <p className="text-sm font-medium">{destino.universidad}</p>
                   <p className="text-xs text-zinc-500">
-                    {destino.seguridadConvivencia
-                      ? `${destino.seguridadConvivencia.ciudad} · Encuesta ${destino.seguridadConvivencia.anio}`
-                      : "Sin datos de la ciudad"}
+                    {fuenteIndicadores(destino.seguridadConvivencia)}
                   </p>
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="h-[490px] w-full">
+          <div className="h-[230px] w-full">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart
                 data={datosGrafico}
@@ -151,7 +146,7 @@ export default function SeguridadConvivenciaChart({ destinos }: { destinos: Dest
                     <strong>
                       {destino.seguridadConvivencia?.[dimension.clave] == null
                         ? "Sin dato"
-                        : `${destino.seguridadConvivencia[dimension.clave]?.toLocaleString("es-ES")} %`}
+                        : `${destino.seguridadConvivencia[dimension.clave]?.toLocaleString("es-ES")} %${destino.seguridadConvivencia.simulados?.includes(dimension.clave) ? " (sim.)" : ""}`}
                     </strong>
                   </div>
                 ))}
@@ -159,11 +154,8 @@ export default function SeguridadConvivenciaChart({ destinos }: { destinos: Dest
             ))}
           </div>
           <p className="text-xs text-zinc-500">
-            ¹ «Ciudad acogedora» representa el porcentaje de encuestados que
-            consideran que la ciudad es un buen lugar para vivir para
-            inmigrantes de otros países. No mide directamente su experiencia.
-            En las otras dimensiones se suman «muy de acuerdo» y «algo de acuerdo».
-            Si los años difieren entre ciudades, se indican arriba.
+            En los datos de encuesta se suman «muy de acuerdo» y «algo de acuerdo».
+            Los porcentajes de respaldo no proceden de una encuesta.
           </p>
         </>
       )}

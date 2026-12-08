@@ -1,14 +1,17 @@
 "use client";
 
+import { fuenteIndicadores } from "./FuenteIndicadores";
+
 import {
   Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer,
   Tooltip, XAxis, YAxis,
 } from "recharts";
 
 export type DatosTransporte = {
-  codigoCiudad: string;
-  ciudad: string;
-  anio: number;
+  codigoCiudad: string | null;
+  ciudad: string | null;
+  anio: number | null;
+  simulados?: string[];
   satisfaccion: number | null;
   acceso: number | null;
   frecuencia: number | null;
@@ -46,7 +49,7 @@ export default function TransporteChart({ destinos }: { destinos: Alternativa[] 
         </p>
         <h2 className="mt-1 text-2xl font-bold">Transporte público</h2>
         <p className="mt-2 text-sm text-zinc-400">
-          Porcentaje de residentes con respuestas positivas en Eurostat (último año disponible por ciudad).
+          Indicadores de percepción de Eurostat cuando están disponibles; los campos simulados se indican por alternativa. Los porcentajes simulados no son respuestas de residentes.
           Cada alternativa tiene su propio color; no existe un orden de mejor a peor.
         </p>
       </div>
@@ -69,9 +72,7 @@ export default function TransporteChart({ destinos }: { destinos: Alternativa[] 
                 </div>
                 <p className="text-sm font-semibold">{destino.universidad}</p>
                 <p className="mt-1 text-xs text-zinc-400">
-                  {destino.transporte
-                    ? `${destino.transporte.ciudad} · ${destino.transporte.anio}`
-                    : "Sin correspondencia de ciudad"}
+                  {fuenteIndicadores(destino.transporte)}
                 </p>
               </div>
             ))}
@@ -90,10 +91,12 @@ export default function TransporteChart({ destinos }: { destinos: Alternativa[] 
                 <Tooltip
                   cursor={{ fill: "#27272a", opacity: 0.5 }}
                   contentStyle={{ background: "#18181b", border: "1px solid #52525b", borderRadius: 12 }}
-                  formatter={(value, name) => [
-                    typeof value === "number" ? `${value.toFixed(1)} %` : "Sin dato",
-                    name,
-                  ]}
+                  formatter={(value, name, item) => {
+                    const i = Number(String(item.dataKey).replace("destino", ""));
+                    const campo = INDICADORES.find(x => x.etiqueta === item.payload?.indicador)?.campo;
+                    const sim = campo && destinos[i]?.transporte?.simulados?.includes(campo);
+                    return [typeof value === "number" ? `${value.toFixed(1)} %${sim ? " (simulado)" : ""}` : "Sin dato", name];
+                  }}
                 />
                 <Legend wrapperStyle={{ paddingTop: 10 }} />
                 {destinos.map((destino, i) => (
@@ -111,8 +114,7 @@ export default function TransporteChart({ destinos }: { destinos: Alternativa[] 
           </div>
           <p className="text-xs text-zinc-400">
             Satisfacción: muy + bastante satisfechos. Acceso, frecuencia y precio:
-            totalmente + parcialmente de acuerdo. Son opiniones de residentes,
-            no tiempos de trayecto ni tarifas reales. Algunas ciudades tienen años
+            totalmente + parcialmente de acuerdo para los datos de encuesta. Los datos simulados son ficticios; ninguno representa tiempos de trayecto ni tarifas reales. Algunas ciudades tienen años
             diferentes; comprueba el año indicado en cada alternativa.
           </p>
         </>

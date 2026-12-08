@@ -1,5 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Pool } from "pg";
+import { carrerasDelCentro } from "./carreras";
+import { cargarVidaErasmus, cargarSeguridadDemo } from "./complementos";
+import { PREFERENCIAS_VIDA, type VidaErasmus } from "../../erasmus/datosComplementos";
+import { seleccionarAlternativas, cumplePreferencias, type PreferenciasDSS } from "./decision";
+import { estimarVivienda, cargarDelitosMensuales } from "./comparacion";
+import { UNIZAR, universidadesOrigen, centrosDemo, carrerasDemo, conveniosDemo,
+  cargarPerfilesDemo, claveDestino, numero, completar, type DatosComparados } from "./demo";
 import { buscarTransporte, cargarTransporte, type DatosTransporte } from "./transporte";
 import { cargarVivienda, type DatosVivienda } from "./vivienda";
 import { cargarOcioCultura, type DatosOcioCultura } from "./ocio_cultura";
@@ -24,7 +31,7 @@ type Convenio = {
   universidad: string;
   pais: string;
   idioma: string | null;
-  plazas: string | null;
+  plazas: string | number | null;
 };
 
 type Clima = {
@@ -36,19 +43,28 @@ type Clima = {
 };
 
 type Destino = {
+  destinoId: string | null;
+  vidaErasmus: VidaErasmus | null;
   universidad: string;
   pais: string;
   idioma: string | null;
-  plazasNumericas: number;
+  plazasNumericas: number | null;
   nivelRequerido: string;
   ciudad: string | null;
   temperaturaMediaC: number | null;
+  convenioSimulado: boolean;
+  climaSimulado: string[];
+  alquilerMensualEur: number | null;
+  habitacionCompartidaEur: number | null;
+  residenciaEur: number | null;
+  otrosGastosMensualesEur: number | null;
+  costeMensualEur: number | null;
   precipitacionAnualMm: number | null;
   horasSolAnuales: number | null;
-  transporte: DatosTransporte | null;
-  vivienda: DatosVivienda | null;
-  ocioCultura: DatosOcioCultura | null;
-  seguridadConvivencia: DatosSeguridadConvivencia | null;
+  transporte: DatosComparados<DatosTransporte> | null;
+  vivienda: DatosComparados<DatosVivienda> | null;
+  ocioCultura: DatosComparados<DatosOcioCultura> | null;
+  seguridadConvivencia: DatosComparados<DatosSeguridadConvivencia> | null;
 };
 
 function normalizar(texto: string): string {
@@ -67,12 +83,6 @@ function obtenerNivel(texto: string | null): string | null {
   const valor = (texto ?? "").toUpperCase();
   if (!valor.includes("INGLÉS") && !valor.includes("INGLES")) return null;
   return valor.match(/\b(A1|A2|B1|B2|C1|C2)\b/)?.[1] ?? null;
-}
-
-function numero(valor: string | null): number | null {
-  if (valor === null || String(valor).trim() === "") return null;
-  const n = Number(String(valor).replace(",", "."));
-  return Number.isFinite(n) ? n : null;
 }
 
 function encontrarClima(
@@ -94,81 +104,7 @@ function encontrarClima(
   return coincidencias.length === 1 ? coincidencias[0] : null;
 }
 
-function coincideClima(temperatura: number | null, preferencia: string): boolean {
-  if (preferencia === "indiferente") return true;
-  if (temperatura === null) return false;
-  if (preferencia === "frio") return temperatura < 10;
-  if (preferencia === "templado") return temperatura >= 10 && temperatura < 17;
-  if (preferencia === "calido") return temperatura >= 17;
-  return false;
-}
-
-// Umbrales orientativos definidos por esta aplicación, no etiquetas oficiales de Eurostat.
-// Los porcentajes proceden de respuestas positivas de residentes.
-function coincideTransporte(datos: DatosTransporte | null, preferencia: string): boolean {
-  if (preferencia === "indiferente") return true;
-  if (!datos || datos.satisfaccion === null || datos.acceso === null) return false;
-
-  if (preferencia === "bueno") {
-    return datos.satisfaccion >= 60 && datos.acceso >= 60;
-  }
-  if (preferencia === "excelente") {
-    return datos.satisfaccion >= 80 && datos.acceso >= 80 &&
-      datos.frecuencia !== null && datos.frecuencia >= 75;
-  }
-  return false;
-}
-
 type PreferenciaOcio = "indiferente" | "cultura" | "deporte" | "zonasVerdes" | "espaciosPublicos";
-
-function coincideOcioCultura(datos: DatosOcioCultura | null, preferencia: PreferenciaOcio): boolean {
-  if (preferencia === "indiferente") return true;
-  const porcentaje = datos?.[preferencia] ?? null;
-  // 50% es un umbral operativo del DSS (mayoría positiva), no una nota oficial.
-  return porcentaje !== null && porcentaje >= 50;
-}
-
-// 60% = umbral orientativo de respuestas favorables; NO es una clasificación oficial.
-function coincideSeguridadConvivencia(
-  datos: DatosSeguridadConvivencia | null,
-  preferencia: PreferenciaSeguridad
-): boolean {
-  if (preferencia === "indiferente") return true;
-  const porcentaje = datos?.[preferencia] ?? null;
-  return porcentaje !== null && porcentaje >= 60;
-}
-
-function estadoSeguridadConvivencia(
-  destino: Destino,
-  preferencia: PreferenciaSeguridad
-): string {
-  if (preferencia === "indiferente") return "Indiferente";
-  if (destino.seguridadConvivencia?.[preferencia] == null) return "Sin datos";
-  return coincideSeguridadConvivencia(destino.seguridadConvivencia, preferencia)
-    ? "Coincide" : "No coincide";
-}
-
-function estadoOcioCultura(destino: Destino, preferencia: PreferenciaOcio): string {
-  if (preferencia === "indiferente") return "Indiferente";
-  if (!destino.ocioCultura || destino.ocioCultura[preferencia] === null) return "Sin datos";
-  return coincideOcioCultura(destino.ocioCultura, preferencia) ? "Coincide" : "No coincide";
-}
-
-function estadoClima(destino: Destino, preferencia: string): string {
-  if (preferencia === "indiferente") return "Indiferente";
-  if (destino.temperaturaMediaC === null) return "Sin datos";
-  return coincideClima(destino.temperaturaMediaC, preferencia) ? "Coincide" : "No coincide";
-}
-
-function estadoTransporte(destino: Destino, preferencia: string): string {
-  if (preferencia === "indiferente") return "Indiferente";
-  if (!destino.transporte || destino.transporte.satisfaccion === null ||
-      destino.transporte.acceso === null ||
-      (preferencia === "excelente" && destino.transporte.frecuencia === null)) {
-    return "Sin datos";
-  }
-  return coincideTransporte(destino.transporte, preferencia) ? "Coincide" : "No coincide";
-}
 
 export async function GET(request: NextRequest) {
   if (!process.env.DATABASE_URL) {
@@ -177,11 +113,38 @@ export async function GET(request: NextRequest) {
 
   const params = request.nextUrl.searchParams;
   const centro = params.get("centro");
+  const universidadOrigen = params.get("universidad") ?? UNIZAR;
+  const esUnizar = universidadOrigen === UNIZAR;
+  const modoPresupuesto = params.get("modoPresupuesto") ?? "indiferente";
+  const presupuesto = Number(params.get("presupuesto") ?? "0");
+  if (!["indiferente", "flexible", "estricto"].includes(modoPresupuesto) ||
+      !Number.isFinite(presupuesto) || presupuesto < 0 ||
+      (modoPresupuesto !== "indiferente" && presupuesto <= 0)) {
+    return NextResponse.json({ error: "Presupuesto no válido: introduce una cantidad mayor que cero o selecciona indiferente." }, { status: 400 });
+  }
   const ingles = (params.get("ingles") ?? "B2").toUpperCase();
   const preferenciaClima = params.get("clima") ?? "indiferente";
   const preferenciaTransporte = params.get("transporte") ?? "indiferente";
   const preferenciaOcio = params.get("ocioCultura") ?? "indiferente";
   const preferenciaSeguridad = params.get("seguridadConvivencia") ?? "indiferente";
+  const preferenciaVivienda = params.get("vivienda") ?? "indiferente";
+  const preferenciaVida = params.get("vidaErasmus") ?? "indiferente";
+  const modoPreferencias = params.get("modoPreferencias") ?? "flexible";
+  const leerPrioridad = (clave: string, fallback: number) => {
+    const valor = params.get(clave);
+    if (valor === null) return fallback;
+    return /^[0-5]$/.test(valor) ? Number(valor) : NaN;
+  };
+  const prioridades = {
+    transporte: leerPrioridad("prioridadTransporte", preferenciaTransporte === "excelente" ? 5 : preferenciaTransporte === "bueno" ? 3 : 0),
+    seguridad: leerPrioridad("prioridadSeguridad", preferenciaSeguridad === "seguridadCiudad" ? 3 : 0),
+    vivienda: leerPrioridad("prioridadVivienda", preferenciaVivienda === "facil_de_encontrar" ? 3 : 0),
+  };
+  if (!["flexible", "estricto"].includes(modoPreferencias) || Object.values(prioridades).some(v => !Number.isInteger(v))) {
+    return NextResponse.json({error:"Modo de preferencias o prioridades (0–5) no válidos"},{status:400});
+  }
+
+  if (!PREFERENCIAS_VIDA.some(v=>v===preferenciaVida)) return NextResponse.json({error:"Preferencia de vida Erasmus no válida"},{status:400});
 
   if (!Object.prototype.hasOwnProperty.call(NIVELES, ingles)) {
     return NextResponse.json({ error: "Nivel de inglés no válido" }, { status: 400 });
@@ -198,16 +161,22 @@ export async function GET(request: NextRequest) {
   }
   const ocioSeleccionado = preferenciaOcio as PreferenciaOcio;
   const opcionesSeguridad: PreferenciaSeguridad[] = [
-    "indiferente", "seguridadCiudad", "seguridadBarrio",
-    "confianzaVecinal", "confianzaCiudad", "acogidaInmigrantes",
+    "indiferente", "seguridadCiudad",
   ];
   if (!opcionesSeguridad.includes(preferenciaSeguridad as PreferenciaSeguridad)) {
     return NextResponse.json({ error: "Preferencia de seguridad y convivencia no válida" }, { status: 400 });
   }
   const seguridadSeleccionada = preferenciaSeguridad as PreferenciaSeguridad;
+  if (!["indiferente", "facil_de_encontrar"].includes(preferenciaVivienda)) {
+    return NextResponse.json({ error: "Preferencia de vivienda no válida" }, { status: 400 });
+  }
 
   try {
+    if (params.get("modo") === "universidades") {
+      return NextResponse.json({ universidades: await universidadesOrigen(pool) });
+    }
     if (!centro) {
+      if (!esUnizar) return NextResponse.json({ centros: await centrosDemo(pool, universidadOrigen) });
       const resultado = await pool.query<{ centro: string }>(`
         SELECT DISTINCT TRIM(centro) AS centro
         FROM erasmus_import.agreements
@@ -219,15 +188,31 @@ export async function GET(request: NextRequest) {
       return NextResponse.json({ centros: resultado.rows.map((fila) => fila.centro) });
     }
 
-    const [acuerdos, climas, transportes, viviendas, ocioCulturas, seguridades] = await Promise.all([
-      pool.query<Convenio>(`
-        SELECT universidad_acuerdo AS universidad,
-          pais_universidad_acuerdo AS pais,
-          nombre_idioma_nivel_movilidad AS idioma,
-          plazas_ofertadas_alumnos AS plazas
+    // UNIZAR conserva su correspondencia orientativa con áreas de movilidad.
+    // Para los demás orígenes, la oferta_id del catálogo identifica la carrera.
+    const carreraId = params.get("carrera");
+    const opcionesCarrera = esUnizar ? carrerasDelCentro(centro, (await pool.query<{ area: string }>(`
+      SELECT DISTINCT TRIM(nombre_area_estudios_mov) AS area
+      FROM erasmus_import.agreements
+      WHERE TRIM(centro) = $1 AND UPPER(TRIM(in_out)) = 'OUT'
+        AND NULLIF(TRIM(nombre_area_estudios_mov), '') IS NOT NULL
+      ORDER BY area
+    `, [centro])).rows.map(fila => fila.area)) : await carrerasDemo(pool, universidadOrigen, centro);
+    if (params.get("modo") === "carreras") {
+      return NextResponse.json({ centro, carreras: opcionesCarrera.map(({id, nombre, tipo}) => ({id, nombre, tipo})),
+        aviso: esUnizar ? "Correspondencia académica orientativa." : "Ofertas del catálogo con convenios ficticios." });
+    }
+    const carreraElegida = opcionesCarrera.find(opcion => opcion.id === carreraId);
+    if (!carreraElegida) return NextResponse.json({ error: "Selecciona una carrera válida para tu universidad y centro." }, { status: 400 });
+
+    const [acuerdos, climas, transportes, viviendas, ocioCulturas, seguridades, perfiles, vidas] = await Promise.all([
+      esUnizar && "areas" in carreraElegida ? pool.query<Convenio>(`
+        SELECT universidad_acuerdo AS universidad, pais_universidad_acuerdo AS pais,
+          nombre_idioma_nivel_movilidad AS idioma, plazas_ofertadas_alumnos AS plazas
         FROM erasmus_import.agreements
         WHERE TRIM(centro) = $1 AND UPPER(TRIM(in_out)) = 'OUT'
-      `, [centro]),
+          AND TRIM(nombre_area_estudios_mov) = ANY($2::text[])
+      `, [centro, carreraElegida.areas]) : conveniosDemo(pool, universidadOrigen, centro, carreraElegida.id),
       pool.query<Clima>(`
         SELECT ciudad, pais, temperatura_media_c,
           precipitacion_media_anual_mm, horas_sol_medias_anuales
@@ -237,8 +222,11 @@ export async function GET(request: NextRequest) {
       cargarVivienda(pool),
       cargarOcioCultura(pool),
       cargarSeguridadConvivencia(pool),
+      cargarPerfilesDemo(pool),
+      cargarVidaErasmus(pool),
     ]);
 
+    if (preferenciaVida !== "indiferente" && vidas.size === 0) return NextResponse.json({error:"Importa primero el dataset vida_erasmus en la MV."},{status:503});
     const unicos = new Map<string, Destino>();
 
     for (const acuerdo of acuerdos.rows) {
@@ -247,102 +235,131 @@ export async function GET(request: NextRequest) {
       if (!acuerdo.universidad || !acuerdo.pais) continue;
 
       const clave = `${normalizar(acuerdo.universidad)}|${normalizar(acuerdo.pais)}`;
-      const plazas = numero(acuerdo.plazas) ?? 0;
+      const plazas = numero(acuerdo.plazas);
       const anterior = unicos.get(clave);
-      if (anterior && anterior.plazasNumericas >= plazas) continue;
+      if (anterior && (anterior.plazasNumericas ?? -1) >= (plazas ?? -1)) continue;
 
       const clima = encontrarClima(acuerdo.universidad, acuerdo.pais, climas.rows);
       const transporte = buscarTransporte(
         acuerdo.universidad, acuerdo.pais, clima?.ciudad ?? null, transportes
       );
 
+      const ciudad = clima?.ciudad ?? transporte?.ciudad ?? null;
+      const perfil = perfiles.get(claveDestino(acuerdo.universidad, acuerdo.pais));
+      const climaSimulado: string[] = [];
+      function datoClima(real: unknown, demo: unknown, campo: string) {
+        const observado = numero(real);
+        if (observado !== null) return observado;
+        const simulado = numero(demo);
+        if (simulado !== null) climaSimulado.push(campo);
+        return simulado;
+      }
+      const cod = transporte?.codigoCiudad;
+      const viviendaReal = cod ? viviendas.get(cod) ?? null : null;
+      const ocioReal = cod ? ocioCulturas.get(cod) ?? null : null;
+      const seguridadReal = cod ? seguridades.get(cod) ?? null : null;
       unicos.set(clave, {
-        universidad: acuerdo.universidad,
-        pais: acuerdo.pais,
-        idioma: acuerdo.idioma,
-        plazasNumericas: plazas,
-        nivelRequerido: nivel,
-        ciudad: clima?.ciudad ?? transporte?.ciudad ?? null,
-        temperaturaMediaC: clima ? numero(clima.temperatura_media_c) : null,
-        precipitacionAnualMm: clima ? numero(clima.precipitacion_media_anual_mm) : null,
-        horasSolAnuales: clima ? numero(clima.horas_sol_medias_anuales) : null,
-        transporte,
-        vivienda: transporte ? (viviendas.get(transporte.codigoCiudad) ?? null) : null,
-        ocioCultura: transporte ? (ocioCulturas.get(transporte.codigoCiudad) ?? null) : null,
-        seguridadConvivencia: transporte
-          ? (seguridades.get(transporte.codigoCiudad) ?? null) : null,
+        destinoId: perfil?.destino_id ?? null,
+        vidaErasmus: perfil ? vidas.get(perfil.destino_id) ?? null : null,
+        universidad: acuerdo.universidad, pais: acuerdo.pais, idioma: acuerdo.idioma,
+        plazasNumericas: plazas, nivelRequerido: nivel, ciudad,
+        convenioSimulado: !esUnizar,
+        temperaturaMediaC: datoClima(clima?.temperatura_media_c, perfil?.temperatura_media_c, "temperaturaMediaC"),
+        precipitacionAnualMm: datoClima(clima?.precipitacion_media_anual_mm, perfil?.precipitacion_anual_mm, "precipitacionAnualMm"),
+        horasSolAnuales: datoClima(clima?.horas_sol_medias_anuales, perfil?.horas_sol_anuales, "horasSolAnuales"),
+        climaSimulado,
+        alquilerMensualEur: numero(perfil?.alquiler_mensual_eur),
+        ...estimarVivienda(numero(perfil?.alquiler_mensual_eur), ciudad ? `${ciudad}|${acuerdo.pais}` : clave),
+        otrosGastosMensualesEur: numero(perfil?.otros_gastos_mensuales_eur),
+        costeMensualEur: numero(perfil?.coste_mensual_eur),
+        transporte: completar<DatosTransporte>(transporte, perfil ? {
+          satisfaccion: numero(perfil.transporte_satisfaccion), acceso: numero(perfil.transporte_acceso),
+          frecuencia: numero(perfil.transporte_frecuencia), precio: numero(perfil.transporte_precio),
+        } : null, ciudad),
+        vivienda: completar<DatosVivienda>(viviendaReal, perfil ? {
+          facilidadViviendaAsequible: Number(perfil.vivienda_facilidad),
+        } : null, ciudad),
+        ocioCultura: completar<DatosOcioCultura>(ocioReal, perfil ? {
+          cultura: numero(perfil.cultura), deporte: numero(perfil.deporte),
+          zonasVerdes: numero(perfil.zonas_verdes), espaciosPublicos: numero(perfil.espacios_publicos),
+        } : null, ciudad),
+        seguridadConvivencia: completar<DatosSeguridadConvivencia>(seguridadReal, perfil ? {
+          seguridadCiudad: numero(perfil.seguridad_ciudad), seguridadBarrio: null,
+          confianzaVecinal: null, confianzaCiudad: null, acogidaInmigrantes: null,
+        } : null, ciudad),
       });
     }
 
-    const candidatos = [...unicos.values()];
-    const alfabetico = (a: Destino, b: Destino) =>
-      a.universidad.localeCompare(b.universidad, "es");
-
-    // Selección por preferencias, no ranking de universidades.
-    // "Indiferente" no suma ni penaliza. Si faltan datos, no se inventa un 0%.
-    const climaOK = (d: Destino) => coincideClima(d.temperaturaMediaC, preferenciaClima);
-    const transporteOK = (d: Destino) => coincideTransporte(d.transporte, preferenciaTransporte);
-    const ocioOK = (d: Destino) => coincideOcioCultura(d.ocioCultura, ocioSeleccionado);
-    const seguridadOK = (d: Destino) =>
-      coincideSeguridadConvivencia(d.seguridadConvivencia, seguridadSeleccionada);
-
-    const preferenciasActivas = Number(preferenciaClima !== "indiferente") +
-      Number(preferenciaTransporte !== "indiferente") +
-      Number(ocioSeleccionado !== "indiferente") +
-      Number(seguridadSeleccionada !== "indiferente");
-
-    const coincidencias = (d: Destino) =>
-      Number(preferenciaClima !== "indiferente" && climaOK(d)) +
-      Number(preferenciaTransporte !== "indiferente" && transporteOK(d)) +
-      Number(ocioSeleccionado !== "indiferente" && ocioOK(d)) +
-      Number(seguridadSeleccionada !== "indiferente" && seguridadOK(d));
-
-    const completos = candidatos.filter((d) => coincidencias(d) === preferenciasActivas);
-
-    // La cobertura mejora la utilidad de la comparación; no es calidad del destino.
-    const cobertura = (d: Destino) =>
-      Number(d.transporte !== null) + Number(d.temperaturaMediaC !== null) +
-      Number(d.vivienda !== null) + Number(d.ocioCultura !== null) +
-      Number(d.seguridadConvivencia !== null);
-
-    const seleccion = candidatos
-      .sort((a, b) =>
-        coincidencias(b) - coincidencias(a) ||
-        cobertura(b) - cobertura(a) ||
-        alfabetico(a, b)
-      )
-      .slice(0, 3)
-      .sort(alfabetico); // Orden mostrado neutral, sin "primera/segunda/tercera mejor".
-
-    const recomendaciones = seleccion.map((d) => ({
-      ...d,
-      ajusteClima: estadoClima(d, preferenciaClima),
-      ajusteTransporte: estadoTransporte(d, preferenciaTransporte),
-      ajusteOcioCultura: estadoOcioCultura(d, ocioSeleccionado),
-      ajusteSeguridadConvivencia: estadoSeguridadConvivencia(d, seguridadSeleccionada),
+    const compatibles = [...unicos.values()];
+    const candidatos = modoPresupuesto === "estricto"
+      ? compatibles.filter(d => d.costeMensualEur !== null && d.costeMensualEur <= presupuesto)
+      : compatibles;
+    // Solo se evalúan DESTINOS YA ELEGIBLES por centro, carrera e idioma.
+    const preferenciasDSS: PreferenciasDSS = {
+      clima: preferenciaClima,
+      transporte: preferenciaTransporte,
+      ocioCultura: ocioSeleccionado,
+      seguridadConvivencia: seguridadSeleccionada,
+      vivienda: preferenciaVivienda,
+      presupuesto: modoPresupuesto === "flexible" ? presupuesto : null,
+      vidaErasmus: preferenciaVida,
+      prioridades,
+    };
+    const coincidentes = candidatos.filter(d => cumplePreferencias(d, preferenciasDSS));
+    const elegibles = modoPreferencias === "estricto" ? coincidentes : candidatos;
+    const seleccion = seleccionarAlternativas(elegibles, preferenciasDSS);
+    const codigosCiudad = seleccion.flatMap(({ destino }) => {
+      const codigo = destino.seguridadConvivencia?.codigoCiudad ?? destino.transporte?.codigoCiudad;
+      return codigo ? [codigo] : [];
+    });
+    const [delitos, seguridadDemo] = await Promise.all([cargarDelitosMensuales(pool, codigosCiudad), cargarSeguridadDemo(pool, seleccion.flatMap(({destino})=>destino.destinoId?[destino.destinoId]:[]))]);
+    const recomendaciones = seleccion.map(({ destino, analisis }) => ({
+      ...destino,
+      seguridadDemo: seguridadDemo.get(destino.destinoId ?? "") ?? null,
+      ajusteVidaErasmus: analisis.estados.vidaErasmus,
+      delitosMensuales: delitos.get(destino.seguridadConvivencia?.codigoCiudad ?? destino.transporte?.codigoCiudad ?? "") ?? [],
+      ajusteClima: analisis.estados.clima,
+      ajusteTransporte: analisis.estados.transporte,
+      ajusteOcioCultura: analisis.estados.ocioCultura,
+      ajusteSeguridadConvivencia: analisis.estados.seguridad,
+      ajusteVivienda: analisis.estados.vivienda,
+      ajustePresupuesto: modoPresupuesto === "estricto" ? "Dentro del límite simulado" : analisis.estados.presupuesto,
+      explicaciones: analisis.detalles,
+      coberturaPreferencias: analisis.cobertura,
     }));
 
     return NextResponse.json({
       centro,
+      carrera: carreraElegida.nombre,
+      tipo_correspondencia: carreraElegida.tipo,
       nivel_ingles: ingles,
-      total_compatibles: candidatos.length,
+      universidad_origen: universidadOrigen,
+      convenios_simulados: !esUnizar,
+      total_compatibles: compatibles.length,
+      total_tras_presupuesto: candidatos.length,
+      total_que_cumplen_preferencias: coincidentes.length,
+      total_tras_preferencias: elegibles.length,
+      modo_preferencias: modoPreferencias,
+      presupuesto, modo_presupuesto: modoPresupuesto,
       cobertura_transporte: candidatos.filter((d) => d.transporte !== null).length,
       cobertura_vivienda: candidatos.filter((d) => d.vivienda !== null).length,
       cobertura_ocio_cultura: candidatos.filter((d) => d.ocioCultura !== null).length,
       cobertura_seguridad_convivencia: candidatos.filter((d) => d.seguridadConvivencia !== null).length,
       cobertura_clima: candidatos.filter((d) => d.temperaturaMediaC !== null).length,
-      alternativas_que_cumplen_preferencias: completos.length,
       preferencias: {
-        clima: preferenciaClima,
-        transporte: preferenciaTransporte,
-        ocioCultura: ocioSeleccionado,
-        seguridadConvivencia: seguridadSeleccionada,
+        clima: preferenciaClima, transporte: prioridades.transporte > 0 ? "priorizado" : "indiferente",
+        ocioCultura: ocioSeleccionado, seguridadConvivencia: prioridades.seguridad > 0 ? "seguridadCiudad" : "indiferente",
+        vivienda: prioridades.vivienda > 0 ? "facil_de_encontrar" : "indiferente", vidaErasmus: preferenciaVida, prioridades,
       },
-      criterio: "Selección según preferencias y cobertura de datos; presentación sin ranking",
+      criterio: "Selección multicriterio por afinidad ponderada; presentación alfabética sin orden de mérito",
+      metodologia: "Prioridades 0–5 para transporte, seguridad y vivienda; peso 3 para otras preferencias activas. Presupuesto independiente. En modo estricto se exigen los umbrales orientativos de cada preferencia activa.",
       recomendaciones,
-      aviso: completos.length < 3
-        ? "Hay menos de tres alternativas que cumplan todas las preferencias. Se incluyen otras opciones para comparar, identificadas como tales."
-        : null,
+      aviso: modoPreferencias === "estricto" && elegibles.length < 3 && candidatos.length > elegibles.length
+        ? "Menos de tres destinos cumplen todas tus preferencias. Puedes cambiar los criterios o utilizar la búsqueda flexible. No se han relajado los filtros."
+        : candidatos.length < 3
+        ? (modoPresupuesto === "estricto" && compatibles.length > candidatos.length
+          ? "El límite de presupuesto deja menos de tres alternativas. Puedes cambiarlo o utilizar el modo flexible."
+          : "Hay menos de tres destinos elegibles para estos estudios y este nivel de idioma.") : null,
     });
   } catch (error) {
     console.error("Error consultando Erasmus:", error);

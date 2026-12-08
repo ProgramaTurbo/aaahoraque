@@ -1,5 +1,7 @@
 "use client";
 
+import { fuenteIndicadores } from "./FuenteIndicadores";
+
 import {
   Bar,
   BarChart,
@@ -11,9 +13,10 @@ import {
 } from "recharts";
 
 export type DatosOcioCultura = {
-  codigoCiudad: string;
-  ciudad: string;
-  anio: number;
+  codigoCiudad: string | null;
+  ciudad: string | null;
+  anio: number | null;
+  simulados?: string[];
   cultura: number | null;
   deporte: number | null;
   zonasVerdes: number | null;
@@ -68,7 +71,7 @@ export default function OcioCulturaChart({
         <p className="mt-2 text-sm text-zinc-500">
           Porcentaje de residentes satisfechos o bastante satisfechos con
           equipamientos culturales, deportivos, zonas verdes y espacios públicos.
-          Fuente: encuesta urbana de Eurostat. No mide fiesta ni ambiente Erasmus.
+          Datos de Eurostat cuando están disponibles, y porcentajes ficticios identificados en cada alternativa. No mide fiesta ni ambiente Erasmus.
         </p>
       </div>
 
@@ -88,9 +91,7 @@ export default function OcioCulturaChart({
                 <div className="min-w-0">
                   <p className="text-sm font-medium">{destino.universidad}</p>
                   <p className="text-xs text-zinc-500">
-                    {destino.ocioCultura
-                      ? `${destino.ocioCultura.ciudad} · Encuesta ${destino.ocioCultura.anio}`
-                      : "Sin datos de la ciudad"}
+                    {fuenteIndicadores(destino.ocioCultura)}
                   </p>
                 </div>
               </div>
@@ -144,7 +145,7 @@ export default function OcioCulturaChart({
                     <strong>
                       {destino.ocioCultura?.[dim.clave] == null
                         ? "Sin dato"
-                        : `${destino.ocioCultura[dim.clave]?.toLocaleString("es-ES")} %`}
+                        : `${destino.ocioCultura[dim.clave]?.toLocaleString("es-ES")} %${destino.ocioCultura.simulados?.includes(dim.clave) ? " (sim.)" : ""}`}
                     </strong>
                   </div>
                 ))}
@@ -154,7 +155,7 @@ export default function OcioCulturaChart({
         </>
       )}
       <p className="text-xs text-zinc-500">
-        Los porcentajes reflejan percepciones de residentes. No representan
+        Los porcentajes de encuesta reflejan percepciones de residentes; los simulados son inventados. No representan
         una nota global de la universidad ni una clasificación de destinos.
       </p>
     </section>

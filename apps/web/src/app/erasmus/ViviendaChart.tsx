@@ -1,5 +1,7 @@
 "use client";
 
+import { fuenteIndicadores } from "./FuenteIndicadores";
+
 import {
   Bar,
   BarChart,
@@ -12,9 +14,10 @@ import {
 } from "recharts";
 
 export type DatosVivienda = {
-  codigoCiudad: string;
-  ciudad: string;
-  anio: number;
+  codigoCiudad: string | null;
+  ciudad: string | null;
+  anio: number | null;
+  simulados?: string[];
   facilidadViviendaAsequible: number;
 };
 
@@ -37,13 +40,14 @@ export default function ViviendaChart({
       ? `${destino.universidad.slice(0, 26)}…`
       : destino.universidad,
     porcentaje: destino.vivienda?.facilidadViviendaAsequible ?? null,
-    anio: destino.vivienda?.anio ?? null,
+    fuente: fuenteIndicadores(destino.vivienda),
+    simulado: destino.vivienda?.simulados?.includes("facilidadViviendaAsequible") ?? false,
     color: colores[indice % colores.length],
   }));
 
   const disponibles = datos.filter(
-    (dato): dato is typeof dato & { porcentaje: number; anio: number } =>
-      dato.porcentaje !== null && dato.anio !== null
+    (dato): dato is typeof dato & { porcentaje: number } =>
+      dato.porcentaje !== null
   );
 
   return (
@@ -57,7 +61,7 @@ export default function ViviendaChart({
         </h3>
         <p className="mt-2 text-sm text-zinc-500">
           Porcentaje de residentes que consideran fácil encontrar una vivienda
-          de calidad a un precio razonable. Fuente: encuesta urbana de Eurostat.
+          de calidad a un precio razonable en la encuesta de Eurostat, o porcentaje sintético señalado como tal.
           No representa el alquiler mensual ni el precio de una residencia Erasmus.
         </p>
       </div>
@@ -65,7 +69,7 @@ export default function ViviendaChart({
       {disponibles.length === 0 ? (
         <p className="rounded-lg border border-dashed border-zinc-700 p-5 text-sm text-zinc-400">
           No hay datos de vivienda vinculados a estas alternativas.
-          No se estiman ni sustituyen por ceros.
+          No se sustituyen por ceros.
         </p>
       ) : (
         <>
@@ -85,7 +89,7 @@ export default function ViviendaChart({
                   tick={{ fontSize: 11 }}
                 />
                 <Tooltip
-                  formatter={(valor) => [`${valor} %`, "Respuestas positivas"]}
+                  formatter={(valor, _nombre, item) => [`${valor} %${item.payload?.simulado ? " (simulado)" : ""}`, "Indicador"]}
                   labelFormatter={(_etiqueta, items) =>
                     items?.[0]?.payload?.universidad ?? ""
                   }
@@ -113,7 +117,7 @@ export default function ViviendaChart({
                 <p className="mt-1 text-2xl font-bold" style={{ color: dato.color }}>
                   {dato.porcentaje.toLocaleString("es-ES")} %
                 </p>
-                <p className="text-xs text-zinc-500">Encuesta {dato.anio}</p>
+                <p className="text-xs text-zinc-500">{dato.fuente}</p>
               </div>
             ))}
           </div>
@@ -126,8 +130,7 @@ export default function ViviendaChart({
         </p>
       )}
       <p className="text-xs text-zinc-500">
-        Esta comparación es informativa: la preferencia de vivienda y el presupuesto
-        aún no cambian las tres alternativas porque faltan datos monetarios de alquiler.
+        La facilidad de encontrar vivienda puede influir en el DSS. El presupuesto se evalúa por separado con costes mensuales simulados.
       </p>
     </section>
   );
