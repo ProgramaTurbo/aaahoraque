@@ -1,0 +1,38 @@
+{
+  "offerings": [
+    {
+      "offeringId": "02f09986-5e24-5917-afb3-7ce32dd1d8b2",
+      "studyPlanId": "c2052c1a-f457-5431-b309-2c89b6a79de9",
+      "degreeDurationYears": 4
+    },
+    {
+      "offeringId": "bc2c304c-8c44-56b8-a24b-575850f16689",
+      "studyPlanId": "fed26b74-ed7e-58e6-bf1a-9da2d1413862",
+      "degreeDurationYears": 4
+    },
+    {
+      "offeringId": "c7a1c2d5-26b3-5576-9dc4-62db6787445a",
+      "studyPlanId": "bcee9ffe-7055-584b-bbb3-00f9cf59970b",
+      "degreeDurationYears": 4
+    }
+  ],
+  "cohortSize": 100,
+  "entryYears": [2016, 2018, 2024],
+  "observationEndYear": 2025,
+  "defaultAnnualEcts": 60,
+  "targetAcademicPerformance": 0.8,
+  "targetDropoutRate": 0.15,
+  "targetRelatedEmploymentRate": 0.65,
+  "preparationDistribution": { "mean": 0.6, "spread": 0.2 },
+  "persistenceDistribution": { "mean": 0.7, "spread": 0.2 },
+  "annualProgressVariability": 0.12,
+  "employmentFollowupCoverage": 0.8,
+  "randomSeed": 42,
+  "minimumSamples": 10,
+  "calibration": {
+    "maxAttempts": 4,
+    "performanceTolerance": 0.08,
+    "dropoutTolerance": 0.08,
+    "employmentTolerance": 0.1
+  }
+}

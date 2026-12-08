@@ -1,0 +1,6 @@
+# Downloaded binary caches can be reproduced by degree-locations.mjs.
+*.zip
+*.gpkg
+andalucia/
+registry-cache/
+probe-*

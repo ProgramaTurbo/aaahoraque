@@ -1,0 +1,926 @@
+{
+  "startedAt": "2026-12-05T13:28:28.405Z",
+  "mode": "named-campuses",
+  "pendingAtStart": 353,
+  "totalCandidates": 102,
+  "completed": true,
+  "checked": 102,
+  "accepted": [
+    {
+      "centerId": "29642898-1979-579c-8322-e097ce123f9c",
+      "university": "Universidad de Murcia",
+      "center": "Facultad de Economía y Empresa",
+      "latitude": 38.01951456129086,
+      "longitude": -1.1710732782964322,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=012&codigoCentro=30013645&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+Universitario+de+Espinardo%2C+Murcia&limit=33",
+      "portalId": "BTN_4703297",
+      "address": "Campus Universitario de Espinardo",
+      "registryPostcode": "30100",
+      "geographicPostcode": "30100",
+      "retrievedAt": "2026-12-05T13:28:44.041Z"
+    },
+    {
+      "centerId": "c01dde17-d8fc-50d5-80d6-5b5b634c89eb",
+      "university": "Universidad de Murcia",
+      "center": "Facultad de Educación",
+      "latitude": 38.01951456129086,
+      "longitude": -1.1710732782964322,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=012&codigoCentro=30011961&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+Universitario+de+Espinardo%2C+Murcia&limit=33",
+      "portalId": "BTN_4703297",
+      "address": "Campus Universitario de Espinardo",
+      "registryPostcode": "30100",
+      "geographicPostcode": "30100",
+      "retrievedAt": "2026-12-05T13:28:44.041Z"
+    },
+    {
+      "centerId": "b3f92c21-a16e-542e-816b-2e547c4b6a5b",
+      "university": "Universidad de Murcia",
+      "center": "Facultad de Filosofía",
+      "latitude": 38.01951456129086,
+      "longitude": -1.1710732782964322,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=012&codigoCentro=30009617&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+Universitario+de+Espinardo%2C+Murcia&limit=33",
+      "portalId": "BTN_4703297",
+      "address": "Campus Universitario de Espinardo",
+      "registryPostcode": "30100",
+      "geographicPostcode": "30100",
+      "retrievedAt": "2026-12-05T13:28:44.041Z"
+    },
+    {
+      "centerId": "bc1e23ff-baf4-529d-b04d-c65229c848aa",
+      "university": "Universidad de Murcia",
+      "center": "Facultad de Psicología y Logopedia",
+      "latitude": 38.01951456129086,
+      "longitude": -1.1710732782964322,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=012&codigoCentro=30011831&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+Universitario+de+Espinardo%2C+Murcia&limit=33",
+      "portalId": "BTN_4703297",
+      "address": "Campus Universitario de Espinardo",
+      "registryPostcode": "30100",
+      "geographicPostcode": "30100",
+      "retrievedAt": "2026-12-05T13:28:44.041Z"
+    },
+    {
+      "centerId": "ec4547fc-af32-5b4b-bfe5-3deab6b09ec1",
+      "university": "Universidad de Murcia",
+      "center": "Facultad de Química",
+      "latitude": 38.01951456129086,
+      "longitude": -1.1710732782964322,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=012&codigoCentro=30010218&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+Universitario+de+Espinardo%2C+Murcia&limit=33",
+      "portalId": "BTN_4703297",
+      "address": "Campus Universitario de Espinardo",
+      "registryPostcode": "30100",
+      "geographicPostcode": "30100",
+      "retrievedAt": "2026-12-05T13:28:44.041Z"
+    },
+    {
+      "centerId": "1abc0f43-b7fa-56cb-b63f-031fc6cb84cb",
+      "university": "Universidad de Murcia",
+      "center": "Facultad de Relaciones Laborales y Recursos Humanos",
+      "latitude": 38.01951456129086,
+      "longitude": -1.1710732782964322,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=012&codigoCentro=30011387&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+Universitario+de+Espinardo%2C+Murcia&limit=33",
+      "portalId": "BTN_4703297",
+      "address": "Campus Universitario de Espinardo",
+      "registryPostcode": "30100",
+      "geographicPostcode": "30100",
+      "retrievedAt": "2026-12-05T13:28:44.041Z"
+    },
+    {
+      "centerId": "43d94b46-5192-5485-80ab-4705753d80c3",
+      "university": "Universidad de Navarra",
+      "center": "Escuela Técnica Superior de Arquitectura",
+      "latitude": 42.80052919470389,
+      "longitude": -1.658447525475833,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=031&codigoCentro=31006557&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+de+la+Universidad+de+Navarra%2C+Pamplona%2FIru%C3%B1a&limit=33",
+      "portalId": "BTN_282829",
+      "address": "Campus de la Universidad de Navarra",
+      "registryPostcode": "31080",
+      "geographicPostcode": "31009",
+      "retrievedAt": "2026-12-05T13:28:53.117Z"
+    },
+    {
+      "centerId": "632f1dd9-6d82-5e9e-876b-67ec4802a856",
+      "university": "Universidad de Navarra",
+      "center": "Facultad de Ciencias",
+      "latitude": 42.80052919470389,
+      "longitude": -1.658447525475833,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=031&codigoCentro=31006569&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+de+la+Universidad+de+Navarra%2C+Pamplona%2FIru%C3%B1a&limit=33",
+      "portalId": "BTN_282829",
+      "address": "Campus de la Universidad de Navarra",
+      "registryPostcode": "31080",
+      "geographicPostcode": "31009",
+      "retrievedAt": "2026-12-05T13:28:53.117Z"
+    },
+    {
+      "centerId": "b4e32279-68b6-5236-845c-643c9a51c03c",
+      "university": "Universidad de Navarra",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "latitude": 42.80052919470389,
+      "longitude": -1.658447525475833,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=031&codigoCentro=31006511&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+de+la+Universidad+de+Navarra%2C+Pamplona%2FIru%C3%B1a&limit=33",
+      "portalId": "BTN_282829",
+      "address": "Campus de la Universidad de Navarra",
+      "registryPostcode": "31080",
+      "geographicPostcode": "31009",
+      "retrievedAt": "2026-12-05T13:28:53.117Z"
+    },
+    {
+      "centerId": "f9429a32-2b60-5079-858a-5947feb7e629",
+      "university": "Universidad de Navarra",
+      "center": "Facultad de Comunicación",
+      "latitude": 42.80052919470389,
+      "longitude": -1.658447525475833,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=031&codigoCentro=31006612&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+de+la+Universidad+de+Navarra%2C+Pamplona%2FIru%C3%B1a&limit=33",
+      "portalId": "BTN_282829",
+      "address": "Campus de la Universidad de Navarra",
+      "registryPostcode": "31080",
+      "geographicPostcode": "31009",
+      "retrievedAt": "2026-12-05T13:28:53.117Z"
+    },
+    {
+      "centerId": "5f9b842f-c2bb-5f09-874f-87744993cb93",
+      "university": "Universidad de Navarra",
+      "center": "Facultad de Derecho",
+      "latitude": 42.80052919470389,
+      "longitude": -1.658447525475833,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=031&codigoCentro=31006570&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+de+la+Universidad+de+Navarra%2C+Pamplona%2FIru%C3%B1a&limit=33",
+      "portalId": "BTN_282829",
+      "address": "Campus de la Universidad de Navarra",
+      "registryPostcode": "31080",
+      "geographicPostcode": "31009",
+      "retrievedAt": "2026-12-05T13:28:53.117Z"
+    },
+    {
+      "centerId": "7ae363c7-3910-5839-bd5b-034dada24bf1",
+      "university": "Universidad de Navarra",
+      "center": "Facultad de Farmacia y Nutrición",
+      "latitude": 42.80052919470389,
+      "longitude": -1.658447525475833,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=031&codigoCentro=31006582&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+de+la+Universidad+de+Navarra%2C+Pamplona%2FIru%C3%B1a&limit=33",
+      "portalId": "BTN_282829",
+      "address": "Campus de la Universidad de Navarra",
+      "registryPostcode": "31080",
+      "geographicPostcode": "31009",
+      "retrievedAt": "2026-12-05T13:28:53.117Z"
+    },
+    {
+      "centerId": "1b63185d-325b-5897-9adc-9333c94bf679",
+      "university": "Universidad de Navarra",
+      "center": "Facultad de Filosofía y Letras",
+      "latitude": 42.80052919470389,
+      "longitude": -1.658447525475833,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=031&codigoCentro=31006594&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+de+la+Universidad+de+Navarra%2C+Pamplona%2FIru%C3%B1a&limit=33",
+      "portalId": "BTN_282829",
+      "address": "Campus de la Universidad de Navarra",
+      "registryPostcode": "31080",
+      "geographicPostcode": "31009",
+      "retrievedAt": "2026-12-05T13:28:53.117Z"
+    },
+    {
+      "centerId": "3e83d3f7-743a-5298-9977-e4cb7d79d812",
+      "university": "Universidad de Navarra",
+      "center": "Facultad de Medicina",
+      "latitude": 42.80052919470389,
+      "longitude": -1.658447525475833,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=031&codigoCentro=31006600&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+de+la+Universidad+de+Navarra%2C+Pamplona%2FIru%C3%B1a&limit=33",
+      "portalId": "BTN_282829",
+      "address": "Campus de la Universidad de Navarra. Calle Iruniarrea, 1",
+      "registryPostcode": "31080",
+      "geographicPostcode": "31009",
+      "retrievedAt": "2026-12-05T13:28:53.117Z"
+    },
+    {
+      "centerId": "6be4c80f-d59a-5b39-9669-d361230a25f9",
+      "university": "Universidad de Santiago de Compostela",
+      "center": "Facultad de Ciencias de la Comunicación",
+      "latitude": 42.891098002716625,
+      "longitude": -8.544961788246558,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=007&codigoCentro=15027061&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+Universitario+Norte%2C+Santiago+de+Compostela&limit=33",
+      "portalId": "BTN_282823",
+      "address": "Avenida de Castelao, s/n. Campus Universitario Norte",
+      "registryPostcode": "15782",
+      "geographicPostcode": "15705",
+      "retrievedAt": "2026-12-05T13:29:07.249Z"
+    },
+    {
+      "centerId": "18c22aae-d980-53d1-9ff9-ac54ce462003",
+      "university": "Universidad de Santiago de Compostela",
+      "center": "Facultad de Enfermería",
+      "latitude": 42.891098002716625,
+      "longitude": -8.544961788246558,
+      "sourceUrl": "https://www.educacion.gob.es/ruct/centro.action?codigoUniversidad=007&codigoCentro=15019876&actual=centros",
+      "geocoderUrl": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Campus+Universitario+Norte%2C+Santiago+de+Compostela&limit=33",
+      "portalId": "BTN_282823",
+      "address": "Avenida Juan XXIII, s/n. Campus Universitario Norte",
+      "registryPostcode": "15782",
+      "geographicPostcode": "15705",
+      "retrievedAt": "2026-12-05T13:29:07.249Z"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "b04ff172-4809-5019-9289-2ff4b7b87374",
+      "center": "Escuela de Arquitectura y Diseño / School of Architecture and Design",
+      "province": "Segovia",
+      "university": "IE Universidad",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Santa Cruz la Real. Cardenal Zúñiga, 12"
+    },
+    {
+      "id": "a393e58c-d0ec-5c2b-90a5-a6f83060c84f",
+      "center": "Facultad de Ciencias de la Vida y de la Naturaleza",
+      "province": "Madrid",
+      "university": "Universidad Antonio de Nebrija",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de la Berzosa. Calle Hostal, s/n"
+    },
+    {
+      "id": "003ca77b-5689-5066-8d65-6ba2929d48f0",
+      "center": "Facultad de Enfermería",
+      "province": "Barcelona",
+      "university": "Universidad de Barcelona",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Ciencias de la Salud de Bellvitge, calle Feixa Llarga, s/n"
+    },
+    {
+      "id": "d44c64a1-5869-5355-9427-14f26af045f5",
+      "center": "Escuela Politécnica Superior",
+      "province": "Burgos",
+      "university": "Universidad de Burgos",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Río Vena. Avenida de Cantabria, s/n"
+    },
+    {
+      "id": "6a9aabc9-fb8d-5890-9498-c22e14016071",
+      "center": "Facultad de Enfermería y Fisioterapia. Sede de Jerez",
+      "province": "Cádiz",
+      "university": "Universidad de Cádiz",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Jerez. Avda. de la Universidad, s/n"
+    },
+    {
+      "id": "7cc51331-1537-5d1f-bb4f-8c2b209820d6",
+      "center": "Facultad de Comunicación",
+      "province": "Cuenca",
+      "university": "Universidad de Castilla-La Mancha",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Cuenca. Camino del Pozuelo, s/n"
+    },
+    {
+      "id": "25c3c246-65da-57e3-aeaa-5a3e89921878",
+      "center": "Facultad de Turismo",
+      "province": "Girona",
+      "university": "Universidad de Girona",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio Santo Domènec I Pl. Ferrater i Mora, 1 Campus Barri Vell"
+    },
+    {
+      "id": "e381570e-f0d3-540a-bb68-f360010e8b4a",
+      "center": "Facultad de Ciencias de la Salud de Melilla",
+      "province": "Melilla",
+      "university": "Universidad de Granada",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Melilla. Calle Santander, 1"
+    },
+    {
+      "id": "9a2679e4-f25b-55f2-bcf9-9d269bb072f1",
+      "center": "Facultad de Bellas Artes",
+      "province": "Santa Cruz de Tenerife",
+      "university": "Universidad de La Laguna",
+      "reason": "no_unique_exact_campus",
+      "address": "Calle Radio Aficionados s/n. Campus de Guajara"
+    },
+    {
+      "id": "8c5fc023-e804-5ecd-94c7-a394a123553d",
+      "center": "Escuela de Arquitectura",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario de Tafira. Edificio Arquitectura"
+    },
+    {
+      "id": "4de306a8-b3d9-5434-b471-bd68d302192f",
+      "center": "Escuela de Ingeniería de Telecomunicación y Electrónica",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio de Electrónica y Telecomunicación. Campus Universitario de Tafira"
+    },
+    {
+      "id": "a6e6f8a9-9fce-59eb-89cb-6a3b14a4f50d",
+      "center": "Escuela de Ingeniería Informática",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio de Informática y Matemáticas. Campus Universitario de Tafira"
+    },
+    {
+      "id": "f2604d19-3d05-5a3b-8f9d-fad2058c8ceb",
+      "center": "Escuela de Ingenierías Industriales y Civiles",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio de Ingenierías. Campus Universitario de Tafira"
+    },
+    {
+      "id": "2a0d4673-de2b-50cb-a325-1a792df3358e",
+      "center": "Facultad de Ciencias de la Actividad Física y del Deporte",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario de Tafira"
+    },
+    {
+      "id": "57322b91-7e21-5089-8d8b-4b29acce05da",
+      "center": "Facultad de Ciencias de la Salud",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus San Cristobal. Trasera del Hospital Insular. Calle Doctor Pasteur s/n"
+    },
+    {
+      "id": "40a72a86-a542-535a-a9c4-8001a2daf2e8",
+      "center": "Facultad de Ciencias del Mar",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio de Ciencias Básicas. Campus Universitario de Tafira"
+    },
+    {
+      "id": "5feb8d52-5246-5f7f-85ec-90d71fbeafc8",
+      "center": "Facultad de Ciencias Jurídicas",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario de Tafira. Avenida Marítima del Sur, s/n."
+    },
+    {
+      "id": "70fd5a24-45a2-57bd-b38f-e2257b735a40",
+      "center": "Facultad de Filología",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio de Humanidades. Campus Universitario del Obelisco. Calle Pérez del Toro"
+    },
+    {
+      "id": "ab057ab8-70f3-5a6a-ab59-b0856d8a19dd",
+      "center": "Facultad de Traducción e Interpretación",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio de Humanidades. Campus Universitario del Obelisco. Calle Pérez del Toro"
+    },
+    {
+      "id": "2657dd2e-ba7a-5580-abea-ed13f3e22d67",
+      "center": "Facultad de Veterinaria",
+      "province": "Las Palmas",
+      "university": "Universidad de Las Palmas de Gran Canaria",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario de Montaña Cardones.  Autovia de Bañaderos a Las Palmas, 80"
+    },
+    {
+      "id": "e1f0a105-3cad-55b4-b0d3-27414ff83182",
+      "center": "Escuela Técnica Superior de Ingeniería Agroalimentaria y Forestal y de Veterinaria",
+      "province": "Lleida",
+      "university": "Universidad de Lleida",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de ETSEA. Av. Alcalde Rovira Roure, 191"
+    },
+    {
+      "id": "52cc8fb3-6864-5bb5-9521-823ea3977e2a",
+      "center": "Facultad de Enfermería  y Fisioterapia",
+      "province": "Lleida",
+      "university": "Universidad de Lleida",
+      "reason": "no_unique_exact_campus",
+      "address": "Avenida Alcalde Rovira Roure, 44, Campus de Ciencias de la Salud"
+    },
+    {
+      "id": "cda25e19-5424-5a0b-ad5c-b31d9be7bb06",
+      "center": "Facultad de Enfermería",
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Ciencias de la Salud"
+    },
+    {
+      "id": "f240e714-08f1-5715-99c6-25abd3373e17",
+      "center": "Facultad de Farmacia",
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_unique_exact_campus",
+      "address": "Avda. Buenavista, núm. 32, Campus de Ciencias de la Salud"
+    },
+    {
+      "id": "cb859eed-25ae-5a4c-8ea2-2ae995b646af",
+      "center": "Facultad de Medicina",
+      "province": "Murcia",
+      "university": "Universidad de Murcia",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Ciencias de la Salud"
+    },
+    {
+      "id": "a5ecd1e3-9aaa-5261-baa0-58ee20e41986",
+      "center": "Escuela Politécnica de Ingeniería de Gijón",
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Viesques. Edificio Norte, s/n"
+    },
+    {
+      "id": "0069c170-b2dc-5061-aa0f-3018a009e585",
+      "center": "Escuela Politécnica de Mieres",
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Mieres. Calle Gonzalo Gutiérrez Quirós, s/n"
+    },
+    {
+      "id": "e2b274a0-cfe3-52be-9644-ab0b04431f66",
+      "center": "Facultad de Ciencias",
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Llamaquique. Calle Calvo Sotelo, s/n"
+    },
+    {
+      "id": "0068c46d-6d3e-5967-a04c-0c62518cff89",
+      "center": "Facultad de Psicología",
+      "province": "Asturias",
+      "university": "Universidad de Oviedo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Llamaquique. Plaza Feijoó, s/n"
+    },
+    {
+      "id": "b0919cf7-e1db-566a-a173-8bc8befd68be",
+      "center": "Escuela Politécnica Superior de Zamora",
+      "province": "Zamora",
+      "university": "Universidad de Salamanca",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Viriato. Avenida Cardenal Cisneros, 34"
+    },
+    {
+      "id": "f10b1f7a-e41f-5f8e-8c03-2d5bd70d4187",
+      "center": "Escuela Técnica Superior de Ingeniería",
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_unique_exact_campus",
+      "address": "Calle Lópe Gómez de Marzoa, s/n.  Campus Universitario Sur"
+    },
+    {
+      "id": "a70a3c33-3965-5d94-8028-27f532cdaba8",
+      "center": "Facultad de Óptica y Optometría",
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_unique_exact_campus",
+      "address": "Monte de la Condesa. Campus Universitario Sur"
+    },
+    {
+      "id": "ed3df856-da47-5dfe-a740-35f380bcd25a",
+      "center": "Facultad de Relaciones Laborales",
+      "province": "A Coruña",
+      "university": "Universidad de Santiago de Compostela",
+      "reason": "no_unique_exact_campus",
+      "address": "Avenida Dr. Ángel Jorge Echeverri, s/n. Campus Universitario Sur"
+    },
+    {
+      "id": "9a1ea01d-baad-585b-8ee6-5335abb12fa0",
+      "center": "Escuela de Ingeniería de Telecomunicación",
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario Lagoas-Marcosende"
+    },
+    {
+      "id": "e97750ce-ed93-5cf0-b827-cfda70291309",
+      "center": "Escuela de Ingeniería Forestal",
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario A Xunqueira, s/n"
+    },
+    {
+      "id": "817bbb22-2cac-5c4b-85a5-fc5d302bb303",
+      "center": "Escuela de Ingeniería Industrial",
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario Lagoas-Marcosende"
+    },
+    {
+      "id": "8a632a72-3e23-5057-b1cf-e56f9818e1c5",
+      "center": "Facultad de Ciencias de la Educación y del Deporte",
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario A Xunqueira, s/n"
+    },
+    {
+      "id": "3aef8c00-e71e-5b80-b387-b01ad09712d6",
+      "center": "Facultad de Comunicación",
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario A Xunqueira, s/n"
+    },
+    {
+      "id": "6aa4b682-3993-5564-b561-7f3997a023bd",
+      "center": "Facultad de Dirección y Gestión Pública",
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario A Xunqueira s/n"
+    },
+    {
+      "id": "c53b4d73-6c7b-5a47-831b-c5a4214f053c",
+      "center": "Facultad de Fisioterapia",
+      "province": "Pontevedra",
+      "university": "Universidad de Vigo",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario A Xunqueira, s/n"
+    },
+    {
+      "id": "55e63560-1edd-5080-a5fe-92ef3bfed965",
+      "center": "Escuela Universitaria de Turismo",
+      "province": "Zaragoza",
+      "university": "Universidad de Zaragoza",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Río Ebro. C/María de Luna s/n. Edificio Lorenzo Normante"
+    },
+    {
+      "id": "9c27175e-e4c4-5179-b41e-dcc3b5a51f12",
+      "center": "Facultad de Humanidades",
+      "province": "Barcelona",
+      "university": "Universidad Internacional de Catalunya",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus d'Iradier. Inmaculada, 22"
+    },
+    {
+      "id": "6cdbb8dc-9ef3-5677-bd93-5dc6bd2aed4b",
+      "center": "Escuela Politécnica Superior de Elche",
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Elche. Avenida de la Universidad, s/n"
+    },
+    {
+      "id": "c2e23d5a-f95a-513f-a405-67adbfa89e9d",
+      "center": "Facultad de Ciencias Experimentales",
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Elche. Avenida de la Universidad, s/n"
+    },
+    {
+      "id": "eb87caa4-4a49-5fb6-aebb-ba5220695a82",
+      "center": "Facultad de Ciencias Sociales y Jurídicas",
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Elche. Avenida de la Universidad, s/n"
+    },
+    {
+      "id": "1f1abbab-ba0e-56da-bfe1-e83782581ee1",
+      "center": "Facultad de Ciencias Sociosanitarias",
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Elche. Avenida de la Universidad, s/n"
+    },
+    {
+      "id": "8d04fb90-2618-5619-a5bf-9a35ee52bf63",
+      "center": "Facultad de Farmacia",
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Sant Joan. Crta. Nacional N-332, s/n"
+    },
+    {
+      "id": "1af67d0b-1fcc-5fb8-8283-548843c91ba0",
+      "center": "Facultad de Medicina",
+      "province": "Alicante/Alacant",
+      "university": "Universidad Miguel Hernández de Elche",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Sant Joan. Crta. Nacional N-332, s/n"
+    },
+    {
+      "id": "3e5a2ca3-501e-530e-a496-9223fbd93870",
+      "center": "Escuela Técnica Superior de Arquitectura y Edificación",
+      "province": "Murcia",
+      "university": "Universidad Politécnica de Cartagena",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Universitario Muralla de Mar. Edificio Antiguo Cuartel de Antigones. Plaz"
+    },
+    {
+      "id": "3aa453e9-7246-5ffb-b64c-20e63c4b9d58",
+      "center": "Escuela de Ingeniería Agroalimentaria y de Biosistemas de Barcelona",
+      "province": "Barcelona",
+      "university": "Universidad Politécnica de Catalunya",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de El Baix Llobregat. Esteve Terradas, 8 - Edificio D4"
+    },
+    {
+      "id": "98101860-110c-5643-a40b-7290a2b692e3",
+      "center": "Escuela Técnica Superior de Ingeniería Agronómica, Alimentaria y de Biosistemas",
+      "province": "Madrid",
+      "university": "Universidad Politécnica de Madrid",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Ciudad Universitaria. Av. Puerta de Hierro, nº 2 - 4"
+    },
+    {
+      "id": "33db59bb-127f-5883-a998-081306f660fc",
+      "center": "Escuela Técnica Superior de Ingeniería de Montes, Forestal y del Medio Natural",
+      "province": "Madrid",
+      "university": "Universidad Politécnica de Madrid",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus Ciudad Universitaria. Avenida de Ramiro de Maeztu s/n"
+    },
+    {
+      "id": "c2102e33-5ea9-5efb-924d-d17010bba28c",
+      "center": "Escuela Técnica Superior de Ingenieros de Caminos, Canales y Puertos",
+      "province": "Madrid",
+      "university": "Universidad Politécnica de Madrid",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Ciudad Universitaria. Calle Profesor Aranguren, s/n"
+    },
+    {
+      "id": "fee77358-4a74-5f07-9272-81dfa4d5930f",
+      "center": "Escuela Técnica Superior de Ingenieros en Topografía, Geodesia y Cartografía",
+      "province": "Madrid",
+      "university": "Universidad Politécnica de Madrid",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Vallecas. Camino de la Arboleda, s/n.  Km. 7 de la Carretera de Valenc"
+    },
+    {
+      "id": "84f44601-616a-5a14-bf03-44341513df1f",
+      "center": "Escuela Técnica Superior de Ingenieros Informáticos",
+      "province": "Madrid",
+      "university": "Universidad Politécnica de Madrid",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Montegancedo, s/n"
+    },
+    {
+      "id": "78e860dd-ef5d-5141-bad4-0a3f00b1c488",
+      "center": "Escuela Técnica Superior de Ingenieros Navales",
+      "province": "Madrid",
+      "university": "Universidad Politécnica de Madrid",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Ciudad Universitaria. Avenida Arco de la Victoria, s/n"
+    },
+    {
+      "id": "8c9b9df5-cf53-5a0e-8774-c91c742d491d",
+      "center": "Facultad de Humanidades",
+      "province": "Barcelona",
+      "university": "Universidad Pompeu Fabra",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio Roger de Llúria (Campus de la Ciutadella). C/ Ramón Trías Fargas, 25-27"
+    },
+    {
+      "id": "9d4e4bbf-59ca-5388-985f-8a0f4e54e2a2",
+      "center": "Facultad de Ciencias Económicas y Empresariales",
+      "province": "Navarra",
+      "university": "Universidad Pública de Navarra",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio Departamental de los Madroños. Campus Arrosadía, s/n"
+    },
+    {
+      "id": "64390d50-105e-5ff6-8afd-5a32f058330a",
+      "center": "Facultad de Ciencias Humanas, Sociales y de la Educación",
+      "province": "Navarra",
+      "university": "Universidad Pública de Navarra",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio Departamental de los Magnolios. Campus Arrosadía, s/n"
+    },
+    {
+      "id": "38830e0c-86a7-50ff-bbaf-b3953551aa8e",
+      "center": "Facultad de Ciencias Jurídicas",
+      "province": "Navarra",
+      "university": "Universidad Pública de Navarra",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio Las Encinas, 2ª planta. Campus de Arrosadía"
+    },
+    {
+      "id": "f258cd6d-f849-5930-8224-79a1d197f434",
+      "center": "Facultat de Filosofia La Salle / Facultad de Filosofía La Salle / La Salle Faculty of Philosophy",
+      "province": "Barcelona",
+      "university": "Universidad Ramon Llull",
+      "reason": "no_unique_exact_campus",
+      "address": "Calle San Juan de La Salle nº 42 (Campus La Salle-URL)"
+    },
+    {
+      "id": "ef3e487d-b3ce-545f-83be-20fd2214dcee",
+      "center": "Centro de Estudios Superiores de la Aviación (CESDA)",
+      "province": "Tarragona",
+      "university": "Universidad Rovira I Virgili",
+      "reason": "no_unique_exact_campus",
+      "address": "Carretera de l¿Aeroport s/n. Campus Aeronáutico de Reus"
+    },
+    {
+      "id": "49e2b1ea-6e1e-50c2-b9e2-53bf31b60b63",
+      "center": "Facultad de Humanidades y Ciencias de la Comunicación",
+      "province": "Madrid",
+      "university": "Universidad San Pablo-CEU",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Argüelles. Paseo de Juan XXIII, 6, 8 y 10"
+    },
+    {
+      "id": "279725f8-713b-5206-86d3-77acd46bfded",
+      "center": "Escuela Técnica Superior de Arquitectura",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Campus da Zapateira"
+    },
+    {
+      "id": "20752140-dd86-51c9-a301-8d1440369174",
+      "center": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Campus de Elviña"
+    },
+    {
+      "id": "933d5b37-37d4-58e2-b7f6-3da5922b579c",
+      "center": "Escuela Técnica Superior de Náutica y Máquinas",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_unique_exact_campus",
+      "address": "Paseo de Ronda, 51. Campus de Riazor"
+    },
+    {
+      "id": "4bb8fbb9-7320-5a9d-8a3a-523f7e5384dc",
+      "center": "Escuela Universitaria de Arquitectura Técnica",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Campus da Zapateira"
+    },
+    {
+      "id": "92e16c9b-a95c-5be8-b24c-f47185b55040",
+      "center": "Escuela Universitaria de Enfermería A Coruña",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_unique_exact_campus",
+      "address": "As Xubias, s/n. Campus de Oza"
+    },
+    {
+      "id": "77dbb29e-3a5f-5675-bcbd-1483c5f575a0",
+      "center": "Facultad de Ciencias",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Campus da Zapateira"
+    },
+    {
+      "id": "8abed6b4-5a3f-5bcf-949f-e708f836a389",
+      "center": "Facultad de Ciencias de la Comunicación",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Riazor"
+    },
+    {
+      "id": "145276c9-fe5d-5037-82cb-b3fda2f8a4af",
+      "center": "Facultad de Ciencias de la Educación",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Campus de Elviña"
+    },
+    {
+      "id": "aa0445ed-fa9e-5c0c-ae5c-0f7636776614",
+      "center": "Facultad de Ciencias de la Salud",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Oza"
+    },
+    {
+      "id": "c8201b95-f431-57a0-bdb2-82d8d939e855",
+      "center": "Facultad de Derecho",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Campus de Elviña"
+    },
+    {
+      "id": "dabb0c6a-64ce-59d1-8160-d7937f8147cb",
+      "center": "Facultad de Economía y Empresa",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Elviña s/n"
+    },
+    {
+      "id": "26607b78-31c4-5a01-baed-b5d4cb41904b",
+      "center": "Facultad de Filología",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Campus de Zapateira"
+    },
+    {
+      "id": "c9ba0e89-dfa4-5aca-9284-e38625992db8",
+      "center": "Facultad de Fisioterapia",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "no_unique_exact_campus",
+      "address": "As Xubias, s/n. Campus de Oza"
+    },
+    {
+      "id": "e8dda82b-eedb-56df-b6a3-2d8d229062ca",
+      "center": "Facultad de Informática",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Campus de Elviña"
+    },
+    {
+      "id": "7dfa7fb8-8b00-5418-905c-40cc95f7dd2d",
+      "center": "Facultad de Sociología",
+      "province": "A Coruña",
+      "university": "Universidade de A Coruña",
+      "reason": "registry_detail_mismatch",
+      "address": "Campus de Elviña"
+    },
+    {
+      "id": "633daa7a-aa72-5ac2-9be2-a24336802439",
+      "center": "Facultad de Ciencias Sociales",
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Tarongers. Edificio Departamental Occidental. Avenida dels Tarongers,"
+    },
+    {
+      "id": "43a18a9b-ae7e-55dc-b7ac-bc66ac085c3a",
+      "center": "Facultad de Farmacia y Ciencias de la Alimentación",
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Burjassot. Avenida Vicent Andrés Estellés, s/n"
+    },
+    {
+      "id": "65beb619-68f2-5199-8e64-39fdd8e774fe",
+      "center": "Facultat de Fisioteràpia",
+      "province": "Valencia/València",
+      "university": "Universitat de València (Estudi General)",
+      "reason": "no_unique_exact_campus",
+      "address": "Campus de Blasco Ibáñez. Calle Gascó Oliag, 5"
+    },
+    {
+      "id": "7fe81da4-07b8-50c2-ba48-1d5624bb2652",
+      "center": "Escuela Técnica Superior de Ingeniería Aeroespacial y Diseño Industrial",
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio 7B - Campus de Camino de Vera, s/n"
+    },
+    {
+      "id": "d5c33684-86a4-59e1-a759-b79b60de24a7",
+      "center": "Escuela Técnica Superior de Ingeniería de Caminos, Canales y Puertos",
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio 4H - Campus de Camino de Vera, s/n"
+    },
+    {
+      "id": "802c381a-ca4e-5c4e-998b-6efc673e77fe",
+      "center": "Escuela Técnica Superior de Ingeniería Industrial",
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio 5F - Campus de Camino de Vera, s/n"
+    },
+    {
+      "id": "b92d8f47-de42-5698-8f85-02b594bf7642",
+      "center": "Facultad de Administración y Dirección de Empresas",
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio 8H - Campus de Camino de Vera, s/n"
+    },
+    {
+      "id": "80cc9c6d-d8c3-560d-b5c8-7b20077fc79e",
+      "center": "Facultad de Bellas Artes San Carlos",
+      "province": "Valencia/València",
+      "university": "Universitat Politècnica de València",
+      "reason": "no_unique_exact_campus",
+      "address": "Edificio 3L - Campus de Camino de Vera, s/n"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-05T13:29:44.416Z"
+}

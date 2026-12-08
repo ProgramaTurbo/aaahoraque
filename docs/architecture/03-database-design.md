@@ -1,5 +1,26 @@
 # AAAhoraQue — Diseño de base de datos
 
+## Ubicaciones documentadas de centros de Carreras
+
+La migración `0011_degree-center-locations` añade `degree_center_locations`,
+con una fila por `academic_centers.id` (PK/FK). No duplica universidades,
+centros ni ofertas y no modifica las tablas de estudiantes o indicadores.
+Incluye latitud/longitud WGS84, precisión `faculty|campus`, nombre, dirección,
+municipio, fuente, identificador del registro de origen, método de verificación
+(`official_dataset|manual_review`) y fechas de extracción/verificación.
+
+Las restricciones SQL exigen coordenadas válidas, procedencia HTTP(S) y valores
+de precisión/verificación admitidos. Una fila representa una ubicación enlazada
+y documentada; la ausencia de fila significa pendiente de verificar, nunca
+latitud/longitud cero. Un centro de varias sedes sin distinción suficiente en
+la oferta no recibe una posición escogida al azar. Si se necesita seleccionar
+entre esas sedes, habrá que modelar expresamente la relación oferta–sede.
+
+La importación es administrativa e idempotente por UUID de centro, con revisión
+previa, carga transaccional e informe de pendientes. Los puntos manuales no
+son reemplazados por la carga general. La aplicación consulta esta tabla y no
+realiza geocodificación aproximada durante la navegación.
+
 Estado: diseño relacional inicial, pendiente de implementación.
 Responsabilidad: arquitectura común del equipo A³.
 
@@ -407,5 +428,56 @@ Antes de implementar el esquema deberán confirmarse:
 - Política de persistencia y privacidad de las evaluaciones.
 - Convenciones definitivas de los contratos API.
 
+## Ampliación implementada: KPI de Carreras
+
+Las migraciones `0007_degree-academic-kpis` y
+`0008_degree-kpi-value-integrity` incorporan ejecuciones, cohortes, matrículas
+anuales, seguimiento laboral, snapshots y selección de ejecución publicada.
+Se reutilizan `degree_offerings`, `study_plans` y `synthetic_students`,
+conservando los estudiantes y resultados sintéticos anteriores.
+Las fuentes oficiales y sintéticas se mantienen separadas.
+
+Detalle de entidades, integridad y metodología:
+[KPI académicos y laborales](../decisions/degrees-academic-kpis.md).
+
 Este documento es el diseño inicial, no una declaración
 de funcionalidades ya implementadas.
+
+## Respuestas de orientación de Carreras
+
+`0010_degree-orientation-profile` añade `degree_orientation_profiles`, con una
+fila por `auth_users.id`, JSON de respuestas versionado y fecha de actualización.
+Conserva las respuestas del formulario, el paso, estado borrador/completado,
+versión del cálculo y marca de perfil aleatorio. No añade campos al perfil común
+ni modifica matrículas, indicadores o comparativas guardadas. Se actualiza solo
+cuando el estudiante pulsa «Guardar respuestas en mi perfil»; no convierte el
+borrador de la pestaña en un guardado automático en la cuenta. Las respuestas
+desconocidas, no respondidas y negativas mantienen sus diferencias.
+
+## Costes de vida provinciales de Carreras
+
+`0012_degree-province-living-costs` añade `degree_province_living_costs`, con
+presupuestos mensuales por estudiante y provincia, año, escenario y versión.
+Desglosa alojamiento, alimentación, suministros/internet, transporte, gastos
+personales/ocio e imprevistos; el total es una columna generada. Estas filas están
+restringidas a datos sintéticos, EUR y territorio ES, con importes no negativos.
+La carga inicial contiene 52 territorios para 2026 y es idempotente. La interfaz
+consulta `/api/degrees/living-costs` para comparar el presupuesto mensual con el
+coste de vida mensual y mostrar su desglose en un donut. No altera el motor.
+Detalle: [costes provinciales simulados](../decisions/degrees-province-living-costs.md).
+
+## Comparativas privadas de Carreras
+
+La migración `0009_degree-saved-comparisons` añade únicamente
+`degree_saved_comparisons`: UUID, propietario (`auth_users`, borrado en cascada),
+nombre, huella de idempotencia, snapshot JSON versionado y fecha de creación.
+No modifica estudiantes, ofertas, publicaciones ni KPI existentes. La huella
+es única por usuario; otro usuario puede guardar la misma comparativa de forma
+independiente. El snapshot conserva metadatos de catálogo, provincia, orden de
+las titulaciones/colores, centros seleccionados, fuente, cohorte, KPI publicados
+y abandono histórico de las ofertas elegidas. Lectura y guardado se autorizan
+por sesión; nunca se acepta un propietario enviado por el cliente.
+
+## Tiempos de viaje entre capitales — Carreras
+
+Ampliación específica mediante `degree_province_capitals`, `degree_travel_models` y `degree_capital_travel_times` (migración `0013`). Conserva capitales y procedencia geográfica separadas de los tiempos sintéticos versionados de coche, tren y avión. Las duraciones no modeladas son `NULL` con motivo explícito. La matriz de movilidad las consulta mediante `/api/degrees/capital-travel`, sin incorporarlas al motor o ranking. No modifica catálogo, perfiles o alumnos. Véase [decisión y fórmulas](../decisions/degrees-capital-travel-times.md).

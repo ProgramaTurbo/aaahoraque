@@ -49,6 +49,7 @@ class OrientationProfile(BaseModel):
     allowed_provinces: list[str] = Field(default_factory=list, max_length=60)
     mobility: Literal["unknown", "anywhere", "prefer_province", "require_province", "prefer_region", "require_region"] = "unknown"
     budget: float | None = Field(default=None, ge=0, le=1000000, allow_inf_nan=False)
+    budget_period: Literal["monthly", "annual"] = "annual"  # Legacy callers omitted the unit; web now sends monthly.
     budget_strict: bool = False
     institution: Literal["unknown", "public", "private", "either"] = "unknown"
     modality: Literal["unknown", "on_site", "online", "hybrid"] = "unknown"

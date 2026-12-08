@@ -1,0 +1,6 @@
+// Carreras uses the same surfaces and control geometry as Mi perfil.
+export const degreePanel = "rounded-2xl border border-border bg-bg-card p-5 sm:p-6";
+export const degreeInset = "rounded-xl border border-border bg-bg-card p-4 sm:p-5";
+export const degreeField = "mt-2 block min-h-11 w-full rounded-lg border border-control-border bg-bg-card px-4 py-3 text-fg transition-colors focus:border-degree focus:outline-2 focus:outline-offset-2 focus:outline-degree disabled:cursor-not-allowed disabled:opacity-50";
+export const degreeButton = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-control-border bg-bg-card px-4 py-2.5 text-sm font-semibold text-fg transition-colors hover:border-degree hover:bg-bg-card-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-degree disabled:cursor-not-allowed disabled:opacity-50";
+export const degreePrimaryButton = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-transparent bg-degree-fill px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-degree-fill-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-degree disabled:cursor-not-allowed disabled:opacity-50";

@@ -3,6 +3,9 @@ import { redirect } from "next/navigation";
 import { ProfileForm } from "@/features/account/profile-form";
 import { RemoveCurrentPlan } from "@/features/account/remove-current-plan";
 import { Favorites } from "@/features/panel/favorites";
+import { SavedCareerComparisons } from "@/features/degrees/saved-comparisons-panel";
+import { OrientationProfilePanel } from "@/features/degrees/orientation-profile-panel";
+import { CareerPreferencesPanel } from "@/features/degrees/career-preferences-panel";
 import { getFavorites } from "@/lib/account/favorites";
 import { getOfficialPlanContext, getSavedPlanProgress, getPlansWithSavedProgress, getStudentProfile, subjectsPlanPath } from "@/lib/account/profile";
 import { getAccountUser } from "@/lib/account/session";
@@ -37,9 +40,9 @@ export default async function PanelPage() {
   </header>;
   if (area !== "subjects") return <div className="mx-auto max-w-7xl space-y-6 px-5 py-8 md:px-9 md:py-12">
     {profileHeader}
-    <section className={card} aria-label={area === "degree" ? "Carreras" : "Erasmus"}>
+    {area === "degree" ? <><CareerPreferencesPanel userId={user.id} /><OrientationProfilePanel userId={user.id} /><SavedCareerComparisons userId={user.id} preview /></> : <section className={card} aria-label="Erasmus">
       <h2 className="text-xl font-semibold">Próximamente</h2>
-    </section>
+    </section>}
   </div>;
 
   const [savedPlans, lastDecision, favorites] = await Promise.all([

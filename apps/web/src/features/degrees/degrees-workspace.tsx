@@ -1,17 +1,17 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { degreePanel, degreeField, degreeButton } from "./styles";
 import type { DegreeSummary as CatalogOffering } from "./types";
 import { OfferingPlans } from "./offering-plans";
 import { DegreeLocationMap } from "./degree-location-map";
 import { InterestMap } from "./interest-map";
-import { OfferingRadar } from "./offering-radar";
+import { OrientationFitExplanation } from "./orientation-fit-explanation";
 import { OfferingCard } from "./offering-card";
-import { SelectedOfferingsChart } from "./result-charts";
 import { areas, type OrientationProfile } from "./orientation-profile";
 
-const panel = "border border-[var(--color-border)] bg-[var(--color-bg-card)] p-5";
-const input = "mt-2 w-full border border-[var(--color-border-light)] bg-[var(--color-bg-card)] p-3";
+const panel = degreePanel;
+const input = degreeField;
 const labels: Record<string, string> = { on_site: "Presencial", online: "Online", hybrid: "Híbrida" };
 const modality = (o: CatalogOffering) => o.modality ? labels[o.modality] ?? o.modality : "Sin información";
 const rows: [string, (o: CatalogOffering) => string][] = [
@@ -35,7 +35,6 @@ function ExpandableOfferingPlans({ id }: { id: string }) {
 }
 
 export function DegreesWorkspace({ profile }: { profile?: OrientationProfile }) {
-  const [inspectedId, setInspectedId] = useState<string>();
   const [activeArea, setActiveArea] = useState<string>();
   const areaLabel = areas.find(([key]) => key === activeArea)?.[1];
   const [query, setQuery] = useState("");
@@ -92,13 +91,13 @@ export function DegreesWorkspace({ profile }: { profile?: OrientationProfile }) 
       <aside className={panel}>
         <h2 className="font-semibold">Información disponible</h2>
         <p className="mt-2 text-sm text-[var(--color-fg-dim)]">El catálogo puede incluir datos sintéticos de desarrollo. Esta vista no verifica su procedencia. Los costes y las condiciones de admisión están pendientes de verificar. La ubicación se basa en la provincia del centro, no en distancias al domicilio.</p>
+      {profile && <div className="mt-5 border-t border-border pt-5 [&>p]:mt-2 [&>p]:text-sm [&>p]:text-[var(--color-fg-dim)]">
+        <h2 className="font-semibold">Cómo leer tus resultados</h2>
+        <p>La puntuación orientativa combina únicamente los criterios respondidos y calculables, con tus prioridades. No representa una probabilidad de éxito ni una garantía de acceso. La relación con los intereses se estima provisionalmente por el nombre de la titulación.</p>
+        <p>Cada área recomienda hasta tres titulaciones, ordenadas por la puntuación de su mejor oferta. El perfil ampliado conserva por separado las comparaciones A/B, subintereses, actividades, autoevaluaciones y motivaciones. El ranking utiliza el interés declarado de cada área.</p>
+        {result?.key === requestKey && <p>{result.total} ofertas tras aplicar filtros. {result.excluded} descartadas por restricciones expresas. Las restantes tienen verificaciones pendientes.</p>}
+      </div>}
       </aside>
-      {profile && <aside className={panel}>
-        <h2 className="text-xl font-semibold">Cómo leer tus resultados</h2>
-        <p className="mt-3">La puntuación orientativa combina únicamente los criterios respondidos y calculables, con tus prioridades. No representa una probabilidad de éxito ni una garantía de acceso. La relación con los intereses se estima provisionalmente por el nombre de la titulación.</p>
-        <p className="mt-3">Cada área recomienda hasta tres titulaciones, ordenadas por la puntuación de su mejor oferta. El perfil ampliado conserva por separado las comparaciones A/B, subintereses, actividades, autoevaluaciones y motivaciones. El ranking utiliza el interés declarado de cada área.</p>
-        {result?.key === requestKey && <p className="mt-3">{result.total} ofertas tras aplicar filtros. {result.excluded} descartadas por restricciones expresas. Las restantes tienen verificaciones pendientes.</p>}
-      </aside>}
       <section aria-labelledby="explore-heading" className="space-y-5">
         <h2 id="explore-heading" className="text-2xl font-semibold">{profile ? "Opciones según tu perfil" : "1. Explora las ofertas"}</h2>
         {!profile && <>
@@ -113,11 +112,11 @@ export function DegreesWorkspace({ profile }: { profile?: OrientationProfile }) 
         <p className="text-sm text-[var(--color-fg-dim)]">La selección se conserva al filtrar y se borra al salir de esta página. Al alcanzar tres alternativas, quita una para añadir otra.</p>
         {!loading && error !== requestKey && !filtered.length && <p>No hay ofertas con estos filtros. Prueba otra búsqueda o universidad.</p>}
         </>}
-        {profile && <InterestMap profile={profile} activeArea={activeArea} onSelectArea={(area) => { if (area !== activeArea) { setActiveArea(area); setSelected([]); setInspectedId(undefined); } }} />}
+        {profile && <InterestMap profile={profile} activeArea={activeArea} onSelectArea={(area) => { if (area !== activeArea) { setActiveArea(area); setSelected([]); } }} />}
         {profile && <p role="status">{areaLabel ? `${areaLabel} · ${filtered.length} titulaciones recomendadas` : "Pulsa un círculo para ver las titulaciones recomendadas de esa área."}</p>}
         {profile && areaLabel && !loading && error !== requestKey && filtered.length === 0 && <p>No hay titulaciones con una oferta puntuable en esta área.</p>}
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-          {filtered.map((o) => <OfferingCard key={o.id} offering={o} onInspect={profile ? () => setInspectedId(o.id) : undefined} inspected={inspectedId === o.id} degreeOfferingCount={profile ? result?.offeringsByDegree?.[o.degree.id]?.length ?? 0 : undefined} selected={!profile && ids.includes(o.id)} disabled={!ids.includes(o.id) && ids.length >= 3} modalityLabel={modality(o)} onToggle={() => toggle(o.id)}>
+          {filtered.map((o) => <OfferingCard key={o.id} offering={o} degreeOfferingCount={profile ? result?.offeringsByDegree?.[o.degree.id]?.length ?? 0 : undefined} selected={!profile && ids.includes(o.id)} disabled={!ids.includes(o.id) && ids.length >= 3} modalityLabel={modality(o)} onToggle={() => toggle(o.id)}>
             {o.evaluation && <div className="mb-5 space-y-3 text-sm">
               <p className="text-xs">Evaluación de la mejor oferta</p>
               <p className="font-semibold text-[var(--color-degree-bright)]">{o.evaluation.score === null ? "Sin puntuación comparable" : `Afinidad orientativa: ${o.evaluation.score}/100`}</p>
@@ -126,34 +125,30 @@ export function DegreesWorkspace({ profile }: { profile?: OrientationProfile }) 
                 <dt>{({ interests: "Intereses (estimación)", location: "Ubicación", modality: "Modalidad" } as Record<string, string>)[key] ?? key}: {value}/100</dt>
                 <dd><meter min={0} max={100} value={value} aria-label={`Valoración de ${key}`} className="w-full" /></dd>
               </div>)}</dl>
-              <p>Criterios calculados: {o.evaluation.coverage.evaluated}/{o.evaluation.coverage.requested}. Verificación pendiente.</p>
-              {o.evaluation.reasons.length > 0 && <ul className="list-disc pl-5">{o.evaluation.reasons.map((reason) => <li key={reason}>{reason}</li>)}</ul>}
-              <details><summary className="cursor-pointer underline">Qué falta comprobar</summary><ul className="mt-2 list-disc pl-5">{o.evaluation.pending.map((reason) => <li key={reason}>{reason}</li>)}</ul></details>
             </div>}
           </OfferingCard>)}
         </div>
-        {profile && filtered.filter(({ id }) => id === inspectedId).map((offering) => <div id="offering-radar" key={offering.id}>
-          <OfferingRadar offering={offering} activeCriteria={result?.activeCriteria} />
-        </div>)}
+        {profile && filtered.length > 0 && <OrientationFitExplanation offerings={filtered} activeCriteria={result?.activeCriteria} />}
         {loading && <p role="status">Buscando ofertas…</p>}
         {error === requestKey && <p role="alert">{errorMessage} <button type="button" className="underline" onClick={() => setAttempt((n) => n + 1)}>Reintentar</button></p>}
         {!profile && <nav aria-label="Páginas de ofertas" className="flex items-center gap-5">
-          <button type="button" disabled={page === 1 || loading} onClick={() => setPage((n) => n - 1)} className="underline disabled:opacity-40">Anterior</button>
+          <button type="button" disabled={page === 1 || loading} onClick={() => setPage((n) => n - 1)} className={degreeButton}>Anterior</button>
           <span>Página {page}</span>
-          <button type="button" disabled={loading || result?.key !== requestKey || !result?.hasMore} onClick={() => setPage((n) => n + 1)} className="underline disabled:opacity-40">Siguiente</button>
+          <button type="button" disabled={loading || result?.key !== requestKey || !result?.hasMore} onClick={() => setPage((n) => n + 1)} className={degreeButton}>Siguiente</button>
         </nav>}
       </section>
       {profile && activeArea && filtered.length > 0 && <DegreeLocationMap
         key={activeArea}
+        profile={profile}
+        degrees={filtered.map(({ degree }) => degree)}
         originProvince={profile.origin_province}
         mobility={profile.mobility}
         allowedProvinces={profile.allowed_provinces}
         offerings={filtered.flatMap(({ degree }) => result?.offeringsByDegree?.[degree.id] ?? [])}
       />}
-      {(!profile || filtered.length > 0) && <section aria-labelledby="compare-heading" className="space-y-5">
+      {!profile && <section aria-labelledby="compare-heading" className="space-y-5">
         <h2 id="compare-heading" className="text-2xl font-semibold">2. Compara tus alternativas</h2>
-        {selected.length < 2 && <p>{profile ? "Añade hasta tres ofertas desde las tarjetas de la provincia para comparar grados, universidades y centros." : "Selecciona al menos dos ofertas para explorar sus diferencias."}</p>}
-        {profile && <SelectedOfferingsChart offerings={selected} activeCriteria={result?.activeCriteria} />}
+        {selected.length < 2 && <p>Selecciona al menos dos ofertas para explorar sus diferencias.</p>}
         {selected.length > 0 && <div className="overflow-x-auto">
           <table className="w-full border-collapse text-left text-sm">
             <caption className="pb-4 text-left text-[var(--color-fg-dim)]">Características de las ofertas seleccionadas.</caption>

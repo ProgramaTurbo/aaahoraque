@@ -1,0 +1,5 @@
+{
+  "sourceUrl": "https://www.geo.euskadi.eus/geoeuskadi/rest/services/DGSGIS/WMS_DGSGIS/MapServer/73/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+  "retrievedAt": "2026-12-05T13:27:54.694Z",
+  "sha256": "84ccb4934438178921b053ec3fdcf03a2e57856ee4487e92f5ee1505484af856"
+}

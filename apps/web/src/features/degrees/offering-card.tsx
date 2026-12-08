@@ -15,7 +15,7 @@ export function OfferingCard({ offering, degreeOfferingCount, selected, disabled
 }) {
   return <article onClick={onInspect ? (event) => {
     if (!(event.target as HTMLElement).closest("button, summary, a, input, select")) onInspect();
-  } : undefined} className={`info-card info-card-degree flex min-w-0 flex-col gap-5 p-7${onInspect ? " cursor-pointer hover:ring-1 hover:ring-[var(--color-degree)]" : ""}${inspected ? " ring-2 ring-[var(--color-degree)]" : ""}${selected ? " ring-1 ring-[var(--color-degree)]" : ""}`}>
+  } : undefined} className={`info-card info-card-degree rounded-2xl flex min-w-0 flex-col gap-5 p-7${onInspect ? " cursor-pointer hover:ring-1 hover:ring-[var(--color-degree)]" : ""}${inspected ? " ring-2 ring-[var(--color-degree)]" : ""}${selected ? " ring-1 ring-[var(--color-degree)]" : ""}`}>
     <div className="flex flex-wrap gap-2 font-mono text-xs text-[var(--color-degree)]">
       {offering.degree.academicLevel && <span>{offering.degree.academicLevel}</span>}
       {degreeOfferingCount === undefined && offering.modality && <span>· {modalityLabel}</span>}
