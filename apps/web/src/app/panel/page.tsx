@@ -1,3 +1,4 @@
+import MiErasmusPanel from "../erasmus/MiErasmusPanel";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { ProfileForm } from "@/features/account/profile-form";
@@ -40,9 +41,7 @@ export default async function PanelPage() {
   </header>;
   if (area !== "subjects") return <div className="mx-auto max-w-7xl space-y-6 px-5 py-8 md:px-9 md:py-12">
     {profileHeader}
-    {area === "degree" ? <><CareerPreferencesPanel userId={user.id} /><OrientationProfilePanel userId={user.id} /><SavedCareerComparisons userId={user.id} preview /></> : <section className={card} aria-label="Erasmus">
-      <h2 className="text-xl font-semibold">Próximamente</h2>
-    </section>}
+    {area === "degree" ? <><CareerPreferencesPanel userId={user.id} /><OrientationProfilePanel userId={user.id} /><SavedCareerComparisons userId={user.id} preview /></> : <MiErasmusPanel />}
   </div>;
 
   const [savedPlans, lastDecision, favorites] = await Promise.all([

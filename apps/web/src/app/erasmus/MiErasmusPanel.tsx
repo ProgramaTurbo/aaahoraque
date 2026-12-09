@@ -148,7 +148,7 @@ function EditorPreferencias({ guardadas, guardando, onGuardar, onCancelar }: {
 }
 
 /** Se puede montar dentro del perfil común o en /erasmus/perfil. */
-export default function MiErasmusPanel() {
+export default function MiErasmusPanel({ independiente = false }: { independiente?: boolean } = {}) {
   const [perfil, setPerfil] = useState<PerfilErasmus | null>(null);
   const [estado, setEstado] = useState<"cargando" | "invitado" | "listo" | "error">("cargando");
   const [error, setError] = useState("");
@@ -176,6 +176,10 @@ export default function MiErasmusPanel() {
     catch (e) { setError(e instanceof Error ? e.message : "No se pudo actualizar Mi Erasmus."); return false; }
     finally { setGuardando(false); }
   }
+  useEffect(() => {
+    if (independiente && estado === "invitado") window.location.replace("/erasmus");
+  }, [independiente, estado]);
+
   const f = perfil?.preferencias;
   const comparacion = perfil?.ultimaComparacion;
   const datosAcademicos: [string, string | undefined][] = [
@@ -186,27 +190,23 @@ export default function MiErasmusPanel() {
     ["Clima", f ? etiqueta(f.clima) : undefined], ["Ocio y cultura", f ? etiqueta(f.ocioCultura) : undefined], ["Vida Erasmus", f ? etiqueta(f.vidaErasmus) : undefined],
     ...camposPrioridad.map((p): [string, string | undefined] => [p.nombre, f ? prioridad(f[p.clave]) : undefined]),
   ];
-  const mostrarCampos = (datos: [string, string | undefined][]) => <dl className="grid gap-3 sm:grid-cols-2">{datos.map(([nombre, valor]) => <div key={nombre} className="min-w-0 rounded-lg border border-zinc-700/70 p-3"><dt className="text-xs text-zinc-400">{nombre}</dt><dd className={`mt-1 break-words text-sm ${valor ? "font-medium" : "text-zinc-500"}`}>{valor || "Sin configurar"}</dd></div>)}</dl>;
+  const mostrarCampos = (datos: [string, string | undefined][]) => <dl className="grid gap-3 sm:grid-cols-2">{datos.map(([nombre, valor]) => <div key={nombre} className="min-w-0 rounded-lg border border-zinc-700/70 p-3"><dt className="text-xs text-zinc-400">{nombre}</dt><dd className={`mt-1 break-words text-sm ${valor ? "font-medium" : "text-zinc-500"}`}>{valor || "Aún no hay datos"}</dd></div>)}</dl>;
 
-  return <section id="mi-erasmus" className="col-span-full scroll-mt-24 space-y-5 rounded-2xl border border-zinc-700 p-5 sm:p-6" aria-labelledby="mi-erasmus-titulo">
+  // No mostrar ningun acceso, titulo ni tarjeta de perfil a visitantes.
+  if (estado === "invitado" || estado === "cargando") return null;
+
+  return <section id="mi-erasmus" className={`col-span-full scroll-mt-24 space-y-5 rounded-2xl border border-zinc-700 p-5 sm:p-6${independiente ? " mx-auto my-10 max-w-5xl" : ""}`} aria-labelledby="mi-erasmus-titulo">
     <header className="space-y-2">
       <div className="flex flex-wrap items-center justify-between gap-2"><h2 id="mi-erasmus-titulo" className="text-2xl font-semibold tracking-tight">Mi Erasmus</h2><Link href="/erasmus" className="text-sm font-semibold text-sky-400 hover:underline">Explorar destinos Erasmus →</Link></div>
       <p className="text-sm text-zinc-400">Tus datos, preferencias, comparaciones y universidades favoritas, en un mismo lugar.</p>
     </header>
-    {estado === "cargando" && <p role="status" className="text-sm text-zinc-400">Cargando Mi Erasmus…</p>}
-    {estado === "invitado" && <div className={tarjeta}>
-      <h3 className="text-lg font-semibold">Disponible solo para usuarios registrados</h3>
-      <p className="text-sm text-zinc-400">Crea una cuenta o inicia sesión para guardar y editar tus datos académicos y preferencias, recuperar tu última comparación y consultar tus universidades favoritas.</p>
-      <div className="grid gap-3 sm:grid-cols-3">{["Datos y preferencias", "Última comparación", "Universidades favoritas"].map(n => <div key={n} className="rounded-lg border border-zinc-700 p-3 text-sm font-medium text-zinc-400">{n}</div>)}</div>
-      <div className="flex flex-wrap gap-3"><Link className={principal} href="/registro">Crear cuenta</Link><Link className={boton} href="/login">Iniciar sesión</Link></div>
-    </div>}
     {error && <div role="alert" className="flex flex-wrap items-center gap-3 rounded-xl border border-amber-700 p-3 text-sm text-amber-400">{error}{estado === "error" && <button className={boton} type="button" onClick={() => setIntento(n => n + 1)}>Reintentar</button>}</div>}
     {mensaje && <p role="status" className="text-sm text-emerald-400">{mensaje}</p>}
     {estado === "listo" && perfil && <>
       <div className={tarjeta}>
         <div className="flex flex-wrap items-center justify-between gap-3"><h3 className="text-lg font-semibold">Mis datos y preferencias</h3>{!editando && <button className={principal} type="button" disabled={guardando} onClick={() => { setEditando(true); setError(""); setMensaje(""); }}>{f ? "Editar mis preferencias" : "Configurar mis preferencias"}</button>}</div>
         {editando ? <EditorPreferencias guardadas={f ?? null} guardando={guardando} onCancelar={() => { setEditando(false); setError(""); }} onGuardar={async filtros => { if (await cambiar({ accion: "preferencias", filtros }, "Preferencias guardadas. Se recuperarán automáticamente en Erasmus.")) setEditando(false); }} /> : <>
-          {!f && <p className="text-sm text-zinc-400">Todavía no tienes preferencias guardadas. Completa estos datos para personalizar tu búsqueda.</p>}
+          {!f && <p className="text-sm text-zinc-400">Aún no hay datos guardados. Completa tus datos académicos y preferencias cuando quieras.</p>}
           <h4 className="text-sm font-semibold">Datos académicos</h4>{mostrarCampos(datosAcademicos)}
           <h4 className="border-t border-zinc-700 pt-4 text-sm font-semibold">Preferencias Erasmus</h4>{mostrarCampos(datosPreferencias)}
           {f && <div className="flex flex-wrap items-center gap-3"><Link href="/erasmus" className={boton}>Usar mis preferencias</Link><button type="button" className={boton} disabled={guardando} onClick={() => { if (window.confirm("¿Eliminar tus preferencias guardadas? No se eliminarán tus favoritos ni tu comparación.")) void cambiar({ accion: "borrarPreferencias" }, "Preferencias eliminadas."); }}>Eliminar preferencias</button></div>}
@@ -220,13 +220,13 @@ export default function MiErasmusPanel() {
           <p className="text-xs text-zinc-400">Copia de tu última comparación guardada. Los indicadores pueden incluir datos simulados y no se actualizan automáticamente.</p>
           <div className="flex flex-wrap gap-3"><Link href="/erasmus?restaurar=comparacion" className={principal}>Abrir comparación completa</Link><button type="button" disabled={guardando || editando} className={boton} onClick={() => { if (window.confirm("¿Eliminar la comparación guardada?")) void cambiar({ accion: "borrarComparacion" }, "Comparación eliminada."); }}>Eliminar comparación</button></div>
         </> : <>
-          <div className="grid gap-3 sm:grid-cols-3">{[1,2,3].map(n => <div key={n} className="space-y-1 rounded-xl border border-dashed border-zinc-700 p-4"><p className="text-sm font-medium text-zinc-400">Destino Erasmus</p><p className="text-xs text-zinc-500">Universidad, ciudad y coste mensual</p><p className="text-xs text-zinc-500">Sin información guardada</p></div>)}</div>
+          <div className="grid gap-3 sm:grid-cols-3">{[1,2,3].map(n => <div key={n} className="space-y-1 rounded-xl border border-dashed border-zinc-700 p-4"><p className="text-sm font-medium text-zinc-400">Destino Erasmus</p><p className="text-xs text-zinc-500">Universidad, ciudad y coste mensual</p><p className="text-xs text-zinc-500">Aún no hay datos</p></div>)}</div>
           <p className="text-sm text-zinc-400">Aquí aparecerán las alternativas de la última comparación que decidas guardar.</p><Link href="/erasmus" className={boton}>Generar mis alternativas</Link>
         </>}
       </div>
       <div className={tarjeta}>
         <h3 className="text-lg font-semibold">Mis universidades favoritas <span className="ml-1 text-sm font-normal text-zinc-400">({perfil.favoritos.length})</span></h3>
-        {perfil.favoritos.length ? <div className="divide-y divide-zinc-700">{perfil.favoritos.map(d => <article key={claveFavorito(d)} className="flex flex-wrap items-center justify-between gap-3 py-3"><div className="min-w-0 flex-1"><h4 className="break-words font-medium"><span className="text-amber-400">★</span> {d.universidad}</h4><p className="mt-1 text-sm text-zinc-400">{d.ciudad ? `${d.ciudad} · ` : ""}{d.pais}</p></div><button type="button" className={boton} disabled={guardando || editando} onClick={() => void cambiar({ accion: "favorito", destino: d, guardar: false }, "Destino retirado de favoritos.")}>Quitar favorito</button></article>)}</div> : <div className="rounded-xl border border-dashed border-zinc-700 p-4 text-sm text-zinc-400"><p><span className="mr-2 text-xl text-amber-400">☆</span>No tienes favoritos guardados.</p><p className="mt-1 text-xs">Cuando marques una universidad con una estrella, podrás consultarla aquí.</p></div>}
+        {perfil.favoritos.length ? <div className="divide-y divide-zinc-700">{perfil.favoritos.map(d => <article key={claveFavorito(d)} className="flex flex-wrap items-center justify-between gap-3 py-3"><div className="min-w-0 flex-1"><h4 className="break-words font-medium"><span className="text-amber-400">★</span> {d.universidad}</h4><p className="mt-1 text-sm text-zinc-400">{d.ciudad ? `${d.ciudad} · ` : ""}{d.pais}</p></div><button type="button" className={boton} disabled={guardando || editando} onClick={() => void cambiar({ accion: "favorito", destino: d, guardar: false }, "Destino retirado de favoritos.")}>Quitar favorito</button></article>)}</div> : <div className="rounded-xl border border-dashed border-zinc-700 p-4 text-sm text-zinc-400"><p><span className="mr-2 text-xl text-amber-400">☆</span>Aún no hay favoritos guardados.</p><p className="mt-1 text-xs">Cuando marques una universidad con una estrella, podrás consultarla aquí.</p></div>}
         <Link href="/erasmus" className={boton}>Explorar destinos</Link>
       </div>
       <p className="text-xs text-zinc-500">El perfil recoge tus preferencias personales; no constituye una solicitud oficial de movilidad.</p>

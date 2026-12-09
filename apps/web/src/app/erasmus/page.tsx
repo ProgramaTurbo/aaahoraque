@@ -348,14 +348,13 @@ export default function ErasmusPage() {
           Compara alternativas Erasmus según tus requisitos y
           preferencias. La decisión final siempre será tuya.
         </p>
-        <div className="flex flex-wrap items-center gap-3 pt-2">
-          <Link href="/erasmus/perfil" className="rounded-xl border border-sky-500/60 px-4 py-2 text-sm font-semibold text-sky-400 hover:bg-sky-500/10">☆ Mi Erasmus{!perfil && !cargandoPerfil ? " · Solo usuarios registrados" : ""}</Link>
-          {perfil?.ultimaComparacion && <Link href="/erasmus/perfil" className="text-sm text-zinc-400 underline underline-offset-4">Recuperar mi última comparación</Link>}
-        </div>
+        {perfil && <div className="flex flex-wrap items-center gap-3 pt-2">
+          {perfil.ultimaComparacion && <Link href="/panel" className="text-sm text-zinc-400 underline underline-offset-4">Recuperar mi última comparación</Link>}
+        </div>}
       </header>
 
       <section onChangeCapture={() => { formularioTocado.current = true; }} className="space-y-6 rounded-2xl border border-zinc-700 p-6">
-        {cargandoPerfil && <p role="status" className="text-sm text-zinc-400">Cargando tus preferencias guardadas...</p>}
+        {cargandoPerfil && <p role="status" className="text-sm text-zinc-400">Cargando formulario...</p>}
         <fieldset disabled={cargandoPerfil} className="min-w-0 space-y-6 border-0 p-0">
         <div>
           <h2 className="text-2xl font-semibold">
@@ -634,7 +633,7 @@ export default function ErasmusPage() {
             <>
               {(perfil || resultado.accesoCompleto) && <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
                 <p className="text-zinc-400">Pulsa la estrella de cada universidad para guardarla en tus favoritos.</p>
-                <Link href="/erasmus/perfil" className="font-semibold text-amber-400 hover:underline">Ver mis favoritos{perfil ? ` (${perfil.favoritos.length})` : ""}</Link>
+                <Link href="/panel" className="font-semibold text-amber-400 hover:underline">Ver mis favoritos{perfil ? ` (${perfil.favoritos.length})` : ""}</Link>
               </div>}
               {mensajePerfil && <p role="status" className="text-sm text-emerald-400">{mensajePerfil}</p>}
               {errorPerfil && <p role="alert" className="text-sm text-amber-400">{errorPerfil}</p>}
@@ -664,7 +663,7 @@ export default function ErasmusPage() {
                             <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill={favorito ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg>
                             {favorito ? "Favorito guardado" : "Guardar favorito"}
                           </button>
-                        ) : <Link href="/login" className="inline-flex items-center gap-1 rounded-lg border border-zinc-600 px-3 py-2 text-xs text-zinc-400 hover:text-amber-400" title="Inicia sesión para guardar destinos"><span aria-hidden="true" className="text-lg">☆</span> Inicia sesión para guardar</Link>}
+                        ) : null}
                       </div>
                       <p className="mt-2 text-sm text-zinc-500">
                         {destino.ciudad ? `${destino.ciudad} · ` : ""}{destino.pais}
@@ -712,18 +711,6 @@ export default function ErasmusPage() {
               {destinosCompletos && <PlazasErasmus destinos={destinosCompletos} />}
               <MapaEuropaErasmus destinos={destinos} />
 
-              {perfil && resultado.accesoCompleto && filtrosResultado && <div className="space-y-3 rounded-xl border border-zinc-700 p-5">
-                <h3 className="font-semibold">Guarda tu comparación Erasmus</h3>
-                <p className="text-sm text-zinc-400">Conserva las alternativas y sus datos en tu perfil. Se guardarán los criterios usados en esta búsqueda; no los cambios del formulario que aún no hayas aplicado.</p>
-                {fechaComparacion && <p className="text-sm text-emerald-400">Comparación guardada: {new Date(fechaComparacion).toLocaleString("es-ES")}</p>}
-                <div className="flex flex-wrap gap-3">
-                  <button type="button" disabled={guardandoPerfil || cargando} onClick={() => guardarEnPerfil({ accion: "comparacion", filtros: filtrosResultado }, "Comparación guardada en Mi Erasmus.")}
-                    className="rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 disabled:opacity-40">{guardandoPerfil ? "Guardando..." : "Guardar comparación"}</button>
-                  <Link href="/erasmus/perfil" className="rounded-xl border border-zinc-600 px-4 py-2 text-sm font-semibold hover:bg-zinc-800">Ver Mi Erasmus</Link>
-                </div>
-                {mensajePerfil && <p role="status" className="text-sm text-emerald-400">{mensajePerfil}</p>}
-                {errorPerfil && <p role="alert" className="text-sm text-amber-400">{errorPerfil}</p>}
-              </div>}
 
               {destinoElegido && (
                 <div className="rounded-xl border border-emerald-700 p-5">
@@ -756,13 +743,24 @@ export default function ErasmusPage() {
               <ViviendaErasmus destinos={destinosCompletos} />
               <VidaErasmusChart destinos={destinosCompletos} />
               <SeguridadErasmus destinos={destinosCompletos} />
+              {perfil && resultado.accesoCompleto && filtrosResultado && <div className="space-y-3 rounded-xl border border-zinc-700 p-5">
+                <h3 className="font-semibold">Guarda tu comparación Erasmus</h3>
+                <p className="text-sm text-zinc-400">Conserva las alternativas y sus datos en tu perfil. Se guardarán los criterios usados en esta búsqueda; no los cambios del formulario que aún no hayas aplicado.</p>
+                {fechaComparacion && <p className="text-sm text-emerald-400">Comparación guardada: {new Date(fechaComparacion).toLocaleString("es-ES")}</p>}
+                <div className="flex flex-wrap gap-3">
+                  <button type="button" disabled={guardandoPerfil || cargando} onClick={() => guardarEnPerfil({ accion: "comparacion", filtros: filtrosResultado }, "Comparación guardada en Mi Erasmus.")}
+                    className="rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 disabled:opacity-40">{guardandoPerfil ? "Guardando..." : "Guardar comparación"}</button>
+                </div>
+                {mensajePerfil && <p role="status" className="text-sm text-emerald-400">{mensajePerfil}</p>}
+                {errorPerfil && <p role="alert" className="text-sm text-amber-400">{errorPerfil}</p>}
+              </div>}
               </> : (
                 <section className="space-y-5 rounded-2xl border border-sky-500/40 bg-zinc-900/50 p-6 text-center sm:p-8" aria-labelledby="erasmus-acceso">
                   <div aria-hidden="true" className="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-sky-500/40 bg-sky-500/10 text-sky-300">
                     <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
                   </div>
                   <h2 id="erasmus-acceso" className="text-2xl font-semibold">Descubre todo sobre tus destinos Erasmus</h2>
-                  <p className="mx-auto max-w-2xl text-sm leading-relaxed text-zinc-300">¿Quieres más información? Crea una cuenta o inicia sesión para acceder a la comparación completa de tus alternativas: gastos mensuales, clima, transporte, vivienda, vida Erasmus y análisis del entorno universitario. También podrás guardar tus preferencias, comparaciones y destinos favoritos.</p>
+                  <p className="mx-auto max-w-2xl text-sm leading-relaxed text-zinc-300">¿Quieres más información? Crea una cuenta o inicia sesión para acceder a la comparación completa de tus alternativas: gastos mensuales, clima, transporte, vivienda, vida Erasmus y análisis del entorno universitario.</p>
                   <div className="flex flex-wrap justify-center gap-3">
                     <Link href="/registro" className="rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700">Crear cuenta</Link>
                     <Link href="/login" className="rounded-xl border border-zinc-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-zinc-800">Iniciar sesión</Link>
