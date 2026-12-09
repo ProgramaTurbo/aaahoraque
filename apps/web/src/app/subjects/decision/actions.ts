@@ -48,7 +48,7 @@ export async function saveDecision(planId: string, kind: "draft" | "scenario", i
     preferences: kind === "scenario" ? normalizeSubjectPreferences(input.preferences) : null,
     updatedAt: new Date(),
   };
-  const result = { id: studentDecisionPlans.id, version: studentDecisionPlans.version };
+  const result = { id: studentDecisionPlans.id, version: studentDecisionPlans.version, updatedAt: studentDecisionPlans.updatedAt };
   const [saved] = input.id ? await db.update(studentDecisionPlans).set({ ...values, version: input.version + 1 })
     .where(and(eq(studentDecisionPlans.id, input.id), eq(studentDecisionPlans.planId, planId),
       eq(studentDecisionPlans.userId, user.id), eq(studentDecisionPlans.kind, kind),
@@ -58,7 +58,7 @@ export async function saveDecision(planId: string, kind: "draft" | "scenario", i
   if (!saved) return { error: conflict };
   revalidatePath("/panel");
   revalidatePath("/subjects/decision");
-  return { saved };
+  return { saved: { ...saved, updatedAt: saved.updatedAt.toISOString() } };
 }
 
 export async function deleteScenario(planId: string, id: string, version: number) {

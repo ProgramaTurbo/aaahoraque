@@ -4,27 +4,13 @@ import { useMemo, useState } from "react";
 import { selectionCredits, semesterName, subjectTypes, isOutsidePeriod, type DecisionDraft, type DecisionSubject, type OfficialEvidence } from "@/lib/subjects/decision";
 import { weeklyLoad, type ComparisonRow } from "@/lib/subjects/observatory-comparison";
 import { subjectColor } from "@/lib/subjects/observatory-visual-model";
+import { methods, topics, technologies, type Signal } from "@/lib/subjects/guide-signals";
 import { normalizeSearch } from "../catalog-search";
 import { GuideExtract } from "../observatory-charts";
 import { Comparison, Empty, fmt, Heat, Metric, Panel, SelectField, Source, SubjectButton, SubjectMark, useInspection, type Column } from "./ui";
 import styles from "./observatory.module.css";
 
 type Guide = NonNullable<OfficialEvidence["guide"]>;
-type Signal = { name: string; pattern: RegExp };
-
-const methods: Signal[] = [
-  { name: "Prácticas", pattern: /práctic/iu }, { name: "Proyectos", pattern: /proyecto/iu },
-  { name: "Trabajo en equipo", pattern: /en (grupo|equipo)/iu }, { name: "Evaluación continua", pattern: /evaluación continua/iu },
-];
-const topics: Signal[] = [
-  { name: "Datos e IA", pattern: /bases de datos|minería de datos|almacenes de datos|aprendizaje automático|redes neuronales|inteligencia artificial|machine learning/iu },
-  { name: "Software", pattern: /ingeniería del software|arquitectura de software|pruebas de software|desarrollo de aplicaciones/iu },
-  { name: "Sistemas y redes", pattern: /redes de computadores|sistemas distribuidos|sistemas operativos|infraestructura|cloud computing/iu },
-  { name: "Ciberseguridad", pattern: /ciberseguridad|criptografía|seguridad informática|seguridad de redes/iu },
-  { name: "Gráficos e interacción", pattern: /gráficos por computador|realidad virtual|interacción persona|visión por computador/iu },
-];
-const technologies = ["Python", "Java", "JavaScript", "SQL", "Docker", "Linux", "Git", "PostgreSQL", "React", "Kubernetes", "MATLAB", "OpenGL", "TensorFlow"]
-  .map((name): Signal => ({ name, pattern: new RegExp(`\\b${name}\\b`, "iu") }));
 const methodologyText = (guide?: Guide | null) => [guide?.assessment, guide?.activities].filter((value) => value?.trim()).join("\n");
 
 function assessmentLabel(guide?: Guide | null) {

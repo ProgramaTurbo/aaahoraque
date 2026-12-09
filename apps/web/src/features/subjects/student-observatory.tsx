@@ -35,6 +35,7 @@ type Props = {
   compared: string[];
   setCompared: (ids: string[]) => void;
   initialSubjectId?: string;
+  inspectionRequest?: { id: string };
   draft: DecisionDraft;
   favorites: Map<string, string>;
   priorities: { key: SubjectPreferenceField; label: string; value: number }[];
@@ -62,7 +63,7 @@ function suggestedYear(subjects: DecisionSubject[], completed: Set<string>) {
 }
 
 export function StudentObservatory(props: Props) {
-  return <InspectionProvider initialId={props.initialSubjectId}><Workspace {...props} /></InspectionProvider>;
+  return <InspectionProvider initialId={props.initialSubjectId} request={props.inspectionRequest}><Workspace {...props} /></InspectionProvider>;
 }
 
 function Workspace({ planLabel, subjects, totalCredits, completed, evidence, history, compared, setCompared,

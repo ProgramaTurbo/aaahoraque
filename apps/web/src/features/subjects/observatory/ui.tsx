@@ -19,13 +19,15 @@ type Interaction = {
 const InteractionContext = createContext<Interaction>({ enter: () => {}, leave: () => {}, pin: () => {} });
 export const useInspection = () => useContext(InteractionContext);
 
-export function InspectionProvider({ initialId, children }: { initialId?: string; children: ReactNode }) {
-  const [pointer, setPointer] = useState<string>();
-  const [pinned, setPinned] = useState(initialId);
+export function InspectionProvider({ initialId, request, children }: { initialId?: string; request?: { id: string }; children: ReactNode }) {
+  const [pointer, setPointer] = useState<{ request?: { id: string }; value: string }>();
+  const [selection, setSelection] = useState({ request, value: initialId });
+  const pinned = selection.request === request ? selection.value : request?.id ?? selection.value;
   return <InteractionContext.Provider value={{
-    active: pointer ?? pinned, pinned,
-    enter: setPointer, leave: (id) => setPointer((current) => current === id ? undefined : current),
-    pin: (id) => setPinned((current) => current === id ? undefined : id),
+    active: (pointer?.request === request ? pointer?.value : undefined) ?? pinned, pinned,
+    enter: (value) => setPointer({ request, value }),
+    leave: (id) => setPointer((current) => current?.value === id ? undefined : current),
+    pin: (id) => setSelection({ request, value: pinned === id ? undefined : id }),
   }}>{children}</InteractionContext.Provider>;
 }
 

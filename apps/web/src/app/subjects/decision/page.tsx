@@ -57,8 +57,8 @@ export default async function DecisionPage({ searchParams }: { searchParams: Sea
         planId={plan.id} planLabel={[plan.degreeName, plan.name === plan.degreeName ? null : plan.name].filter(Boolean).join(" · ")} totalCredits={Number(plan.totalEcts)} initialTab={tab} scenarioId={scenarioId} subjectId={subjectId}
         subjects={subjects.map(({ id, name, code, ects, year, semester, type, knownUnavailable, sourceUrl }) =>
           ({ id, name, code, ects, year, semester, type, knownUnavailable, sourceUrl: safeSourceUrl(sourceUrl) }))}
-        progress={progress} decisions={decisions.map(({ id, kind, name, period, target, subjectIds, version, preferences }) =>
-          ({ id, kind, name, period, target, subjectIds, version, preferences }))}
+        progress={progress} decisions={decisions.map(({ id, kind, name, period, target, subjectIds, version, preferences, updatedAt }) =>
+          ({ id, kind, name, period, target, subjectIds, version, preferences, updatedAt: updatedAt.toISOString() }))}
         evidence={evidence} history={history} favorites={favorites} />
     </div>
   </div>;

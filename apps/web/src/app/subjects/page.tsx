@@ -82,14 +82,9 @@ export default async function SubjectsPage({ searchParams }: { searchParams: Sea
   return (
     <div className="bg-textured min-h-screen">
       <div className="mx-auto max-w-7xl space-y-7 px-5 py-8 md:px-9 md:py-12">
-        <header className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <h1 className="font-display text-4xl leading-none md:text-5xl">Asignaturas</h1>
-            <p className="mt-3 max-w-xl text-[var(--color-fg-dim)]">Consulta tu plan, lleva tu expediente y compara asignaturas.</p>
-          </div>
-          <Link href="/subjects/demo" className="rounded-lg border border-subjects-border bg-subjects-surface px-4 py-2.5 text-sm font-semibold text-subjects hover:bg-subjects-highlight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-subjects">
-            Probar la demo de optativas →
-          </Link>
+        <header>
+          <h1 className="font-display text-4xl leading-none md:text-5xl">Asignaturas</h1>
+          <p className="mt-3 max-w-xl text-[var(--color-fg-dim)]">Consulta tu plan, lleva tu expediente y compara asignaturas.</p>
         </header>
         <SubjectsExperience
           universities={universities.map((university) => ({
