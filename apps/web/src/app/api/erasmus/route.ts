@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Pool } from "pg";
+import { tieneSesionErasmus, CABECERAS_PRIVADAS } from "./sesion";
+import { vistaPublica } from "./vistaPublica";
 import { carrerasDelCentro } from "./carreras";
 import { cargarVidaErasmus, cargarSeguridadDemo } from "./complementos";
 import { PREFERENCIAS_VIDA, type VidaErasmus } from "../../erasmus/datosComplementos";
@@ -17,6 +19,7 @@ import {
 } from "./seguridad_convivencia";
 
 export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
 
 const pool = new Pool({
   connectionString: process.env.DATABASE_URL,
@@ -129,7 +132,6 @@ export async function GET(request: NextRequest) {
   const preferenciaSeguridad = params.get("seguridadConvivencia") ?? "indiferente";
   const preferenciaVivienda = params.get("vivienda") ?? "indiferente";
   const preferenciaVida = params.get("vidaErasmus") ?? "indiferente";
-  const modoPreferencias = params.get("modoPreferencias") ?? "flexible";
   const leerPrioridad = (clave: string, fallback: number) => {
     const valor = params.get(clave);
     if (valor === null) return fallback;
@@ -140,8 +142,8 @@ export async function GET(request: NextRequest) {
     seguridad: leerPrioridad("prioridadSeguridad", preferenciaSeguridad === "seguridadCiudad" ? 3 : 0),
     vivienda: leerPrioridad("prioridadVivienda", preferenciaVivienda === "facil_de_encontrar" ? 3 : 0),
   };
-  if (!["flexible", "estricto"].includes(modoPreferencias) || Object.values(prioridades).some(v => !Number.isInteger(v))) {
-    return NextResponse.json({error:"Modo de preferencias o prioridades (0–5) no válidos"},{status:400});
+  if (Object.values(prioridades).some(v => !Number.isInteger(v))) {
+    return NextResponse.json({error:"Prioridades (0–5) no válidas"},{status:400});
   }
 
   if (!PREFERENCIAS_VIDA.some(v=>v===preferenciaVida)) return NextResponse.json({error:"Preferencia de vida Erasmus no válida"},{status:400});
@@ -306,14 +308,22 @@ export async function GET(request: NextRequest) {
       prioridades,
     };
     const coincidentes = candidatos.filter(d => cumplePreferencias(d, preferenciasDSS));
-    const elegibles = modoPreferencias === "estricto" ? coincidentes : candidatos;
+    // Las preferencias siempre buscan el equilibrio; no eliminan candidatos.
+    const elegibles = candidatos;
     const seleccion = seleccionarAlternativas(elegibles, preferenciasDSS);
+    const accesoCompleto = await tieneSesionErasmus(request);
     const codigosCiudad = seleccion.flatMap(({ destino }) => {
       const codigo = destino.seguridadConvivencia?.codigoCiudad ?? destino.transporte?.codigoCiudad;
       return codigo ? [codigo] : [];
     });
-    const [delitos, seguridadDemo] = await Promise.all([cargarDelitosMensuales(pool, codigosCiudad), cargarSeguridadDemo(pool, seleccion.flatMap(({destino})=>destino.destinoId?[destino.destinoId]:[]))]);
-    const recomendaciones = seleccion.map(({ destino, analisis }) => ({
+    // El visitante recibe las mismas alternativas, no los datos de las gráficas.
+    // Las consultas de detalle solo se ejecutan si hay sesión válida.
+    const recomendaciones = accesoCompleto ? await (async () => {
+      const [delitos, seguridadDemo] = await Promise.all([
+        cargarDelitosMensuales(pool, codigosCiudad),
+        cargarSeguridadDemo(pool, seleccion.flatMap(({destino})=>destino.destinoId?[destino.destinoId]:[])),
+      ]);
+      return seleccion.map(({ destino, analisis }) => ({
       ...destino,
       seguridadDemo: seguridadDemo.get(destino.destinoId ?? "") ?? null,
       ajusteVidaErasmus: analisis.estados.vidaErasmus,
@@ -326,9 +336,11 @@ export async function GET(request: NextRequest) {
       ajustePresupuesto: modoPresupuesto === "estricto" ? "Dentro del límite simulado" : analisis.estados.presupuesto,
       explicaciones: analisis.detalles,
       coberturaPreferencias: analisis.cobertura,
-    }));
+      }));
+    })() : seleccion.map(({ destino }) => vistaPublica(destino));
 
     return NextResponse.json({
+      accesoCompleto,
       centro,
       carrera: carreraElegida.nombre,
       tipo_correspondencia: carreraElegida.tipo,
@@ -339,28 +351,28 @@ export async function GET(request: NextRequest) {
       total_tras_presupuesto: candidatos.length,
       total_que_cumplen_preferencias: coincidentes.length,
       total_tras_preferencias: elegibles.length,
-      modo_preferencias: modoPreferencias,
+      modo_preferencias: "flexible",
       presupuesto, modo_presupuesto: modoPresupuesto,
-      cobertura_transporte: candidatos.filter((d) => d.transporte !== null).length,
-      cobertura_vivienda: candidatos.filter((d) => d.vivienda !== null).length,
-      cobertura_ocio_cultura: candidatos.filter((d) => d.ocioCultura !== null).length,
-      cobertura_seguridad_convivencia: candidatos.filter((d) => d.seguridadConvivencia !== null).length,
-      cobertura_clima: candidatos.filter((d) => d.temperaturaMediaC !== null).length,
+      ...(accesoCompleto ? {
+        cobertura_transporte: candidatos.filter((d) => d.transporte !== null).length,
+        cobertura_vivienda: candidatos.filter((d) => d.vivienda !== null).length,
+        cobertura_ocio_cultura: candidatos.filter((d) => d.ocioCultura !== null).length,
+        cobertura_seguridad_convivencia: candidatos.filter((d) => d.seguridadConvivencia !== null).length,
+        cobertura_clima: candidatos.filter((d) => d.temperaturaMediaC !== null).length,
+      } : {}),
       preferencias: {
         clima: preferenciaClima, transporte: prioridades.transporte > 0 ? "priorizado" : "indiferente",
         ocioCultura: ocioSeleccionado, seguridadConvivencia: prioridades.seguridad > 0 ? "seguridadCiudad" : "indiferente",
         vivienda: prioridades.vivienda > 0 ? "facil_de_encontrar" : "indiferente", vidaErasmus: preferenciaVida, prioridades,
       },
       criterio: "Selección multicriterio por afinidad ponderada; presentación alfabética sin orden de mérito",
-      metodologia: "Prioridades 0–5 para transporte, seguridad y vivienda; peso 3 para otras preferencias activas. Presupuesto independiente. En modo estricto se exigen los umbrales orientativos de cada preferencia activa.",
+      metodologia: "Prioridades 0–5 para transporte, seguridad y vivienda; peso 3 para otras preferencias activas. Presupuesto independiente. Se busca el equilibrio ponderado entre todas las preferencias activas; los umbrales sirven solo como referencia informativa.",
       recomendaciones,
-      aviso: modoPreferencias === "estricto" && elegibles.length < 3 && candidatos.length > elegibles.length
-        ? "Menos de tres destinos cumplen todas tus preferencias. Puedes cambiar los criterios o utilizar la búsqueda flexible. No se han relajado los filtros."
-        : candidatos.length < 3
+      aviso: candidatos.length < 3
         ? (modoPresupuesto === "estricto" && compatibles.length > candidatos.length
           ? "El límite de presupuesto deja menos de tres alternativas. Puedes cambiarlo o utilizar el modo flexible."
           : "Hay menos de tres destinos elegibles para estos estudios y este nivel de idioma.") : null,
-    });
+    }, { headers: CABECERAS_PRIVADAS });
   } catch (error) {
     console.error("Error consultando Erasmus:", error);
     return NextResponse.json(

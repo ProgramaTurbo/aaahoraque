@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { Radar, RadarChart, PolarAngleAxis, PolarGrid, PolarRadiusAxis, ResponsiveContainer } from "recharts";
 import type { DatosTransporte } from "./TransporteChart";
 import type { DatosVivienda } from "./ViviendaChart";
@@ -57,6 +58,37 @@ export function EtiquetaAlternativa({ indice, nombre }: { indice: number; nombre
   </span>;
 }
 
+// Una selección visual no altera el cálculo ni el orden de las alternativas.
+type IdentidadRadar = { universidad: string; pais: string };
+export const claveRadar = (d: IdentidadRadar) => JSON.stringify([d.universidad, d.pais]);
+export function ordenRadar(indices: number[], activo: number | null): number[] {
+  return [...indices].sort((a, b) => Number(a === activo) - Number(b === activo));
+}
+export function estiloRadar(i: number, activo: number | null, opacidad = 0.10) {
+  const atenuado = activo !== null && activo !== i;
+  return { fillOpacity: atenuado ? 0.025 : activo === i ? 0.30 : opacidad,
+    strokeOpacity: atenuado ? 0.18 : 1, strokeWidth: activo === i ? 3.5 : atenuado ? 1 : 2,
+    dot: atenuado ? false as const : { r: activo === i ? 4 : 3, fill: colorAlternativa(i) } };
+}
+export function SelectorRadar({ destinos, disponibles, activo, cambiar }: {
+  destinos: IdentidadRadar[]; disponibles: number[]; activo: number | null;
+  cambiar: (i: number | null) => void;
+}) {
+  return <div className="space-y-2">
+    <p className="text-xs text-zinc-400">Pulsa una universidad para resaltar su contorno. Las demás se atenúan.</p>
+    <div className="flex flex-wrap gap-2" role="group" aria-label="Resaltar universidad en el radar">
+      {destinos.map((d,i)=><button type="button" key={claveRadar(d)} disabled={!disponibles.includes(i)}
+        aria-pressed={activo===i} onClick={()=>cambiar(activo===i?null:i)}
+        title={disponibles.includes(i)?d.universidad:"Sin datos completos para dibujar el radar"}
+        className={`min-w-0 max-w-full rounded-lg border px-3 py-2 text-left transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400 disabled:cursor-not-allowed disabled:opacity-40 ${activo===i?"border-current bg-zinc-800":"border-zinc-700 hover:bg-zinc-800"}`}
+        style={activo===i?{borderColor:colorAlternativa(i)}:undefined}>
+        <EtiquetaAlternativa indice={i} nombre={d.universidad}/>
+      </button>)}
+      <button type="button" aria-pressed={activo===null} onClick={()=>cambiar(null)} className="rounded-lg border border-zinc-700 px-3 py-2 text-xs hover:bg-zinc-800">Ver todas</button>
+    </div>
+  </div>;
+}
+
 export function LeyendaAlternativas({ destinos }: { destinos: DestinoComparacion[] }) {
   return <div className="grid gap-3 md:grid-cols-3">
     {destinos.map((d, i) => <div key={`${d.universidad}|${d.pais}|${i}`} className="min-w-0 rounded-xl border border-zinc-700 p-3">
@@ -80,10 +112,12 @@ function RadarIndicadores({ titulo, descripcion, destinos, dimensiones }: {
   titulo: string; descripcion: string; destinos: DestinoComparacion[]; dimensiones: Dimension[];
 }) {
   const { filas, completos, datos } = prepararRadar(destinos, dimensiones);
+  const [resaltado, setResaltado] = useState<string|null>(null);
+  const activo = completos.find(i => claveRadar(destinos[i]) === resaltado) ?? null;
   return <section className="min-w-0 space-y-4 rounded-2xl border border-zinc-700 p-4 sm:p-5">
     <div><h3 className="text-xl font-semibold">{titulo}</h3>
       <p className="mt-2 text-sm text-zinc-400">{descripcion}</p></div>
-    <div className="flex flex-wrap gap-x-5 gap-y-2">{destinos.map((d,i)=><EtiquetaAlternativa key={i} indice={i} nombre={d.universidad}/>)}</div>
+    <SelectorRadar destinos={destinos} disponibles={completos} activo={activo} cambiar={i=>setResaltado(i===null?null:claveRadar(destinos[i]))}/>
     {completos.length > 0 ? <div className="overflow-x-auto">
       <div className="h-[320px] min-w-[300px] w-full sm:h-[360px]" role="img" aria-label={`${titulo}. Radar de porcentajes entre 0 y 100. Valores en la tabla siguiente.`}>
         <ResponsiveContainer width="100%" height="100%">
@@ -91,9 +125,9 @@ function RadarIndicadores({ titulo, descripcion, destinos, dimensiones }: {
             <PolarGrid stroke="#52525b" />
             <PolarAngleAxis dataKey="indicador" tick={{ fill: "#a1a1aa", fontSize: 11 }} />
             <PolarRadiusAxis angle={90} domain={[0, 100]} ticks={[0, 25, 50, 75, 100]} tick={{ fill: "#a1a1aa", fontSize: 10 }} axisLine={false} />
-            {completos.map(i => <Radar key={i} name={destinos[i].universidad} dataKey={`destino${i}`}
-              stroke={colorAlternativa(i)} fill={colorAlternativa(i)} fillOpacity={0.10} strokeWidth={2}
-              strokeDasharray={i === 1 ? "7 3" : i === 2 ? "2 3" : undefined} dot={{ r: 3 }} isAnimationActive={false} />)}
+            {ordenRadar(completos, activo).map(i => <Radar key={i} name={destinos[i].universidad} dataKey={`destino${i}`}
+              stroke={colorAlternativa(i)} fill={colorAlternativa(i)} {...estiloRadar(i, activo)}
+              strokeDasharray={i === 1 ? "7 3" : i === 2 ? "2 3" : undefined} isAnimationActive={false} />)}
           </RadarChart>
         </ResponsiveContainer>
       </div>

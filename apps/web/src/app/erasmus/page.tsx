@@ -1,7 +1,9 @@
 
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import Link from "next/link";
+import type { DestinoPublico } from "../api/erasmus/vistaPublica";
 import type { DatosTransporte } from "./TransporteChart";
 import type { DatosVivienda } from "./ViviendaChart";
 import type { DatosOcioCultura } from "./OcioCulturaChart";
@@ -13,6 +15,7 @@ import VidaErasmusChart from "./VidaErasmusChart";
 import type { VidaErasmus, SeguridadDemo } from "./datosComplementos";
 import MapaEuropaErasmus from "./MapaErasmus";
 import CosteErasmusChart from "./CosteErasmusChart";
+import { actualizarPerfil, claveFavorito, coincidenPreferencias, parametrosErasmus, type FiltrosErasmus, type PerfilErasmus, type AccionPerfil } from "./perfilTipos";
 
 type Destino = {
   vidaErasmus?: VidaErasmus | null;
@@ -57,7 +60,7 @@ type OpcionCarrera = {
 
 type UniversidadOrigen = { id: string; nombre: string; simulada: boolean };
 
-type Resultado = {
+type ResultadoBase = {
   convenios_simulados: boolean;
   total_tras_presupuesto: number;
   total_que_cumplen_preferencias?: number;
@@ -70,8 +73,19 @@ type Resultado = {
   criterio?: string;
   aviso?: string | null;
   alternativas_que_cumplen_ambas?: number;
-  recomendaciones: Destino[];
 };
+type Resultado = ResultadoBase & (
+  | { accesoCompleto: true; recomendaciones: Destino[] }
+  | { accesoCompleto: false; recomendaciones: DestinoPublico[] }
+);
+
+function ordenarResultado(datos: Resultado): Resultado {
+  const ordenar = <T extends DestinoPublico>(alternativas: T[]): T[] =>
+    [...alternativas].sort((a, b) => a.universidad.localeCompare(b.universidad, "es"));
+  return datos.accesoCompleto === true
+    ? { ...datos, recomendaciones: ordenar(datos.recomendaciones ?? []) }
+    : { ...datos, accesoCompleto: false, recomendaciones: ordenar(datos.recomendaciones ?? []) };
+}
 
 const NIVELES = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
@@ -99,13 +113,86 @@ export default function ErasmusPage() {
   const [prioridadSeguridad, setPrioridadSeguridad] = useState(0);
   const [prioridadTransporte, setPrioridadTransporte] = useState(0);
   const [prioridadVivienda, setPrioridadVivienda] = useState(0);
-  const [modoPreferencias, setModoPreferencias] = useState("estricto");
   const [vidaErasmus, setVidaErasmus] = useState("indiferente");
 
   const [resultado, setResultado] = useState<Resultado | null>(null);
   const [destinoElegido, setDestinoElegido] = useState<string | null>(null);
   const [cargando, setCargando] = useState(false);
   const [error, setError] = useState("");
+
+  const [perfil, setPerfil] = useState<PerfilErasmus | null>(null);
+  const [cargandoPerfil, setCargandoPerfil] = useState(true);
+  const [errorPerfil, setErrorPerfil] = useState("");
+  const [mensajePerfil, setMensajePerfil] = useState("");
+  const [guardandoPerfil, setGuardandoPerfil] = useState(false);
+  const [filtrosResultado, setFiltrosResultado] = useState<FiltrosErasmus | null>(null);
+  const [fechaComparacion, setFechaComparacion] = useState<string | null>(null);
+  const formularioTocado = useRef(false);
+
+  const aplicarFiltros = useCallback((f: FiltrosErasmus) => {
+    setUniversidad(f.universidad); setCentro(f.centro); setCarrera(f.carrera);
+    setIngles(f.ingles); setPresupuesto(f.presupuesto); setModoPresupuesto(f.modoPresupuesto);
+    setClima(f.clima); setOcioCultura(f.ocioCultura); setVidaErasmus(f.vidaErasmus);
+    setPrioridadTransporte(f.prioridadTransporte); setPrioridadSeguridad(f.prioridadSeguridad);
+    setPrioridadVivienda(f.prioridadVivienda);
+  }, []);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/api/erasmus/perfil", { cache: "no-store", credentials: "same-origin", signal: controller.signal })
+      .then(async r => {
+        if (r.status === 401) return;
+        const datos = await r.json();
+        if (controller.signal.aborted) return;
+        if (!r.ok) { setErrorPerfil(datos.error ?? "No se pudo cargar Mi Erasmus."); return; }
+        if (datos.autenticado !== true) return;
+        const guardado = datos as PerfilErasmus;
+        setPerfil(guardado);
+        if (formularioTocado.current) return;
+        const reabrir = new URLSearchParams(window.location.search).get("restaurar") === "comparacion";
+        // El formulario siempre recupera las preferencias guardadas explícitamente.
+        if (guardado.preferencias) aplicarFiltros(guardado.preferencias);
+        if (reabrir && guardado.ultimaComparacion) {
+          const c = guardado.ultimaComparacion;
+          if (!guardado.preferencias) aplicarFiltros(c.filtros);
+          setResultado(ordenarResultado(c.resultado as Resultado));
+          setFiltrosResultado(c.filtros);
+          setFechaComparacion(c.fecha);
+          setMensajePerfil("Comparación guardada recuperada. Tus preferencias guardadas no han cambiado.");
+        } else if (guardado.preferencias) {
+          setMensajePerfil("Hemos recuperado tus preferencias guardadas.");
+        }
+      })
+      .catch(() => { if (!controller.signal.aborted) setErrorPerfil("No se pudo cargar Mi Erasmus."); })
+      .finally(() => { if (!controller.signal.aborted) setCargandoPerfil(false); });
+    return () => controller.abort();
+  }, [aplicarFiltros]);
+
+  function filtrosActuales(): FiltrosErasmus {
+    return {
+      universidad, universidadNombre: universidades.find(u => u.id === universidad)?.nombre ?? (universidad === "unizar" ? "Universidad de Zaragoza" : universidad),
+      centro, carrera, carreraNombre: carreras.find(c => c.id === carrera)?.nombre ?? carrera,
+      ingles, presupuesto, modoPresupuesto, clima, ocioCultura, vidaErasmus,
+      prioridadTransporte, prioridadSeguridad, prioridadVivienda, modoPreferencias: "flexible",
+    };
+  }
+
+  async function guardarEnPerfil(accion: AccionPerfil, mensaje: string) {
+    setGuardandoPerfil(true); setErrorPerfil(""); setMensajePerfil("");
+    try {
+      const datos = await actualizarPerfil(accion);
+      setPerfil(datos); setMensajePerfil(mensaje);
+      // El servidor vuelve a calcular la comparación con los filtros de la búsqueda original.
+      // Mostramos exactamente la copia persistida, no una comparación distinta.
+      if (accion.accion === "comparacion" && datos.ultimaComparacion) {
+        setResultado(ordenarResultado(datos.ultimaComparacion.resultado as Resultado));
+        setFiltrosResultado(datos.ultimaComparacion.filtros);
+        setFechaComparacion(datos.ultimaComparacion.fecha);
+      }
+    } catch (e) {
+      setErrorPerfil(e instanceof Error ? e.message : "No se pudo guardar en Mi Erasmus.");
+    } finally { setGuardandoPerfil(false); }
+  }
 
   useEffect(() => {
     const controller = new AbortController();
@@ -125,9 +212,7 @@ export default function ErasmusPage() {
 
   useEffect(() => {
     setCentros([]);
-    setCentro("");
     setCarreras([]);
-    setCarrera("");
     setCargandoCentros(true);
     const controller = new AbortController();
     const params = new URLSearchParams({ universidad });
@@ -137,7 +222,11 @@ export default function ErasmusPage() {
         return respuesta.json();
       })
       .then((datos: { centros?: string[] }) => {
-        if (!controller.signal.aborted) setCentros(datos.centros ?? []);
+        if (!controller.signal.aborted) {
+          const lista = datos.centros ?? [];
+          setCentros(lista);
+          setCentro(actual => actual && !lista.includes(actual) ? "" : actual);
+        }
       })
       .catch(() => {
         if (!controller.signal.aborted) setError("No se pudieron cargar los centros de esta universidad.");
@@ -148,8 +237,7 @@ export default function ErasmusPage() {
 
   useEffect(() => {
     setCarreras([]);
-    setCarrera("");
-    if (!centro) { setCargandoCarreras(false); return; }
+    if (!centro) { setCarrera(""); setCargandoCarreras(false); return; }
 
     const controller = new AbortController();
     setCargandoCarreras(true);
@@ -161,7 +249,11 @@ export default function ErasmusPage() {
         return respuesta.json();
       })
       .then((datos: { carreras?: OpcionCarrera[] }) => {
-        if (!controller.signal.aborted) setCarreras(datos.carreras ?? []);
+        if (!controller.signal.aborted) {
+          const lista = datos.carreras ?? [];
+          setCarreras(lista);
+          setCarrera(actual => actual && !lista.some(c => c.id === actual) ? "" : actual);
+        }
       })
       .catch(() => {
         if (!controller.signal.aborted) {
@@ -182,43 +274,25 @@ export default function ErasmusPage() {
       return;
     }
 
+    formularioTocado.current = true;
+    const filtros = filtrosActuales();
     setCargando(true);
     setError("");
     setResultado(null);
     setDestinoElegido(null);
+    setFiltrosResultado(null);
+    setFechaComparacion(null);
 
     try {
-      const parametros = new URLSearchParams({
-        universidad,
-        centro,
-        carrera,
-        presupuesto: String(presupuesto),
-        modoPresupuesto,
-        ingles,
-        clima,
-        ocioCultura,
-        vidaErasmus,
-        prioridadTransporte: String(prioridadTransporte),
-        prioridadSeguridad: String(prioridadSeguridad),
-        prioridadVivienda: String(prioridadVivienda),
-        modoPreferencias,
-      });
+      const parametros = parametrosErasmus(filtros);
 
-      const respuesta = await fetch(`/api/erasmus?${parametros}`);
+      const respuesta = await fetch(`/api/erasmus?${parametros}`, { cache: "no-store", credentials: "same-origin" });
 
       const datos = await respuesta.json() as Resultado & { error?: string };
       if (!respuesta.ok) throw new Error(datos.error ?? "Error consultando los destinos");
 
-      // Orden alfabético: no mostramos puestos ni rankings.
-      const alternativas = [...(datos.recomendaciones ?? [])].sort(
-        (a, b) =>
-          a.universidad.localeCompare(b.universidad, "es")
-      );
-
-      setResultado({
-        ...datos,
-        recomendaciones: alternativas,
-      });
+      setResultado(ordenarResultado(datos));
+      setFiltrosResultado(filtros);
     } catch (e) {
       setError(e instanceof Error ? e.message : "No se pudieron obtener los destinos Erasmus.");
     } finally {
@@ -255,7 +329,9 @@ export default function ErasmusPage() {
     },
   ];
 
+  const preferenciasModificadas = !perfil?.preferencias || !coincidenPreferencias(filtrosActuales(), perfil.preferencias);
   const destinos = resultado?.recomendaciones ?? [];
+  const destinosCompletos = resultado?.accesoCompleto === true ? resultado.recomendaciones : null;
 
   return (
     <main className="mx-auto max-w-6xl space-y-10 px-6 py-12">
@@ -272,9 +348,15 @@ export default function ErasmusPage() {
           Compara alternativas Erasmus según tus requisitos y
           preferencias. La decisión final siempre será tuya.
         </p>
+        <div className="flex flex-wrap items-center gap-3 pt-2">
+          <Link href="/erasmus/perfil" className="rounded-xl border border-sky-500/60 px-4 py-2 text-sm font-semibold text-sky-400 hover:bg-sky-500/10">☆ Mi Erasmus{!perfil && !cargandoPerfil ? " · Solo usuarios registrados" : ""}</Link>
+          {perfil?.ultimaComparacion && <Link href="/erasmus/perfil" className="text-sm text-zinc-400 underline underline-offset-4">Recuperar mi última comparación</Link>}
+        </div>
       </header>
 
-      <section className="space-y-6 rounded-2xl border border-zinc-700 p-6">
+      <section onChangeCapture={() => { formularioTocado.current = true; }} className="space-y-6 rounded-2xl border border-zinc-700 p-6">
+        {cargandoPerfil && <p role="status" className="text-sm text-zinc-400">Cargando tus preferencias guardadas...</p>}
+        <fieldset disabled={cargandoPerfil} className="min-w-0 space-y-6 border-0 p-0">
         <div>
           <h2 className="text-2xl font-semibold">
             1. Tu perfil
@@ -465,32 +547,43 @@ export default function ErasmusPage() {
               </div>))}
           </div>
           <div className="mt-6 rounded-xl border border-zinc-700 p-4">
-            <label className="block text-sm font-semibold" htmlFor="modo-preferencias">¿Cómo quieres aplicar tus preferencias?</label>
-            <select id="modo-preferencias" className={`${estiloSelect} mt-2`} value={modoPreferencias} onChange={e=>setModoPreferencias(e.target.value)}>
-              <option value="estricto">Exigir todas las preferencias seleccionadas</option>
-              <option value="flexible">Buscar el mejor equilibrio entre ellas</option>
-            </select>
-            <p className="mt-2 text-xs text-zinc-400">{modoPreferencias === "estricto" ? "Solo se muestran destinos que cumplen todos los umbrales de las preferencias activas. Pueden aparecer menos de tres." : "Se tienen en cuenta todos los criterios activos, aunque un destino no cumpla alguno."} El modo del presupuesto sigue siendo independiente.</p>
-            <details className="mt-3 text-xs text-zinc-400"><summary className="cursor-pointer font-medium">Cómo se aplican los criterios</summary><p className="mt-2">Clima: diferencia máxima de 5 °C respecto a 7/14/22 °C para frío/templado/cálido. Transporte: media de sus cuatro indicadores ≥ 60 %. Seguridad nocturna y ocio elegido ≥ 60 %. Vivienda asequible ≥ 50 %. Vida Erasmus ≥ 60/100 en las dimensiones elegidas. Son umbrales orientativos del DSS, no normas oficiales. Las escalas de 1 a 5 cambian la importancia, no los umbrales; cero desactiva el criterio. Clima, ocio, vida Erasmus y presupuesto flexible tienen peso 3. Los datos ausentes no acreditan el cumplimiento estricto.</p></details>
+            <p className="text-sm text-zinc-400">Buscamos un equilibrio entre tus preferencias: todos los criterios activos se valoran según su importancia, sin excluir destinos por no cumplir alguno. El modo del presupuesto sigue siendo independiente.</p>
+            <details className="mt-3 text-xs text-zinc-400"><summary className="cursor-pointer font-medium">Cómo se aplican los criterios</summary><p className="mt-2">Clima: diferencia máxima de 5 °C respecto a 7/14/22 °C para frío/templado/cálido. Transporte: media de sus cuatro indicadores ≥ 60 %. Seguridad nocturna y ocio elegido ≥ 60 %. Vivienda asequible ≥ 50 %. Vida Erasmus ≥ 60/100 en las dimensiones elegidas. Son umbrales orientativos del DSS, no normas oficiales. Las escalas de 1 a 5 cambian la importancia, no los umbrales; cero desactiva el criterio. Clima, ocio, vida Erasmus y presupuesto flexible tienen peso 3. Los umbrales son informativos, no filtros de exclusión. Los datos ausentes no acreditan su cumplimiento.</p></details>
           </div>
         </div>
 
         <button
           type="button"
           onClick={buscarDestinos}
-          disabled={!centro || !carrera || cargando || cargandoCarreras || cargandoCentros}
+          disabled={!centro || !carrera || cargando || cargandoCarreras || cargandoCentros || guardandoPerfil}
           className="rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-40"
         >
           {cargando
             ? "Consultando destinos..."
             : "Ver mis alternativas Erasmus"}
         </button>
+        {perfil && <div className="space-y-2">
+          <div className="flex flex-wrap items-center gap-3">
+            <button type="button" disabled={!preferenciasModificadas || !centro || !carrera || guardandoPerfil || cargando || cargandoCentros || cargandoCarreras}
+              onClick={() => guardarEnPerfil({ accion: "preferencias", filtros: filtrosActuales() }, "Datos y preferencias guardados en Mi Erasmus.")}
+              className={`rounded-xl border px-4 py-2 text-sm font-semibold disabled:cursor-default ${preferenciasModificadas ? "border-zinc-600 hover:bg-zinc-800 disabled:opacity-40" : "border-emerald-700 text-emerald-400"}`}>
+              {!preferenciasModificadas ? "✓ Preferencias guardadas" : guardandoPerfil ? "Guardando..." : "Guardar mis datos y preferencias"}
+            </button>
+            {perfil.preferencias && preferenciasModificadas && <button type="button" disabled={cargando || guardandoPerfil}
+              onClick={() => { formularioTocado.current = true; aplicarFiltros(perfil.preferencias!); setResultado(null); setFiltrosResultado(null); setFechaComparacion(null); setDestinoElegido(null); setMensajePerfil("Preferencias guardadas recuperadas."); }}
+              className="text-sm text-sky-400 underline underline-offset-4 disabled:opacity-40">Descartar cambios</button>}
+          </div>
+          <p className="text-xs text-zinc-400">{perfil.preferencias ? preferenciasModificadas ? "Tienes cambios sin guardar. Si no los guardas, la próxima visita recuperará tus preferencias anteriores." : "Tus preferencias se recuperarán automáticamente cuando vuelvas a Erasmus." : "Guarda tus preferencias para recuperarlas automáticamente en tus próximas visitas."}</p>
+        </div>}
+        {mensajePerfil && <p role="status" className="text-sm text-emerald-400">{mensajePerfil}</p>}
+        {errorPerfil && <p role="alert" className="text-sm text-amber-400">{errorPerfil}</p>}
 
         <p className="text-xs text-zinc-500">
           Se filtra por centro, estudios e inglés. El presupuesto estricto también excluye destinos
           que exceden el límite; el flexible favorece destinos que se ajustan al presupuesto.
           Se valoran todas las preferencias activas conjuntamente. «Indiferente» y las prioridades de valor cero no influyen.
         </p>
+        </fieldset>
       </section>
 
       {error && (
@@ -515,7 +608,7 @@ export default function ErasmusPage() {
               tu centro y tu nivel de inglés.
             </p>
             {resultado.modo_presupuesto === "estricto" && <p className="mt-2 text-sm text-zinc-400">{resultado.total_tras_presupuesto} destinos tras aplicar el límite de {resultado.presupuesto} €/mes (sin estimación también se excluye).</p>}
-            {typeof resultado.total_que_cumplen_preferencias === "number" && <p className="mt-2 text-sm text-zinc-400">{resultado.total_que_cumplen_preferencias} de {resultado.total_tras_presupuesto} destinos cumplen todos los umbrales de tus preferencias activas (sin contar el presupuesto flexible). {resultado.modo_preferencias === "estricto" ? "Búsqueda estricta." : "Búsqueda flexible: se permiten concesiones."}</p>}
+            {typeof resultado.total_que_cumplen_preferencias === "number" && <p className="mt-2 text-sm text-zinc-400">{resultado.total_que_cumplen_preferencias} de {resultado.total_tras_presupuesto} destinos cumplen todos los umbrales de tus preferencias activas (sin contar el presupuesto flexible). {resultado.modo_preferencias === "estricto" && fechaComparacion ? "Comparación histórica guardada con el modo anterior." : "Se busca un equilibrio entre tus preferencias."}</p>}
             <p className="mt-3 text-xs text-zinc-400">
               Demostración académica: {resultado.convenios_simulados ? "los convenios de este origen son ficticios; " : "convenios originales de UNIZAR (correspondencia académica orientativa); "}se combinan indicadores originales y sintéticos. Los costes de alojamiento y manutención son estimaciones ficticias, no precios de mercado.
             </p>
@@ -535,10 +628,16 @@ export default function ErasmusPage() {
           {destinos.length === 0 ? (
             <div className="rounded-xl border border-zinc-700 p-6">
               No se han encontrado destinos compatibles.
-              {resultado.modo_preferencias === "estricto" ? "Revisa los criterios activos o elige la búsqueda flexible." : "Revisa el presupuesto, el idioma o el área académica seleccionada."}
+              {" Revisa el presupuesto, el idioma o el área académica seleccionada."}
             </div>
           ) : (
             <>
+              {(perfil || resultado.accesoCompleto) && <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+                <p className="text-zinc-400">Pulsa la estrella de cada universidad para guardarla en tus favoritos.</p>
+                <Link href="/erasmus/perfil" className="font-semibold text-amber-400 hover:underline">Ver mis favoritos{perfil ? ` (${perfil.favoritos.length})` : ""}</Link>
+              </div>}
+              {mensajePerfil && <p role="status" className="text-sm text-emerald-400">{mensajePerfil}</p>}
+              {errorPerfil && <p role="alert" className="text-sm text-amber-400">{errorPerfil}</p>}
               <div className="grid gap-5 md:grid-cols-3">
                 {destinos.map((destino, indice) => {
                   const clave =
@@ -546,6 +645,7 @@ export default function ErasmusPage() {
 
                   const seleccionado =
                     destinoElegido === clave;
+                  const favorito = perfil?.favoritos.some(f => claveFavorito(f) === claveFavorito(destino)) ?? false;
 
                   return (
                     <article
@@ -555,9 +655,19 @@ export default function ErasmusPage() {
                         : "border-zinc-700"
                         }`}
                     >
-                      <span aria-hidden="true" className="h-1 w-12 rounded-full" style={{backgroundColor: colorAlternativa(indice)}} />
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span aria-hidden="true" className="h-1 w-12 rounded-full" style={{backgroundColor: colorAlternativa(indice)}} />
+                        {perfil || resultado.accesoCompleto ? (
+                          <button type="button" aria-pressed={favorito} title={favorito ? "Quitar de mis favoritos" : "Guardar en mis favoritos"}
+                            disabled={guardandoPerfil} onClick={() => guardarEnPerfil({ accion: "favorito", destino: { universidad: destino.universidad, pais: destino.pais, ciudad: destino.ciudad }, guardar: !favorito }, favorito ? "Destino retirado de favoritos." : "Destino guardado en favoritos.")}
+                            className={`inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-xs font-semibold text-amber-400 transition hover:bg-amber-500/15 disabled:opacity-40 ${favorito ? "border-amber-400 bg-amber-500/10" : "border-amber-500/50"}`}>
+                            <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill={favorito ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg>
+                            {favorito ? "Favorito guardado" : "Guardar favorito"}
+                          </button>
+                        ) : <Link href="/login" className="inline-flex items-center gap-1 rounded-lg border border-zinc-600 px-3 py-2 text-xs text-zinc-400 hover:text-amber-400" title="Inicia sesión para guardar destinos"><span aria-hidden="true" className="text-lg">☆</span> Inicia sesión para guardar</Link>}
+                      </div>
                       <p className="mt-2 text-sm text-zinc-500">
-                        {destino.pais}
+                        {destino.ciudad ? `${destino.ciudad} · ` : ""}{destino.pais}
                       </p>
 
                       <h3 className="mt-2 text-xl font-bold">
@@ -568,6 +678,10 @@ export default function ErasmusPage() {
                         <div className="flex justify-between gap-3">
                           <dt className="text-zinc-400">Inglés requerido</dt>
                           <dd className="font-semibold">{destino.nivelRequerido}</dd>
+                        </div>
+                        <div className="flex justify-between gap-3">
+                          <dt className="text-zinc-400">Plazas ofertadas</dt>
+                          <dd className="font-semibold tabular-nums">{destino.plazasNumericas ?? "Sin dato"}</dd>
                         </div>
                         <div className="flex justify-between gap-3">
                           <dt className="text-zinc-400">Coste mensual estimado</dt>
@@ -595,8 +709,21 @@ export default function ErasmusPage() {
                 })}
               </div>
 
-              <PlazasErasmus destinos={destinos} />
+              {destinosCompletos && <PlazasErasmus destinos={destinosCompletos} />}
               <MapaEuropaErasmus destinos={destinos} />
+
+              {perfil && resultado.accesoCompleto && filtrosResultado && <div className="space-y-3 rounded-xl border border-zinc-700 p-5">
+                <h3 className="font-semibold">Guarda tu comparación Erasmus</h3>
+                <p className="text-sm text-zinc-400">Conserva las alternativas y sus datos en tu perfil. Se guardarán los criterios usados en esta búsqueda; no los cambios del formulario que aún no hayas aplicado.</p>
+                {fechaComparacion && <p className="text-sm text-emerald-400">Comparación guardada: {new Date(fechaComparacion).toLocaleString("es-ES")}</p>}
+                <div className="flex flex-wrap gap-3">
+                  <button type="button" disabled={guardandoPerfil || cargando} onClick={() => guardarEnPerfil({ accion: "comparacion", filtros: filtrosResultado }, "Comparación guardada en Mi Erasmus.")}
+                    className="rounded-xl bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 disabled:opacity-40">{guardandoPerfil ? "Guardando..." : "Guardar comparación"}</button>
+                  <Link href="/erasmus/perfil" className="rounded-xl border border-zinc-600 px-4 py-2 text-sm font-semibold hover:bg-zinc-800">Ver Mi Erasmus</Link>
+                </div>
+                {mensajePerfil && <p role="status" className="text-sm text-emerald-400">{mensajePerfil}</p>}
+                {errorPerfil && <p role="alert" className="text-sm text-amber-400">{errorPerfil}</p>}
+              </div>}
 
               {destinoElegido && (
                 <div className="rounded-xl border border-emerald-700 p-5">
@@ -618,16 +745,31 @@ export default function ErasmusPage() {
                 </div>
               )}
 
+              {destinosCompletos ? <>
               <div className="space-y-3">
                 <h2 className="text-2xl font-semibold">4. Comparación visual</h2>
                 <p className="text-sm text-zinc-400">Los nombres y colores identifican los mismos destinos en todas las gráficas, sin establecer un ranking.</p>
               </div>
-              <ClimaErasmus destinos={destinos} />
-              <CosteErasmusChart destinos={destinos} presupuesto={resultado.presupuesto} modo={resultado.modo_presupuesto} />
-              <RadaresErasmus destinos={destinos} />
-              <ViviendaErasmus destinos={destinos} />
-              <VidaErasmusChart destinos={destinos} />
-              <SeguridadErasmus destinos={destinos} />
+              <ClimaErasmus destinos={destinosCompletos} />
+              <CosteErasmusChart destinos={destinosCompletos} presupuesto={resultado.presupuesto} modo={resultado.modo_presupuesto} />
+              <RadaresErasmus destinos={destinosCompletos} />
+              <ViviendaErasmus destinos={destinosCompletos} />
+              <VidaErasmusChart destinos={destinosCompletos} />
+              <SeguridadErasmus destinos={destinosCompletos} />
+              </> : (
+                <section className="space-y-5 rounded-2xl border border-sky-500/40 bg-zinc-900/50 p-6 text-center sm:p-8" aria-labelledby="erasmus-acceso">
+                  <div aria-hidden="true" className="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-sky-500/40 bg-sky-500/10 text-sky-300">
+                    <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+                  </div>
+                  <h2 id="erasmus-acceso" className="text-2xl font-semibold">Descubre todo sobre tus destinos Erasmus</h2>
+                  <p className="mx-auto max-w-2xl text-sm leading-relaxed text-zinc-300">¿Quieres más información? Crea una cuenta o inicia sesión para acceder a la comparación completa de tus alternativas: gastos mensuales, clima, transporte, vivienda, vida Erasmus y análisis del entorno universitario. También podrás guardar tus preferencias, comparaciones y destinos favoritos.</p>
+                  <div className="flex flex-wrap justify-center gap-3">
+                    <Link href="/registro" className="rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700">Crear cuenta</Link>
+                    <Link href="/login" className="rounded-xl border border-zinc-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-zinc-800">Iniciar sesión</Link>
+                  </div>
+                  <p className="text-xs text-zinc-400">Una vez dentro, vuelve a Erasmus y genera tus alternativas para acceder a todos los datos.</p>
+                </section>
+              )}
             </>
           )}
         </section>

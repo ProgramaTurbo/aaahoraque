@@ -8,16 +8,18 @@ export function ciudadesPais(ciudades:CiudadGeo[],pais:string){const iso=PAISES[
 export function buscarCiudades(ciudades:CiudadGeo[],texto:string):CiudadGeo[]{const q=normalizarGeo(texto);if(q.length<2)return [];return ciudades.map(c=>({c,score:nombres(c).some(n=>n===q)?2:nombres(c).some(n=>n.startsWith(q))?1:0})).filter(x=>x.score).sort((a,b)=>b.score-a.score||b.c[5]-a.c[5]).slice(0,12).map(x=>x.c);}
 export function sugerirCiudad(ciudades:CiudadGeo[],ciudad:string|null,universidad:string):CiudadGeo|null{
  if(ciudad){const opciones=ciudad.split('/').map(normalizarGeo);const matches=ciudades.filter(c=>nombres(c).some(n=>opciones.includes(n)));if(matches.length===1)return matches[0];if(matches.length>1)return null;}
- // Solo sugerencia: el usuario confirma. Se prefiere el nombre coincidente mas largo.
+ // Referencia urbana del escenario; no representa la ubicación de la universidad.
+ // Se prefiere el nombre coincidente más largo y se rechazan ambigüedades.
  const uni=` ${normalizarGeo(universidad)} `;
  const scores=ciudades.map(c=>({c,score:Math.max(0,...nombres(c).filter(n=>n.length>=5&&uni.includes(` ${n} `)).map(n=>n.length))})).filter(x=>x.score).sort((a,b)=>b.score-a.score);
  return scores.length&&(!scores[1]||scores[0].score>scores[1].score)?scores[0].c:null;
 }
 
-// Nueve poligonos contiguos, irregulares, sobre un area central de ~4.8 km.
-// Son celdas arbitrarias del escenario, no distritos ni barrios.
+// Nueve polígonos ficticios, contiguos e irregulares, sobre unos 13,5 km.
+// Escala fija de demostración: no depende de la universidad ni de sus preferencias.
+// Mantienen el centro urbano de referencia; no son límites de barrios reales.
 export function poligonoSector(lat:number,lon:number,fila:number,col:number):[number,number][]{
- const dlat=1.6/111.32,dlon=1.6/(111.32*Math.max(.1,Math.cos(lat*Math.PI/180)));
+ const dlat=4.5/111.32,dlon=4.5/(111.32*Math.max(.1,Math.cos(lat*Math.PI/180)));
  function v(r:number,c:number):[number,number]{const dy=Math.sin(r*19+c*7)*.23;const dx=Math.cos(r*13+c*11)*.23;return [lat+(1.5-r+dy)*dlat,lon+(c-1.5+dx)*dlon];}
  return [v(fila,col),v(fila,col+1),v(fila+1,col+1),v(fila+1,col)];
 }
