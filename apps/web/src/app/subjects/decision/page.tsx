@@ -42,24 +42,23 @@ export default async function DecisionPage({ searchParams }: { searchParams: Sea
   ]);
   const [evidence, history] = await Promise.all([getOfficialEvidence(plan.id, subjects), getObservatoryHistory(plan.id)]);
 
-  return <div className="bg-textured min-h-screen">
-    <div className="mx-auto max-w-[1500px] space-y-6 px-5 py-8 md:px-9 md:py-12">
-      <nav aria-label="Contexto del plan" className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-subjects">
+  return <div className="min-h-screen">
+    <div className="mx-auto max-w-[1550px] space-y-3 px-3 py-4 sm:px-6 lg:px-9 lg:py-5">
+      <nav aria-label="Contexto del plan" className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-semibold text-subjects">
         <Link href="/panel">← Mi panel</Link>
         <Link href={subjectsPlanPath(plan, "expediente")}>Editar expediente</Link>
         <Link href={subjectsPlanPath(plan, "preferencias")}>Editar prioridades del plan</Link>
       </nav>
-      <header className="relative overflow-hidden border border-border bg-bg-card px-5 py-6 sm:px-8 sm:py-8">
-        <div aria-hidden="true" className="pointer-events-none absolute -right-12 -top-20 h-60 w-60 rounded-full bg-subjects/10 blur-3xl" />
-        <h1 className="font-display text-4xl md:text-6xl">Mi ayuda a la <span className="text-subjects">decisión</span></h1>
-        <p className="mt-3 text-sm text-[var(--color-fg-dim)]">{[plan.degreeName, plan.universityName, plan.name === plan.degreeName ? null : plan.name].filter(Boolean).join(" · ")}</p>
+      <header className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+        <h1 className="font-display text-2xl tracking-tight sm:text-3xl">Mi ayuda a la decisión</h1>
+        <p className="text-sm text-fg-dim">{plan.universityName}</p>
       </header>
       <DecisionWorkspace key={`${plan.id}:${tab}:${scenarioId ?? ""}:${subjectId ?? ""}`}
-        planId={plan.id} totalCredits={Number(plan.totalEcts)} initialTab={tab} scenarioId={scenarioId} subjectId={subjectId}
+        planId={plan.id} planLabel={[plan.degreeName, plan.name === plan.degreeName ? null : plan.name].filter(Boolean).join(" · ")} totalCredits={Number(plan.totalEcts)} initialTab={tab} scenarioId={scenarioId} subjectId={subjectId}
         subjects={subjects.map(({ id, name, code, ects, year, semester, type, knownUnavailable, sourceUrl }) =>
           ({ id, name, code, ects, year, semester, type, knownUnavailable, sourceUrl: safeSourceUrl(sourceUrl) }))}
-        progress={progress} decisions={decisions.map(({ id, kind, name, period, target, subjectIds, version, preferences }) =>
-          ({ id, kind, name, period, target, subjectIds, version, preferences }))}
+        progress={progress} decisions={decisions.map(({ id, kind, name, period, target, subjectIds, version, preferences, updatedAt }) =>
+          ({ id, kind, name, period, target, subjectIds, version, preferences, updatedAt: updatedAt.toISOString() }))}
         evidence={evidence} history={history} favorites={favorites} />
     </div>
   </div>;

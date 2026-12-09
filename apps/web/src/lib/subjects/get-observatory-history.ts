@@ -8,7 +8,7 @@ import { plan716, safeSourceUrl } from "./student-decisions";
 
 const statKeys = [
   "n", "graded", "passed", "absent", "gradeSum", "gradeSquares", "low", "pass", "merit", "high",
-  "hours", "difficulty", "difficultyN", "satisfaction", "satisfactionN", "again", "againN",
+  "hours", "hoursN", "difficulty", "difficultyN", "satisfaction", "satisfactionN", "again", "againN",
 ] as const satisfies readonly (keyof SampleStats)[];
 
 const loadHistory = unstable_cache(async (planId: string): Promise<ObservatoryHistory> => {
@@ -40,7 +40,7 @@ const loadHistory = unstable_cache(async (planId: string): Promise<ObservatoryHi
         count(*) FILTER (WHERE r.grade >= 5 AND r.grade < 7) AS pass,
         count(*) FILTER (WHERE r.grade >= 7 AND r.grade < 9) AS merit,
         count(*) FILTER (WHERE r.grade >= 9) AS high,
-        sum(r.weekly_hours) AS hours, sum(r.perceived_difficulty) AS difficulty,
+        sum(r.weekly_hours) AS hours, count(r.weekly_hours) AS "hoursN", sum(r.perceived_difficulty) AS difficulty,
         count(r.perceived_difficulty) AS "difficultyN",
         sum(r.satisfaction) AS satisfaction, count(r.satisfaction) AS "satisfactionN",
         count(*) FILTER (WHERE r.choose_again) AS again, count(r.choose_again) AS "againN"
@@ -74,7 +74,7 @@ const loadHistory = unstable_cache(async (planId: string): Promise<ObservatoryHi
       return sourceUrl ? [{ subjectId: String(row.subject_id), name: String(row.name), sourceUrl, course: String(row.source_course) }] : [];
     }),
   };
-}, ["private-subject-observatory-aggregates-v1"], { revalidate: 300 });
+}, ["private-subject-observatory-aggregates-v2"], { revalidate: 300 });
 
 export async function getObservatoryHistory(planId: string) {
   if (planId !== plan716) return emptyHistory;
