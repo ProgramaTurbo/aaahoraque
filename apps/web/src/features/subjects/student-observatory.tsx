@@ -9,19 +9,20 @@ import {
 } from "@/lib/subjects/decision";
 import type { ObservatoryHistory } from "@/lib/subjects/observatory-history";
 import type { SubjectPreferenceField } from "@/lib/subjects/progress";
-import { Experience, Results } from "./observatory/performance";
+import { Experience } from "./observatory/performance";
+import { Results } from "./observatory/results";
 import { Effort, Formation, Organization } from "./observatory/planning";
 import { Relations } from "./observatory/relations";
-import { ActionIcon, Empty, fmt, InspectionProvider, SelectField, Source, SubjectButton, SubjectMark, useInspection } from "./observatory/ui";
+import { ActionIcon, Empty, fmt, InspectionProvider, SelectField, SubjectButton, SubjectMark, useInspection } from "./observatory/ui";
 import styles from "./observatory/observatory.module.css";
 
 const sections = {
-  resultados: { title: "Resultados", question: "¿Cómo se comparan los resultados académicos?", source: "Resultados oficiales", kind: "official" },
-  experiencias: { title: "Experiencias", question: "¿Qué valoraciones y motivos distinguen a cada asignatura?", source: "Muestra simulada", kind: "sample" },
-  esfuerzo: { title: "Esfuerzo", question: "¿Cuánto tiempo requiere cada alternativa y cómo se evalúa?", source: "Guías docentes", kind: "guide" },
-  organizacion: { title: "Organización", question: "¿Cómo encajan las alternativas en tu plan y en tu borrador?", source: "Catálogo y expediente", kind: "personal" },
-  formacion: { title: "Formación", question: "¿Qué contenidos comparten las alternativas y qué aporta cada una?", source: "Guías docentes", kind: "guide" },
-  relaciones: { title: "Relaciones", question: "¿Qué compromisos y vínculos hay entre las alternativas?", source: "Menciones y guías", kind: "official" },
+  resultados: { title: "Resultados", question: "¿Cómo se comparan los resultados académicos?" },
+  experiencias: { title: "Experiencias", question: "¿Qué valoraciones y motivos distinguen a cada asignatura?" },
+  esfuerzo: { title: "Esfuerzo", question: "¿Cuánto tiempo requiere cada alternativa y cómo se evalúa?" },
+  organizacion: { title: "Organización", question: "¿Cómo encajan las alternativas en tu plan y en tu borrador?" },
+  formacion: { title: "Formación", question: "¿Qué contenidos comparten las alternativas y qué aporta cada una?" },
+  relaciones: { title: "Relaciones", question: "¿Qué compromisos y vínculos hay entre las alternativas?" },
 } as const;
 type Section = keyof typeof sections;
 
@@ -182,7 +183,6 @@ function Workspace({ planLabel, subjects, totalCredits, completed, evidence, his
           <span className={styles.contextCount}>{selected.length ? `${selected.length} en comparación` : `${visible.length} del catálogo`} · {fmt(selectionCredits(visible))} ECTS</span>
         </div>
         <div className={styles.tools}>
-          <span className={styles.contextMode}><Source kind={sections[section].kind}>{sections[section].source}</Source></span>
           <button ref={catalogToggle} type="button" className={styles.button} data-primary aria-expanded={catalogOpen} aria-controls="observatory-catalog"
             onClick={() => setCatalogOpen(!catalogOpen)}><ActionIcon name="sliders" /> Selección y filtros</button>
           <button type="button" className={styles.button} aria-expanded={detailOpen} aria-controls="observatory-subject"
@@ -207,8 +207,7 @@ function Workspace({ planLabel, subjects, totalCredits, completed, evidence, his
         {canUseHistory && <div className={styles.historyControls}>
           {historyCourses.length > 0 && <SelectField label="Curso académico de los datos" value={course}
             options={[["all", "Vista general"], ...historyCourses.map((value) => [value, value] as const)]} onChange={setCourse} />}
-          {sampleAvailable && <label className={styles.check}><input type="checkbox" checked={showSample} onChange={(event) => sampleToggle(event.target.checked)} /> Ver datos simulados</label>}
-          {canUseHistory && showSample && <Source kind="sample">Simulado</Source>}
+          {sampleAvailable && <label className={styles.check}><input type="checkbox" checked={showSample} onChange={(event) => sampleToggle(event.target.checked)} /> {section === "resultados" ? "Incluir estimaciones" : "Ver datos simulados"}</label>}
         </div>}
       </div>
       <div id="observatory-catalog" hidden={!catalogOpen} onKeyDown={(event) => {
@@ -293,7 +292,7 @@ function Workspace({ planLabel, subjects, totalCredits, completed, evidence, his
             <p>La prioridad principal determina la vista inicial. Las métricas conservan sus unidades.</p>
           </details>}
         </header>
-        {key === "resultados" && <Results rows={rows} officialCourse={officialCourse} sampleCourse={course} showSample={showSample} />}
+        {key === "resultados" && <Results rows={rows} course={course} showSample={showSample} />}
         {key === "experiencias" && <Experience rows={rows} history={history} sampleCourse={course} enabled={showSample} />}
         {key === "esfuerzo" && <Effort rows={rows} selectedIds={selectedIds} sampleCourse={course} showSample={showSample} period={draft.period} />}
         {key === "organizacion" && <Organization rows={rows} draftItems={draftItems} draft={draft} completed={completed} earned={earned}

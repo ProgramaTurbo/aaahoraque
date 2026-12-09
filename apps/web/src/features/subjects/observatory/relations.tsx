@@ -6,6 +6,7 @@ import type { DecisionSubject } from "@/lib/subjects/decision";
 import type { ObservatoryHistory } from "@/lib/subjects/observatory-history";
 import { guideWords, lexicalSimilarity, subjectColor } from "@/lib/subjects/observatory-visual-model";
 import { Comparison, Empty, ExportCsv, fmt, Metric, Panel, SelectField, Source, SubjectButton, subjectLabel, useInspection, type Column } from "./ui";
+import { DetailTable } from "./detail-table";
 import styles from "./observatory.module.css";
 
 const dimensions = {
@@ -44,7 +45,7 @@ function Scatter({ rows, sampleCourse }: { rows: ComparisonRow[]; sampleCourse: 
     ?? pointGroups.find(({ key }) => key === locked);
 
   return <Panel title="Compromisos entre indicadores" note="Cada marca compara dos medidas simuladas de la misma asignatura."
-    meta={<Source kind="sample">Simulado</Source>}>
+    meta={<Source>Simulado</Source>}>
     <div className={styles.body}>
       <SelectField label="Variables del diagrama" value={String(dimension)}
         options={pairs.map(([x, y], i) => [String(i), `${dimensions[x].label} y ${dimensions[y].label.toLowerCase()}`])}
@@ -109,6 +110,11 @@ function Scatter({ rows, sampleCourse }: { rows: ComparisonRow[]; sampleCourse: 
       </>}
       <p className={styles.meta}>{sampleCourse === "all" ? "Todos los cursos" : sampleCourse} · {rows.length - pointGroups.reduce((count, group) => count + group.points.length, 0)} sin pareja de valores. La posición representa una asociación descriptiva.</p>
     </div>
+    {pointGroups.length > 0 && <DetailTable title="Ver coordenadas y observaciones"
+      columns={["Asignatura", { label: axisLabel(xAxis), kind: "number" }, "n horizontal",
+        { label: axisLabel(yAxis), kind: "number" }, "n vertical", "Curso", "Procedencia"]}
+      rows={() => pointGroups.flatMap(({ points }) => points.map(({ row, x, y }) =>
+        [row.item.name, x, xAxis.n(row), y, yAxis.n(row), sampleCourse === "all" ? "Todos los cursos" : sampleCourse, "Estimación simulada"]))} />}
   </Panel>;
 }
 
@@ -148,7 +154,7 @@ function Membership({ subjects, mentions }: { subjects: DecisionSubject[]; menti
   const sources = [...new Map(evidence.map((entry) => [`${entry.name}:${entry.sourceUrl}:${entry.course}`, entry])).values()];
 
   return <Panel title="Asignaturas y menciones" note="Pertenencia documentada en el catálogo, con el curso y enlace de cada relación."
-    meta={<Source kind="official">Oficial</Source>}>
+    meta={<Source>Oficial</Source>}>
     {!names.length ? <Empty>Sin relaciones de mención documentadas para las asignaturas en vista.</Empty> : <div className={styles.body}>
       <div className={styles.tools}>
         <SelectField label="Mención en la red" value={filter} options={[["", "Todas"], ...names.map((name) => [name, name] as const)]} onChange={(value) => { setMentionFilter(value); setPinnedMention(""); }} />
@@ -211,6 +217,12 @@ function Membership({ subjects, mentions }: { subjects: DecisionSubject[]; menti
         <p className={styles.meta}>{subjects.length - subjectMentions.size} sin pertenencia documentada entre las asignaturas en vista.</p>
       </div>
     </div>}
+    {connected.length > 0 && <DetailTable title="Ver las asignaturas de cada mención"
+      columns={["Asignatura", "Código", "Mención", "Curso", { label: "Fuente", kind: "link" }]}
+      rows={() => connected.flatMap((item) => visibleNames.flatMap((name) => {
+        const entry = subjectMentions.get(item.id)?.get(name);
+        return entry ? [[item.name, item.code, name, entry.course, entry.sourceUrl]] : [];
+      }))} />}
   </Panel>;
 }
 
@@ -312,6 +324,13 @@ function Similarity({ rows }: { rows: ComparisonRow[] }) {
         <p className={styles.meta}>Para equivalencia académica, consulta los contenidos y el procedimiento oficial de reconocimiento.</p>
       </div>
     </>}
+    {rows.length > 1 && <DetailTable title="Ver el detalle de similitud por pareja"
+      columns={["Asignatura A", "Asignatura B", { label: "Jaccard", kind: "percent" }, "Palabras compartidas", "Palabras distintas",
+        { label: "Guía A", kind: "link" }, { label: "Guía B", kind: "link" }]}
+      rows={() => ordered.flatMap((left, i) => ordered.slice(i + 1).map((right) => {
+        const pair = data.matrix.get(left.item.id)?.get(right.item.id);
+        return [left.item.name, right.item.name, pair?.value, pair?.common.length, pair?.union, left.proof?.guide?.sourceUrl, right.proof?.guide?.sourceUrl];
+      }))} />}
   </Panel>;
 }
 
@@ -334,7 +353,7 @@ export function Relations({ rows, history, showSample, sampleCourse }: {
       <Comparison title={showSample ? "Perfil comparativo de la muestra" : "Vínculos y evidencia disponible"}
         note={showSample ? "Medias y muestras por dimensión." : "Pertenencia oficial y temarios disponibles por asignatura."}
         rows={rows} columns={showSample ? metrics : evidence} provenance={showSample ? "Simulado" : "Catálogo y guías docentes"}
-        meta={<Source kind={showSample ? "sample" : "official"}>{showSample ? "Simulado" : "Oficial"}</Source>}
+        meta={<Source>{showSample ? "Simulado" : "Oficial"}</Source>}
         extraFields={showSample ? ["Periodo", ...Object.values(dimensions).map(({ label }) => `n · ${label}`)] : ["Guía"]}
         extraValues={(row) => showSample ? [sampleCourse, ...Object.values(dimensions).map(({ n }) => n(row))] : [row.proof?.guide?.sourceUrl]} />
       {showSample && <Scatter rows={rows} sampleCourse={sampleCourse} />}

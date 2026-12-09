@@ -64,8 +64,8 @@ export function ActionIcon({ name }: { name: "sliders" | "download" | "plus" | "
   return <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">{<path d={paths[name]} />}</svg>;
 }
 
-export function Source({ kind, children }: { kind: "official" | "sample" | "guide" | "personal"; children: ReactNode }) {
-  return <span className={styles.source} data-kind={kind}>{children}</span>;
+export function Source({ children }: { children: ReactNode }) {
+  return <span className={styles.source}>{children}</span>;
 }
 
 export function Empty({ children }: { children: ReactNode }) {

@@ -4,8 +4,8 @@ import { useMemo, useState, type CSSProperties, type ReactNode } from "react";
 import { semesterName, subjectTypes, type Period } from "@/lib/subjects/decision";
 import { topics, technologies } from "@/lib/subjects/guide-signals";
 import { coincidentPoints } from "@/lib/subjects/observatory-comparison";
-import { compositionDifference, dominance, numericalDifference, planLoad, rowsForPeriod, signed, summarizePlan, validTarget,
-  type DominanceCriterion, type PlanningRow, type SavedDecision, type Semester } from "@/lib/subjects/semester-analysis";
+import { compositionDifference, numericalDifference, planLoad, rowsForPeriod, signed, summarizePlan, validTarget,
+  type PlanningRow, type SavedDecision, type Semester } from "@/lib/subjects/semester-analysis";
 import { subjectColor } from "@/lib/subjects/observatory-visual-model";
 import { preferenceLabels, subjectPreferenceFields } from "@/lib/subjects/progress";
 import { Empty, ExportCsv, fmt, format, Heat, Panel, SelectField, Source, SubjectMark, useInspection } from "../observatory/ui";
@@ -160,7 +160,7 @@ function Tradeoffs({ rows, semester, theme }: { rows: Alternative[]; semester: S
   const ticks = (axis: typeof x) => Array.from({ length: 5 }, (_, i) => axis.min + (axis.max - axis.min) * i / 4);
 
   return <Panel title="Compromisos" note="Cada punto representa un escenario. Pulsa para fijar sus valores."
-    meta={<Source kind={mode === "theme" ? "guide" : "sample"}>{mode === "theme" ? "Guías y simulación" : "Con simulación"}</Source>}>
+    meta={<Source>{mode === "theme" ? "Guías y simulación" : "Con simulación"}</Source>}>
     <div className={ui.body}>
       <SelectField label="Variables del diagrama" value={mode} options={chartModes} onChange={(value) => { setMode(value); setGroup(undefined); setHover(undefined); setDismissed(undefined); }} />
       {!points.length ? <p className={ui.meta}>{mode === "theme" && !theme ? "Elige un interés formativo en las opciones de análisis."
@@ -241,39 +241,6 @@ function Priorities({ rows }: { rows: Alternative[] }) {
           {rows.map(({ scenario }) => <td data-numeric key={scenario.id}>{format(scenario.preferences?.[key], "/10")}</td>)}
         </tr>)}</tbody>
       </table>
-    </div>
-  </Panel>;
-}
-
-function Pareto({ rows, target, semester, theme }: { rows: Alternative[]; target: number; semester: Semester; theme: string }) {
-  const [directions, setDirections] = useState<Record<string, string>>({});
-  const choices: { id: string; label: string; unit: string; value: (row: Alternative) => number | null }[] = [
-    { id: "gap", label: "Distancia al objetivo de créditos", unit: " ECTS", value: ({ total }) => total.count && validTarget(target) ? Math.abs(total.credits - target) : null },
-    { id: "work", label: `Dedicación S${semester}`, unit: " h/sem", value: (row) => row.load[semester].full ? row.load[semester].hours : null },
-    { id: "difficulty", label: "Dificultad percibida", unit: "/5", value: ({ total }) => total.sample.coveredDifficulty === total.count ? total.sample.difficulty : null },
-    { id: "satisfaction", label: "Satisfacción", unit: "/5", value: ({ total }) => total.sample.coveredSatisfaction === total.count ? total.sample.satisfaction : null },
-    { id: "theme", label: "Cobertura del interés formativo", unit: "%", value: (row) => theme && row.total.docs.covered === row.total.count ? themeShare(row, theme) : null },
-  ];
-  const criteria = choices.flatMap((choice): (DominanceCriterion<Alternative> & { unit: string })[] => {
-    const direction = directions[choice.id];
-    return direction === "min" || direction === "max" ? [{ ...choice, direction }] : [];
-  });
-  const result = dominance(rows, criteria);
-  return <Panel title="Dominancia de Pareto" note="Una alternativa domina a otra si iguala o mejora todos los criterios activados y mejora al menos uno.">
-    <div className={ui.body}>
-      <details>
-        <summary>Elegir los criterios y su dirección</summary>
-        <div className={`${styles.filterGrid} mt-2`}>{choices.map((choice) => <SelectField key={choice.id} label={choice.label} value={directions[choice.id] ?? ""}
-          options={choice.id === "gap" ? [["", "Excluir"], ["min", "Más cerca del objetivo"]] : [["", "Excluir"], ["min", "Minimizar"], ["max", "Maximizar"]]}
-          onChange={(value) => setDirections((current) => ({ ...current, [choice.id]: value }))} />)}</div>
-      </details>
-      {!result.length ? <p className={ui.meta}>Activa dos o más criterios para evaluar estas alternativas.</p> :
-        <ul className={styles.statusList}>{result.map(({ option, missing, by }) => <li key={option.scenario.id}>
-          <strong>{scenarioName(option.scenario)} · {missing ? "Datos insuficientes" : by.length ? "Dominada en los criterios activos" : "Sin dominancia observada"}</strong>
-          {by.length > 0 && <ul>{by.map((winner) => <li key={winner.scenario.id}><small>{scenarioName(winner.scenario)} · {criteria.map((criterion) =>
-            `${criterion.label}: ${format(criterion.value(option), criterion.unit)} → ${format(criterion.value(winner), criterion.unit)}`).join(" · ")}</small></li>)}</ul>}
-          {missing && <small>{criteria.filter(({ value }) => value(option) === null).map(({ label }) => label).join(" · ")}</small>}
-        </li>)}</ul>}
     </div>
   </Panel>;
 }
@@ -384,7 +351,7 @@ export function ScenarioAnalysis({ picks, completed, courses, course, onCourse, 
         <summary>Filtros y variables del análisis</summary>
         <p className={ui.meta}>Los filtros y objetivos se aplican a esta comparación.</p>
         <div className={`${styles.analysisBar} pb-2`}>
-          {period === "annual" && <SelectField label="Semestre de la dispersión y Pareto" value={semester} onChange={(value) => setSemester(value === "2" ? "2" : "1")}
+          {period === "annual" && <SelectField label="Semestre de la dispersión" value={semester} onChange={(value) => setSemester(value === "2" ? "2" : "1")}
             options={[["1", "Primer semestre"], ["2", "Segundo semestre"]]} />}
           <SelectField label="Curso del plan" value={year} onChange={setYear} options={[["all", "Todos"], ...years.map((item) =>
             [String(item ?? "unknown"), item === null ? "Sin confirmar" : `${item}.º curso`] as const)]} />
@@ -394,7 +361,7 @@ export function ScenarioAnalysis({ picks, completed, courses, course, onCourse, 
       </details>
     </section>
     <div className={ui.tools} aria-label="Vistas de la comparación">
-      {[["criteria", "Indicadores"], ["composition", "Composición"], ["training", "Formación y preferencias"], ["efficiency", "Dominancia"]].map(([value, name]) =>
+      {[["criteria", "Indicadores"], ["composition", "Composición"], ["training", "Formación y preferencias"]].map(([value, name]) =>
         <button type="button" className={ui.button} key={value} aria-pressed={view === value} onClick={() => setView(value)}>{name}</button>)}
     </div>
     {view === "criteria" && <div className={`${ui.split} ${styles.comparison}`}>
@@ -416,6 +383,5 @@ export function ScenarioAnalysis({ picks, completed, courses, course, onCourse, 
     </div>}
     {view === "composition" && <Membership rows={alternatives} reference={reference} onObservatory={onObservatory} />}
     {view === "training" && <div className={`${ui.split} ${ui.equal}`}><DocumentationMatrix rows={alternatives} /><Priorities rows={alternatives} /></div>}
-    {view === "efficiency" && <Pareto rows={alternatives} semester={effectiveSemester} target={targetValue} theme={theme} />}
   </>;
 }

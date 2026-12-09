@@ -9,7 +9,7 @@ const hook = registerHooks({
     return next(localModel ? `${specifier}.ts` : specifier, context);
   },
 });
-const { compositionDifference, dominance, planLoad, planningRows, rowsForPeriod, summarizePlan } = await import("./semester-analysis.ts");
+const { compositionDifference, planLoad, planningRows, rowsForPeriod, summarizePlan } = await import("./semester-analysis.ts");
 hook.deregister();
 
 const subject = (id, semester, ects = 6) => ({
@@ -81,14 +81,4 @@ test("the visible semester keeps annual assignments while membership uses subjec
   assert.equal(difference.sharedCredits, 3);
   assert.deepEqual(difference.added.map(({item})=>item.id), ["second"]);
   assert.deepEqual(difference.removed.map(({item})=>item.id), ["first"]);
-});
-
-test("Pareto respects explicit directions and excludes incomplete scenarios", () => {
-  const a = {name:"A",time:5,coverage:9}, b = {name:"B",time:7,coverage:9};
-  const c = {name:"C",time:4,coverage:4}, d = {name:"D",time:null,coverage:10};
-  const values = dominance([a,b,c,d], [
-    {label:"Time",direction:"min",value:(option)=>option.time},
-    {label:"Coverage",direction:"max",value:(option)=>option.coverage},
-  ]);
-  assert.deepEqual(values.map(({missing,by})=>[missing,by.map(({name})=>name)]), [[false,[]],[false,["A"]],[false,[]],[true,[]]]);
 });

@@ -145,7 +145,7 @@ function SemesterPlannerContent({ planLabel, draft, rows, completed, favorites, 
         <PlanSubjectPicker title="Asignaturas del borrador" rows={rows} plan={draft} completed={completed} favorites={favorites} pending={pending} onToggle={toggle}>
           <div className={`${ui.details} ${styles.actionFeedback}`} aria-live="polite">{effect || "Selecciona un nombre para abrir su ficha y consultar las fuentes."}</div>
         </PlanSubjectPicker>
-        {pick.length > 0 && <Panel title="Distribución académica" note="Periodos y tipos del catálogo." meta={<Source kind="official">Catálogo</Source>}>
+        {pick.length > 0 && <Panel title="Distribución académica" note="Periodos y tipos del catálogo." meta={<Source>Catálogo</Source>}>
           <div className={`${ui.body} ${ui.periodGrid}`}>{[...summary.periods.entries()].sort().map(([period, group]) => <section key={period} className={ui.group}>
             <h4>{semesterName(period === "unknown" ? null : period)}</h4><p className={ui.meta}>{fmt(group.credits)} ECTS · {group.count} asignaturas</p>
             <details><summary>Ver asignaturas</summary><ul>{pick.filter(({ item }) => academicPeriod(item) === period).map(({ item }) => <li key={item.id}><SubjectButton item={item} /></li>)}</ul></details>
@@ -154,7 +154,7 @@ function SemesterPlannerContent({ planLabel, draft, rows, completed, favorites, 
       </div>
       <div className={ui.stack}>
         <Panel title="Carga por semestre" note="Suma de medias simuladas de asignaturas simultáneas. Incluye las anuales en ambos semestres."
-          meta={<Source kind="sample">Simulado</Source>}>
+          meta={<Source>Simulado</Source>}>
           {pick.length ? <div className={ui.body}>{loads.map(([period, load]) => <CapacityBar key={period} load={load} budget={capacityBudget} name={semesterName(period)} />)}</div>
             : <Empty>Añade asignaturas para evaluar la carga semanal.</Empty>}
         </Panel>

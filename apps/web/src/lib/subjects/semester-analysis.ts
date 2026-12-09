@@ -127,20 +127,3 @@ export function compositionDifference(reference: PlanningRow[], alternative: Pla
     sharedCredits: selectionCredits(shared.map(({ item }) => item)),
   };
 }
-
-type Direction = "min" | "max";
-export type DominanceCriterion<T> = { label: string; direction: Direction; value: (option: T) => number | null };
-
-export function dominance<T>(options: T[], criteria: DominanceCriterion<T>[]) {
-  if (criteria.length < 2) return [];
-  const scores = options.map((option) => ({ option, values: criteria.map(({ value }) => value(option)) }));
-  return scores.flatMap((candidate) => {
-    if (candidate.values.some((value) => value === null)) return [{ option: candidate.option, missing: true, by: [] as T[] }];
-    const by = scores.filter((other) => {
-      if (other === candidate || other.values.some((value) => value === null)) return false;
-      const improvements = criteria.map(({ direction }, i) => (other.values[i]! - candidate.values[i]!) * (direction === "min" ? -1 : 1));
-      return improvements.every((delta) => delta >= -1e-8) && improvements.some((delta) => delta > 1e-8);
-    }).map(({ option }) => option);
-    return [{ option: candidate.option, missing: false, by }];
-  });
-}

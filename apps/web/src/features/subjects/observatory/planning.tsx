@@ -8,6 +8,7 @@ import { methods, topics, technologies, type Signal } from "@/lib/subjects/guide
 import { normalizeSearch } from "../catalog-search";
 import { GuideExtract } from "../observatory-charts";
 import { Comparison, Empty, fmt, Heat, Metric, Panel, SelectField, Source, SubjectButton, SubjectMark, useInspection, type Column } from "./ui";
+import { DetailTable } from "./detail-table";
 import styles from "./observatory.module.css";
 
 type Guide = NonNullable<OfficialEvidence["guide"]>;
@@ -44,12 +45,28 @@ function Extract({ text }: { text: string }) {
   </div>;
 }
 
+const guideSource = { label: "Guía", kind: "link" } as const;
+
+function GuideTable({ title, rows, signals, extract }: {
+  title: string; rows: ComparisonRow[]; signals: Signal[]; extract: (guide?: Guide | null) => string;
+}) {
+  return <DetailTable title={title} columns={["Asignatura", "Categoría", "Estado", "Coincidencia textual", "Curso", guideSource]}
+    rows={() => rows.flatMap(({ item, proof }) => {
+      const guide = proof?.guide;
+      const text = extract(guide);
+      return signals.map(({ name, pattern }) => {
+        const match = text.match(pattern);
+        return [item.name, name, signalText(text.trim() ? Boolean(match) : null), match?.[0], guide?.course, guide?.sourceUrl];
+      });
+    })} />;
+}
+
 function GuideInspector({ row, mode }: { row?: ComparisonRow; mode: "methods" | "formation" }) {
   const guide = row?.proof?.guide;
   const extracts = mode === "methods"
     ? [["Sistema de evaluación", guide?.assessment], ["Actividades de aprendizaje", guide?.activities]]
     : [["Temario", guide?.program], ["Resultados de aprendizaje", guide?.outcomes], ["Orientaciones de la guía", guide?.basic]];
-  return <Panel title={mode === "methods" ? "Evaluación y actividades" : "Guía de la asignatura"} meta={<Source kind="guide">Guía docente</Source>}>
+  return <Panel title={mode === "methods" ? "Evaluación y actividades" : "Guía de la asignatura"} meta={<Source>Guía docente</Source>}>
     {row ? <div className={styles.body}>
       <SubjectButton item={row.item} />
       {guide ? <>
@@ -71,7 +88,7 @@ function Workload({ selected, period, enabled }: { selected: ComparisonRow[]; pe
   const load = weeklyLoad(selected, semester, excluded, budget);
   const max = Math.max(1, load.hours, budget);
 
-  return <Panel title="Simulador de carga" meta={<Source kind="sample">Simulado</Source>}>
+  return <Panel title="Simulador de carga" meta={<Source>Simulado</Source>}>
     {!enabled ? <Empty>Activa los datos simulados para estimar la dedicación.</Empty> : !selected.length
       ? <Empty>Selecciona asignaturas en el catálogo para estimar su carga conjunta.</Empty> : <div className={styles.body}>
       <SelectField label="Semestre de la simulación" value={semester} options={[["1", "Primer semestre"], ["2", "Segundo semestre"]]}
@@ -103,6 +120,10 @@ function Workload({ selected, period, enabled }: { selected: ComparisonRow[]; pe
       </li>)}</ul>
       {!load.eligible.length && <p className={styles.meta}>No hay asignaturas seleccionadas para este semestre.</p>}
       <p className={styles.meta}>Suma de medias simuladas del semestre y las anuales. El periodo sin confirmar queda fuera. La simulación se aplica solo a esta vista.</p>
+      {load.eligible.length > 0 && <DetailTable title="Ver detalle de la carga semanal"
+        columns={["Asignatura", "Periodo", { label: "Horas semanales", kind: "number" }, "Observaciones", "Incluida", "Procedencia"]}
+        rows={() => load.eligible.map(({ item, hours, stats }) =>
+          [item.name, semesterName(item.semester), hours, stats.hoursN, excluded.has(item.id) ? "No" : "Sí", "Estimación simulada"])} />}
     </div>}
   </Panel>;
 }
@@ -127,19 +148,31 @@ export function Effort({ rows, selectedIds, sampleCourse, showSample, period }: 
   return <div className={styles.stack}>
     <div className={styles.split}>
       {showSample ? <Comparison title="Dedicación, dificultad y rendimiento" note="Medias calculadas sobre las respuestas válidas de cada medida."
-        rows={rows} columns={metrics} provenance="Simulado" meta={<Source kind="sample">Simulado</Source>}
+        rows={rows} columns={metrics} provenance="Simulado" meta={<Source>Simulado</Source>}
         extraFields={["Periodo", "n horas", "n dificultad", "n nota"]}
         extraValues={({ stats }) => [sampleCourse, stats.hoursN, stats.difficultyN, stats.graded]} /> :
         <Comparison title="Metodologías y evaluación" note="Menciones detectadas en evaluación y actividades." rows={rows} columns={[evaluation, ...documented]} provenance="Guías docentes"
-          meta={<Source kind="guide">Guía docente</Source>} extraFields={["Curso", "Fuente"]} extraValues={({ proof }) => [proof?.guide?.course, proof?.guide?.sourceUrl]} />}
+          meta={<Source>Guía docente</Source>} extraFields={["Curso", "Fuente"]} extraValues={({ proof }) => [proof?.guide?.course, proof?.guide?.sourceUrl]} />}
       <Workload selected={selected} period={period} enabled={showSample} />
     </div>
     <div className={styles.split}>
       {showSample ? <Comparison title="Metodologías y evaluación" note="Menciones detectadas en evaluación y actividades."
-        rows={rows} columns={[evaluation, ...documented]} provenance="Guías docentes" meta={<Source kind="guide">Guía docente</Source>}
+        rows={rows} columns={[evaluation, ...documented]} provenance="Guías docentes" meta={<Source>Guía docente</Source>}
         extraFields={["Curso", "Fuente"]} extraValues={({ proof }) => [proof?.guide?.course, proof?.guide?.sourceUrl]} /> : <GuideInspector row={focus} mode="methods" />}
       {showSample && <GuideInspector row={focus} mode="methods" />}
     </div>
+    <Panel title="Tablas de esfuerzo y docencia">
+      {showSample && <DetailTable title="Ver dedicación, dificultad y nota por asignatura"
+        columns={["Asignatura", "Curso", { label: "Horas / semana", kind: "number" }, "n dedicación",
+          { label: "Dificultad /5", kind: "number" }, "n dificultad", { label: "Nota media /10", kind: "number" }, "Calificaciones", "Procedencia"]}
+        rows={() => rows.filter(({ stats }) => stats.n > 0).map(({ item, hours, difficulty, grade, stats }) =>
+          [item.name, sampleCourse === "all" ? "Todos los cursos" : sampleCourse, hours, stats.hoursN, difficulty, stats.difficultyN, grade, stats.graded, "Estimación simulada"])} />}
+      <GuideTable title="Ver evidencias de metodologías docentes" rows={rows} signals={methods} extract={methodologyText} />
+      <DetailTable title="Ver extractos de evaluación y actividades"
+        columns={["Asignatura", "Curso", "Sistema de evaluación", "Actividades de aprendizaje", guideSource]}
+        rows={() => rows.map(({ item, proof }) => [item.name, proof?.guide?.course, proof?.guide?.assessment || null,
+          proof?.guide?.activities || null, proof?.guide?.sourceUrl])} />
+    </Panel>
   </div>;
 }
 
@@ -192,7 +225,7 @@ export function Organization({ rows, draftItems, draft, completed, earned, credi
         <SelectField label="Asignaturas en vista" value={scope} options={[["comparison", "Comparación"], ["draft", "Mi borrador"]]} onChange={setScope} />
         <SelectField label="Oferta" value={availability} options={[["all", "Cualquier estado"], ["unavailable", "No ofertadas"], ["unknown", "Por confirmar"]]} onChange={setAvailability} />
       </>} extraFields={["Fuente del catálogo"]} extraValues={({ item }) => [item.sourceUrl]} />
-    <Panel title="Distribución por periodo" note="Créditos y asignaturas agrupados por curso y tipo." meta={<Source kind="official">Catálogo</Source>}>
+    <Panel title="Distribución por periodo" note="Créditos y asignaturas agrupados por curso y tipo." meta={<Source>Catálogo</Source>}>
       <div className={`${styles.body} ${styles.periodGrid}`}>{periodGroups.map((period) => {
         const periodItems = inView.filter((item) => item.semester === period);
         const years = [...new Set(periodItems.map((item) => item.year))].sort((a, b) => (a ?? Infinity) - (b ?? Infinity));
@@ -206,6 +239,29 @@ export function Organization({ rows, draftItems, draft, completed, earned, credi
           })}</ul>
         </section>;
       })}</div>
+    </Panel>
+    <Panel title="Tablas de organización">
+      <DetailTable title="Ver créditos por periodo, curso y tipo"
+        columns={["Periodo", "Curso", "Tipo", "Asignaturas", { label: "ECTS", kind: "number" }]}
+        rows={() => {
+          const grouped = new Map<string, DecisionSubject[]>();
+          for (const item of inView) {
+            const key = JSON.stringify([item.semester, item.year, item.type]);
+            const group = grouped.get(key) ?? [];
+            group.push(item);
+            grouped.set(key, group);
+          }
+          return [...grouped.values()].map((group) => {
+            const item = group[0];
+            return [semesterName(item.semester), item.year, subjectTypes[item.type ?? ""] ?? item.type ?? "Sin indicar", group.length, selectionCredits(group)];
+          });
+        }} />
+      <DetailTable title="Ver créditos, oferta y estado por asignatura"
+        columns={["Asignatura", "Código", { label: "ECTS", kind: "number" }, "Curso", "Periodo", "Tipo", "Oferta", "Estado", { label: "Catálogo", kind: "link" }]}
+        rows={() => inView.map((item) => [item.name, item.code, item.ects, item.year, semesterName(item.semester),
+          subjectTypes[item.type ?? ""] ?? item.type, item.knownUnavailable ? "No ofertada" : "Por confirmar", subjectState(item, completed, draft), item.sourceUrl])} />
+      <DetailTable title="Ver las asignaturas de mi borrador" columns={["Asignatura", { label: "ECTS", kind: "number" }, "Periodo", "Estado"]}
+        rows={() => draftItems.map((item) => [item.name, item.ects, semesterName(item.semester), subjectState(item, completed, draft)])} />
     </Panel>
   </div>;
 }
@@ -267,6 +323,20 @@ export function Formation({ rows }: { rows: ComparisonRow[] }) {
         </table></div>
         <p className={styles.meta}>Las coincidencias indican cobertura textual. Para conocer las competencias y el nivel esperado, consulta los resultados de aprendizaje de la guía.</p>
       </div>}
+    </Panel>
+    <Panel title="Tablas y extractos de formación">
+      <GuideTable title={mode === "topics" ? "Ver evidencias por tema" : "Ver evidencias por tecnología"}
+        rows={visible} signals={activeSignal ? [activeSignal] : definitions} extract={(guide) => guide?.program ?? ""} />
+      <DetailTable title="Ver cobertura por grupo"
+        columns={["Categoría", "Grupo", "Temarios que citan la categoría", "Temarios disponibles", { label: "Cobertura", kind: "percent" }]}
+        rows={() => definitions.flatMap(({ name, pattern }) => sets.map((set, i) => {
+          const found = set.filter(({ proof }) => pattern.test(proof?.guide?.program ?? "")).length;
+          return [name, split ? i === 0 ? "Grupo A" : "Grupo B" : "Selección", found, set.length, set.length ? found * 100 / set.length : null];
+        }))} />
+      <DetailTable title="Ver temarios, resultados de aprendizaje y orientaciones"
+        columns={["Asignatura", "Curso", "Temario", "Resultados de aprendizaje", "Orientaciones", guideSource]}
+        rows={() => visible.map(({ item, proof }) => [item.name, proof?.guide?.course, proof?.guide?.program || null,
+          proof?.guide?.outcomes || null, proof?.guide?.basic || null, proof?.guide?.sourceUrl])} />
     </Panel>
   </div>;
 }
