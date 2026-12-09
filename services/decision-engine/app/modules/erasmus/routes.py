@@ -14,6 +14,7 @@ from .schemas import (
 from .service import analizar_erasmus
 from .data import obtener_destinos
 
+from .data import obtener_centros_unizar, obtener_convenios_unizar
 
 router = APIRouter(
     prefix="/erasmus",
@@ -61,3 +62,23 @@ def comparar_destinos_erasmus(
             status_code=400,
             detail=str(error),
         ) from error
+
+
+@router.get("/centros")
+def listar_centros_erasmus():
+    return {
+        "universidad": "Universidad de Zaragoza",
+        "centros": obtener_centros_unizar()
+    }
+
+
+@router.get("/convenios")
+def listar_convenios_erasmus(centro: str):
+    convenios = obtener_convenios_unizar(centro)
+
+    return {
+        "universidad": "Universidad de Zaragoza",
+        "centro": centro,
+        "total": len(convenios),
+        "convenios": convenios
+    }
