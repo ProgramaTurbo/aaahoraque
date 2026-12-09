@@ -19,7 +19,8 @@ type SavedDecision = DecisionDraft & {
 type ScenarioForm = DecisionDraft & { id?: string; version: number; name: string; preferences: SubjectPreferences };
 type DraftForm = DecisionDraft & { id?: string; version: number };
 type Props = {
-  planId: string; totalCredits: number; subjects: DecisionSubject[]; progress: SubjectProgress | null;
+  planId: string;
+  planLabel: string; totalCredits: number; subjects: DecisionSubject[]; progress: SubjectProgress | null;
   decisions: SavedDecision[]; evidence: OfficialEvidence[]; history: ObservatoryHistory; favorites: { id: string; subjectId: string }[];
   initialTab: DecisionTab; scenarioId?: string; subjectId?: string;
 };
@@ -35,7 +36,7 @@ function ects(value: number) {
   return `${creditsFormat.format(value)} ECTS`;
 }
 
-export function DecisionWorkspace({ planId, totalCredits, subjects, progress, decisions, evidence, history, favorites, initialTab, scenarioId, subjectId }: Props) {
+export function DecisionWorkspace({ planId, planLabel, totalCredits, subjects, progress, decisions, evidence, history, favorites, initialTab, scenarioId, subjectId }: Props) {
   const [pending, startTransition] = useTransition();
   const [message, setMessage] = useState<{ text: string; error?: boolean } | null>(null);
   const [tab, setTab] = useState<DecisionTab>(initialTab);
@@ -163,8 +164,8 @@ export function DecisionWorkspace({ planId, totalCredits, subjects, progress, de
     { id: "semestre", label: "Próximo semestre" },
     { id: "escenarios", label: "Mis escenarios" },
   ] as const;
-  return <div className="space-y-5">
-    <nav ref={workspaceNav} aria-label="Ayuda a la decisión" className="scroll-mt-24 flex flex-wrap gap-2 border-b border-border pb-3">
+  return <div className="space-y-3">
+    <nav ref={workspaceNav} aria-label="Ayuda a la decisión" className="scroll-mt-24 flex flex-wrap gap-1.5 border-b border-border pb-2">
       {tabs.map((item) => <button key={item.id} type="button" aria-pressed={tab === item.id} onClick={() => chooseTab(item.id)}
         className={tab === item.id ? primary : secondary}>{item.label}</button>)}
     </nav>
@@ -172,7 +173,7 @@ export function DecisionWorkspace({ planId, totalCredits, subjects, progress, de
 
     <div hidden={tab !== "decidir"}>
       <StudentObservatory
-        subjects={subjects} totalCredits={totalCredits} completed={completed} evidence={evidence} history={history}
+        planLabel={planLabel} subjects={subjects} totalCredits={totalCredits} completed={completed} evidence={evidence} history={history}
         compared={compared} setCompared={setCompared} initialSubjectId={subjectId} draft={draft}
         favorites={favoriteIds} priorities={priorities} pending={pending} onDraft={addToDraft}
         onScenario={() => newScenario(compared)}
